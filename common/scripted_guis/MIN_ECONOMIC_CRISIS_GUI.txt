@@ -1,0 +1,13 @@
+scripted_gui = {
+	MIN_ECONOMIC_CRISIS_GUI = {
+		context_type = decision_category
+		window_name = "MIN_ECONOMIC_CRISIS_GUI"
+
+		ai_enabled = {
+			always = no
+		}
+		visible = {
+			always = yes
+		}
+	}
+}

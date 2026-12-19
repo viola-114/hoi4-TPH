@@ -1,0 +1,92 @@
+ideologies = {
+	Revolutionism = {
+		types = {
+			Revolutionism_sub = {
+				can_be_randomly_selected = yes
+			}
+		}
+		color = { 156 7 7 }
+		rules = { can_puppet = yes can_force_government = yes }
+		dynamic_faction_names = { }
+		modifiers = { }
+		faction_modifiers = { }
+		war_impact_on_world_tension = 1
+		faction_impact_on_world_tension = 1
+		ai_ideology_wanted_units_factor = 1
+	}
+	Radicalism = {
+		types = {
+			Radicalism_sub = {
+				can_be_randomly_selected = yes
+			}
+		}
+		color = { 218 16 16 }
+		rules = { can_puppet = yes can_force_government = yes }
+		dynamic_faction_names = { }
+		modifiers = { }
+		faction_modifiers = { }
+		war_impact_on_world_tension = 1
+		faction_impact_on_world_tension = 1
+		ai_ideology_wanted_units_factor = 1
+	}
+	Moderatism = {
+		types = {
+			moderatism_sub = {
+				can_be_randomly_selected = yes
+			}
+		}
+		color = { 202 28 103 }
+		rules = { can_puppet = yes can_force_government = yes }
+		dynamic_faction_names = { }
+		modifiers = { }
+		faction_modifiers = { }
+		war_impact_on_world_tension = 1
+		faction_impact_on_world_tension = 1
+		ai_ideology_wanted_units_factor = 1
+	}
+	Conservatism = {
+		types = {
+			conservatism_sub = {
+				can_be_randomly_selected = yes
+			}
+		}
+		color = { 30 6 208 }
+		rules = { can_puppet = yes can_force_government = yes }
+		dynamic_faction_names = { }
+		modifiers = { }
+		faction_modifiers = { }
+		war_impact_on_world_tension = 1
+		faction_impact_on_world_tension = 1
+		ai_ideology_wanted_units_factor = 1
+	}
+	Despotism = {
+		types = {
+			despotism_sub = {
+				can_be_randomly_selected = yes
+			}
+		}
+		color = { 100 100 100 }
+		rules = { can_puppet = yes can_force_government = yes }
+		dynamic_faction_names = { }
+		modifiers = { }
+		faction_modifiers = { }
+		war_impact_on_world_tension = 1
+		faction_impact_on_world_tension = 1
+		ai_ideology_wanted_units_factor = 1
+	}
+	reactionism = {
+		types = {
+			reactionism_sub = {
+				can_be_randomly_selected = yes
+			}
+		}
+		color = { 39 37 37 }
+		rules = { can_puppet = yes can_force_government = yes }
+		dynamic_faction_names = { }
+		modifiers = { }
+		faction_modifiers = { }
+		war_impact_on_world_tension = 1
+		faction_impact_on_world_tension = 1
+		ai_ideology_wanted_units_factor = 1
+	}
+}

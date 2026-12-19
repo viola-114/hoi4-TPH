@@ -1,0 +1,12 @@
+characters = {
+	BAY_Maximilian_1 = {
+		name = BAY_Maximilian_1
+        
+		country_leader = {
+            desc = BAY_Maximilian_1_desc
+			ideology = despotism_sub
+			traits = { CC_fortness_architect }
+			expire = "1965.1.1.1"
+		}
+	}
+}

@@ -1,0 +1,35 @@
+
+state = {
+	id = 940
+	name = "STATE_940"
+	manpower = 463559
+	
+	state_category = pastoral
+	
+	resources = {
+		aluminium = 6 # was: 4
+	}
+
+	history = {
+
+		owner =  AMZ
+		add_core_of =  PRU
+
+		buildings = {
+			infrastructure = 1
+		}
+
+		victory_points = {
+			13278 2 #rio branco
+		}
+		
+		controller=AMZ
+		add_core_of=AMZ
+	}
+
+	provinces = {
+		 12917 13278 13279   14760
+	}
+
+	local_supplies = 0.0 
+}

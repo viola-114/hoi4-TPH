@@ -1,0 +1,5 @@
+entity = {
+    name = "MIN_infantry_entity"
+    clone = "infantry_entity"
+    pdxmesh = "ming_infantry" 
+}

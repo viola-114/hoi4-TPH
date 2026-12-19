@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_POR_bulagan
+		texturefile = "gfx/leaders/POR/portrait_POR_bulagan.png"
+	}
+}

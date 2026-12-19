@@ -1,0 +1,30 @@
+
+state={
+	id=442
+	name="STATE_442"
+	manpower = 4684400
+	resources={
+		steel=3
+	}
+	state_category = wasteland
+
+	history={
+		victory_points = {
+			12763 3
+		}
+		owner =  RAJ
+		buildings = {
+			infrastructure = 1
+			air_base = 1
+		}
+		add_core_of =  RAJ
+		add_core_of =  RAJ
+		add_core_of =  RAJ
+	}
+
+	provinces={
+		12717 12763 15999 16000 16004 16006 18853 18884 2084 4558 18871 16009 14232 18870 18868 15998 15997
+	}
+
+	local_supplies=5.0 
+}

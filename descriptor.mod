@@ -1,0 +1,18 @@
+version="0.0.02"
+tags={
+	"Alternative History"
+}
+name="何梓彤漂亮漂亮love"
+replace_path="gfx/loadingscreens"
+replace_path="gfx/flags"
+replace_path="history/states"
+replace_path="events"
+replace_path="history/countries"
+replace_path="portraits"
+replace_path="common/national_focus"
+replace_path="common/ai_strategy"
+replace_path="common/scripted_localisation"
+replace_path="common/decisions"
+replace_path="common/ai_strategy_plans"
+supported_version="1.19.4.2"
+remote_file_id="3814603385"

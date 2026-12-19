@@ -1,0 +1,26 @@
+
+state={
+	id=984
+	name="STATE_984" #
+	manpower = 30650 
+	
+	state_category = rural
+	
+	resources={
+
+	}
+
+	history={
+		owner =  HYD
+		buildings = {
+			infrastructure = 1 #was: 5
+		}
+
+	}
+
+	provinces={
+		1622 7428 7465 12490 16082 10171 18965 4472 18833 
+	}
+
+	local_supplies=0.0 
+}

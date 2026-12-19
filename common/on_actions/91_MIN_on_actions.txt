@@ -1,0 +1,73 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			#开局无条件设置全局旗标,保证所有国家(任何剧本)都能看到欢迎界面
+			MIN = {
+				set_global_flag = MING_WELCOME
+			}
+			NRM = {
+				country_event = NRM.e.1
+			}
+
+			#===========================================================
+			# 移除原版 TOA(Trial of Allegiance) 的门罗主义标记
+			# 原版 common/on_actions/10_toa_on_actions.txt 的 on_startup 会给
+			# 「首都位于 north_america / south_america 大陆」的所有非美国国家
+			# 加 USA_monroe_doctrine_idea（该 idea 无数值效果,只是把国家塞进
+			# global.monroe_doctrine_countries_to_destabilize 数组,供美国/德国
+			# 的门罗主义决议与 GUI 使用）。
+			#
+			# 本文件 91_ 前缀排在原版 10_ 之后,所以此效果在发放之后执行,可以清掉。
+			# 只想对部分 tag 生效时,把下面 limit 里的条件改成:
+			#   OR = { tag = ZNG  tag = ANT  tag = XXX }
+			#===========================================================
+			every_country = {
+				limit = {
+					NOT = { tag = USA }
+					has_idea = USA_monroe_doctrine_idea
+				}
+				remove_ideas = USA_monroe_doctrine_idea
+			}
+		}
+	}
+
+	# 原版还会在「附庸独立 / 释放为自由国家 / 解放」时通过脚本效果
+	# USA_add_monroe_doctrine_to_target 重新发放该 idea
+	# (前提:美国存在且持有 USA_monroe_doctrine_enforcer)。
+	# 这里同样清掉,避免玩到中途又被塞回来。
+	on_subject_free = {
+		effect = {
+			every_country = {
+				limit = {
+					NOT = { tag = USA }
+					has_idea = USA_monroe_doctrine_idea
+				}
+				remove_ideas = USA_monroe_doctrine_idea
+			}
+		}
+	}
+
+	on_release_as_free = {
+		effect = {
+			every_country = {
+				limit = {
+					NOT = { tag = USA }
+					has_idea = USA_monroe_doctrine_idea
+				}
+				remove_ideas = USA_monroe_doctrine_idea
+			}
+		}
+	}
+
+	on_liberate = {
+		effect = {
+			every_country = {
+				limit = {
+					NOT = { tag = USA }
+					has_idea = USA_monroe_doctrine_idea
+				}
+				remove_ideas = USA_monroe_doctrine_idea
+			}
+		}
+	}
+}

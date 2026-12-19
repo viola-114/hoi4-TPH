@@ -1,0 +1,23 @@
+# NAR history overrides · emitted by 殷洲内容 export
+# Filename idiom `NAR - z<modname>.txt` · loads after vanilla `NAR - <Name>.txt`(z > U/G/F/etc 字母序覆盖)
+
+recruit_character = NAR_nawaais
+
+set_politics = {
+	ruling_party = fascism
+	elections_allowed = no
+}
+
+set_popularities = {
+	fascism = 100
+}
+
+set_stability = 0.32
+set_war_support = 0.08
+set_research_slots = 1
+oob = "NAR_war" 
+add_ideas = { isolation }
+add_ideas = { uncontrolled_exports }
+add_ideas = { limited_conscription }
+add_ideas = { gouyancanchuang }
+set_oob = ZHAZHASHI_1145

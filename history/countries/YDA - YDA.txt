@@ -1,0 +1,22 @@
+capital = 477
+set_research_slots = 1
+set_stability = 0.34
+set_war_support = 1
+set_politics = {
+	ruling_party = communism
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 0
+	fascism = 0
+	communism = 78
+	neutrality = 22
+}
+recruit_character = keerdisi
+add_ideas = { extensive_conscription }
+add_ideas = { low_economic_mobilisation }
+add_ideas = { limited_exports }
+add_ideas = { haodujinjun }
+add_ideas = { partial_economic_mobilisation }
+add_ideas = { DIKANG }
+set_oob = ZHAZHASHI_1145

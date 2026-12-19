@@ -1,0 +1,73 @@
+division_template = {
+	name = "瓦伦西亚常备方阵"
+	regiments = {
+		infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 } infantry = { x = 2 y = 1 } infantry = { x = 2 y = 2 }
+	}
+	support = { engineer = { x = 0 y = 0 } }
+}
+
+division_template = {
+	name = "瓦伦西亚轻骑兵"
+	regiments = {
+		cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 1 y = 0 }
+	}
+}
+
+units = {
+	# 40个步兵方阵
+	division = { name = "第1瓦伦西亚方阵" location = 962 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.2 start_equipment_factor = 0.6 }
+	division = { name = "第2瓦伦西亚方阵" location = 962 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.2 start_equipment_factor = 0.6 }
+	division = { name = "第3瓦伦西亚方阵" location = 962 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第4瓦伦西亚方阵" location = 962 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第5瓦伦西亚方阵" location = 962 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	
+	division = { name = "第6瓦伦西亚方阵" location = 3799 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第7瓦伦西亚方阵" location = 3799 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第8瓦伦西亚方阵" location = 3799 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第9瓦伦西亚方阵" location = 3799 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第10瓦伦西亚方阵" location = 3799 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	
+	division = { name = "第11瓦伦西亚方阵" location = 3873 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第12瓦伦西亚方阵" location = 3873 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第13瓦伦西亚方阵" location = 3873 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第14瓦伦西亚方阵" location = 3873 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第15瓦伦西亚方阵" location = 3873 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	
+	division = { name = "第16瓦伦西亚方阵" location = 4098 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第17瓦伦西亚方阵" location = 4098 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第18瓦伦西亚方阵" location = 4098 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第19瓦伦西亚方阵" location = 4098 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第20瓦伦西亚方阵" location = 4098 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	
+	division = { name = "第21瓦伦西亚方阵" location = 6817 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第22瓦伦西亚方阵" location = 6817 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第23瓦伦西亚方阵" location = 6817 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第24瓦伦西亚方阵" location = 6817 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第25瓦伦西亚方阵" location = 6817 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	
+	division = { name = "第26瓦伦西亚方阵" location = 6856 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第27瓦伦西亚方阵" location = 6856 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第28瓦伦西亚方阵" location = 6856 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第29瓦伦西亚方阵" location = 6856 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第30瓦伦西亚方阵" location = 6856 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	
+	division = { name = "第31瓦伦西亚方阵" location = 962 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第32瓦伦西亚方阵" location = 3799 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第33瓦伦西亚方阵" location = 3873 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第34瓦伦西亚方阵" location = 4098 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第35瓦伦西亚方阵" location = 6817 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第36瓦伦西亚方阵" location = 6856 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第37瓦伦西亚方阵" location = 962 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第38瓦伦西亚方阵" location = 3799 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第39瓦伦西亚方阵" location = 3873 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "第40瓦伦西亚方阵" location = 4098 division_template = "瓦伦西亚常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+
+	# 5个轻骑兵
+	division = { name = "第1瓦伦西亚骑兵" location = 962 division_template = "瓦伦西亚轻骑兵" start_experience_factor = 0.2 start_equipment_factor = 0.5 }
+	division = { name = "第2瓦伦西亚骑兵" location = 3799 division_template = "瓦伦西亚轻骑兵" start_experience_factor = 0.2 start_equipment_factor = 0.5 }
+	division = { name = "第3瓦伦西亚骑兵" location = 3873 division_template = "瓦伦西亚轻骑兵" start_experience_factor = 0.2 start_equipment_factor = 0.5 }
+	division = { name = "第4瓦伦西亚骑兵" location = 4098 division_template = "瓦伦西亚轻骑兵" start_experience_factor = 0.2 start_equipment_factor = 0.5 }
+	division = { name = "第5瓦伦西亚骑兵" location = 6817 division_template = "瓦伦西亚轻骑兵" start_experience_factor = 0.2 start_equipment_factor = 0.5 }
+}

@@ -1,0 +1,23 @@
+state={
+	id=1135
+	name="STATE_1135"
+	manpower = 994302
+	
+	state_category = city
+
+	history={
+		owner =  FLO
+		victory_points = { 12735 1 }
+
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of =  FLO
+	}
+	
+	provinces={
+		860 11509 12803 5059 4594 10192 1587 12735 7118 10394 9949 5090 968 9996
+	}
+
+	local_supplies=0.0 
+}

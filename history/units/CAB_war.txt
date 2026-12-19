@@ -1,0 +1,56 @@
+division_template = {
+	name = "土著民兵"
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 1 y = 1 }
+	}
+	support = {
+	}
+}
+units = {
+	division = {
+		name = "土著民兵"
+		location = 10380
+		division_template = "土著民兵"
+		start_experience_factor = 0.8
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "土著民兵"
+		location = 7640
+		division_template = "土著民兵"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "土著民兵"
+		location = 492
+		division_template = "土著民兵"
+		start_experience_factor = 0.8
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "土著民兵"
+		location = 4622
+		division_template = "土著民兵"
+		start_experience_factor = 0.7
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "土著民兵"
+		location = 17303
+		division_template = "土著民兵"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.6
+	}
+	division = {
+		name = "土著民兵"
+		location = 10352
+		division_template = "土著民兵"
+		start_experience_factor = 0.7
+		start_equipment_factor = 0.6
+	}
+}

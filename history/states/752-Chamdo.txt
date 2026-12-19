@@ -1,0 +1,59 @@
+state = {
+	id = 752
+	name = "STATE_752"
+	
+	manpower = 300000
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+
+	history = {
+		owner =  TIB
+		add_core_of =  TIB
+		add_core_of =  TIB
+
+
+		victory_points = {
+			12724 1 # Ba'an 
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				transfer_state_to =  TIB
+				add_core_of =  TIB
+			}
+		}
+
+		1938.10.25 = {
+		IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				remove_core_of =  TIB
+			}		
+			owner =  TIB
+			controller =  TIB
+		}
+
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 1
+				infrastructure = 1
+
+			}
+		}
+
+	}
+
+	provinces = {
+		1918 7988 8104 12724 12837 15522 15705 15706 19636
+	}
+	local_supplies = 1.0 
+
+}

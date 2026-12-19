@@ -1,0 +1,44 @@
+ESAT_GO = {
+    GOGOGOESAT = {
+        state_target = yes
+        icon = GFX_decision_generic_military
+        fire_only_once = no
+        days_remove = 60
+		
+		custom_cost_trigger = {
+            ROOT = { check_variable = { national_drive > 9 } }
+        }
+		custom_cost_text = decision_cost_CP_110
+
+        visible = {
+            FROM = {
+                is_owned_by = INY
+                any_neighbor_state = { is_owned_by = ROOT }
+            }
+        }
+
+        available = {
+			check_variable = { national_drive > 9 }
+            FROM = { NOT = { is_owned_by = ROOT } }
+            NOT = { has_country_flag = expanding }
+        }
+
+        complete_effect = {
+            set_country_flag = expanding
+            subtract_from_variable = { var = national_drive value = 10 }
+            clamp_variable = { var = national_drive min = 0 max = 100 }
+        }
+
+        remove_effect = {
+            transfer_state = FROM
+            add_state_core = FROM
+            add_manpower = 1000
+            clr_country_flag = expanding
+            hidden_effect = {
+                INY = { remove_state_core = FROM }
+            }
+        }
+
+        ai_will_do = { base = 100 }
+    }
+}

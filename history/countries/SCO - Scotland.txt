@@ -1,0 +1,17 @@
+capital = 121 
+set_oob = ZHAZHASHI_1145
+set_politics = { ruling_party = reactionism last_election = "1636.1.1" election_frequency = 48 }
+set_popularities = { reactionism = 100 }
+set_stability = 0.5
+set_war_support = 1
+set_research_slots = 2
+add_ideas = { war_economy }
+add_ideas = { all_adults_serve }
+add_ideas = { Convenantal_revolution }
+recruit_character = SCO_Archbold
+ENG = {
+    set_autonomy = {
+        target = IRE
+        autonomy_state = autonomy_colony
+    }
+}

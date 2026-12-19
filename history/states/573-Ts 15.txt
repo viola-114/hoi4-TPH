@@ -1,0 +1,26 @@
+
+state={
+	id=573
+	name="STATE_573" # Zlatoust
+	manpower = 556677
+	
+	state_category = pastoral
+	resources={
+		chromium=23 # was: 32
+	}
+
+	history={
+		owner =  WSI
+		buildings = {
+			infrastructure = 2
+
+		}
+		add_core_of =  NGR
+	}
+
+	provinces={
+		237 361 3280 4758 7320 10136 10216 11223 11307 14245 14766 15470 
+	}
+
+	local_supplies=7.0 
+}

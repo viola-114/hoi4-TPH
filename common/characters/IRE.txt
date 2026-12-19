@@ -1,0 +1,10 @@
+characters={
+	Thomas_Winterbottom = {
+		name = Thomas_Winterbottom
+		country_leader = {
+			ideology = despotism_sub
+			traits = {  }
+			expire = "1965.1.1.1"
+		}
+	}
+}

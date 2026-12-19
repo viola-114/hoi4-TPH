@@ -1,0 +1,35 @@
+state = {
+	id = 959
+	name = "STATE_959"
+	manpower = 781311
+	
+	state_category = rural
+
+	history = {
+
+		owner =  ALM
+		add_core_of =  ALM
+		add_claim_by =  ALM
+
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+
+		victory_points = {
+			2224 2 
+		}
+
+		victory_points = {
+			11001 1 
+		}
+
+	}
+
+	provinces = {
+		2224 13308 13311 14795 14993 14995 15065 
+		5229 10944 10965 11001 14897 14926 14966 14997 15022 15088   17504 17516
+	}
+
+	local_supplies = 0.0 
+}

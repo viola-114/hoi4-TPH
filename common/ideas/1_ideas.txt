@@ -1,0 +1,18 @@
+ideas = { 
+    hidden_ideas = { 
+        DIKANG = {
+	        picture = GFX_accept_decline_icon
+	        modifier = { 
+                surrender_limit = 1
+            }
+	        allowed = { }
+        }
+    }       
+    country = { gouyancanchuang = {
+        modifier = { army_speed_factor = -0.8 }
+    }
+        haodujinjun = {
+            modifier = { army_speed_factor = 0.5 army_morale_factor = -0.08 }
+        }
+    }
+}

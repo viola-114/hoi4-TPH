@@ -1,0 +1,6 @@
+spriteTypes = {	
+	SpriteType = {
+		name = "GFX_MIN_ECONOMIC_CRISIS_A"
+		texturefile = "gfx/M_decision/MIN_ECONOMIC_CRISIS_A.png"
+	}		
+}

@@ -1,0 +1,67 @@
+division_template = {
+	name = "安达卢西亚民兵"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+	}
+}
+
+division_template = {
+	name = "安达卢西亚游击队"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 1 y = 0 }
+	}
+}
+
+units = {
+	division = { name = "安达卢西亚民兵第1师" location = 1048 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第2师" location = 1048 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第3师" location = 1048 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第4师" location = 1048 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第5师" location = 1048 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第6师" location = 1048 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第7师" location = 1048 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第8师" location = 1048 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第9师" location = 1048 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第10师" location = 1048 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第11师" location = 747 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第12师" location = 747 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第13师" location = 747 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第14师" location = 747 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第15师" location = 747 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第16师" location = 747 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第17师" location = 747 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第18师" location = 747 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第19师" location = 747 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第20师" location = 747 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第21师" location = 875 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第22师" location = 875 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第23师" location = 875 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第24师" location = 875 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第25师" location = 875 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第26师" location = 875 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第27师" location = 875 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第28师" location = 875 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第29师" location = 875 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第30师" location = 875 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第31师" location = 1176 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第32师" location = 1176 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第33师" location = 1176 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第34师" location = 1176 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第35师" location = 1176 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第36师" location = 1176 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第37师" location = 1176 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第38师" location = 1176 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第39师" location = 1176 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+	division = { name = "安达卢西亚民兵第40师" location = 1176 division_template = "安达卢西亚民兵" start_experience_factor = 0.05 start_equipment_factor = 0.15 }
+
+	division = { name = "安达卢西亚游击队第1团" location = 1048 division_template = "安达卢西亚游击队" start_experience_factor = 0.1 start_equipment_factor = 0.2 }
+	division = { name = "安达卢西亚游击队第2团" location = 747 division_template = "安达卢西亚游击队" start_experience_factor = 0.1 start_equipment_factor = 0.2 }
+	division = { name = "安达卢西亚游击队第3团" location = 875 division_template = "安达卢西亚游击队" start_experience_factor = 0.1 start_equipment_factor = 0.2 }
+	division = { name = "安达卢西亚游击队第4团" location = 1176 division_template = "安达卢西亚游击队" start_experience_factor = 0.1 start_equipment_factor = 0.2 }
+	division = { name = "安达卢西亚游击队第5团" location = 1048 division_template = "安达卢西亚游击队" start_experience_factor = 0.1 start_equipment_factor = 0.2 }
+}

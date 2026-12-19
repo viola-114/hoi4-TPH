@@ -1,0 +1,41 @@
+scripted_gui = {
+
+	sp_event_window = {
+		window_name = "sp_event_window"
+		context_type = player_context
+
+		visible = {
+			has_global_flag = Super_Event_Visible
+		}
+
+		triggers = {
+			icon_MIN_sp_wrong_nuke_visible = {
+				has_global_flag = sp.min.nuke
+			}
+			icon_YIN_sp_yin_revolution_visible = {
+				has_global_flag = sp.yin.revolution
+			}
+		}
+		#————————————————————
+
+		effects = {
+			sp_event_close_button_click = {
+				clr_global_flag = Super_Event_Visible #点击隐藏超事件(去掉显示超事件的flag）
+				if = {
+					limit = {
+						has_global_flag = sp.yin.revolution
+					}
+					clr_global_flag = sp.yin.revolution
+				}
+				if = {
+					limit = {
+						has_global_flag = sp.min.nuke
+					}
+					clr_global_flag = sp.min.nuke
+				}
+				
+
+			}
+		}
+	}
+}

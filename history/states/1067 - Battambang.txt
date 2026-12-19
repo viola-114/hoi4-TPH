@@ -1,0 +1,33 @@
+state = { 
+	id = 1067
+	name = "STATE_1067"
+	manpower = 1122000
+
+	history = {
+
+		owner =  VIN
+		add_core_of =  VIN
+
+		victory_points = {
+			4251 1 # Battambang
+		}
+        set_demilitarized_zone = yes
+
+
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			10467 1 # Angkor 
+		}
+	}
+
+	provinces = {
+		1353 4251 4302 10134 10177 12447 12460 13924 19096 10467 1324 12475 19131 7319 12191 4639 19099 19102 19028 19145 
+	}
+
+	buildings_max_level_factor = 1.000
+	state_category = town
+
+	local_supplies = 0.0 
+}

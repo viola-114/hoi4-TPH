@@ -1,0 +1,16 @@
+division_template = {
+	name = "殷地安同盟军"
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "第一同盟军"
+		location = 12810  
+		division_template = "殷地安同盟军"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+}

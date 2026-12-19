@@ -1,0 +1,21 @@
+capital = 629
+set_research_slots = 5
+set_stability = 1
+set_war_support = 1
+set_politics = {
+	ruling_party = fascism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 0
+	fascism = 100
+	communism = 0
+	neutrality = 0
+}
+recruit_character = BAB_PI
+promote_character = BAB_PI
+add_ideas = { war_economy }
+add_ideas = { service_by_requirement }
+set_oob = ZHAZHASHI_1145

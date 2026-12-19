@@ -1,0 +1,3 @@
+capital = 757
+#set_oob = TIB_1936
+set_oob = ZHAZHASHI_1145

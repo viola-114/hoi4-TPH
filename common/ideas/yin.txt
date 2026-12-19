@@ -1,0 +1,41 @@
+ideas = {
+
+	country = {
+		YIN_fuck = {
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+
+		YIN_no_rice_to_eat = {
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.24
+				conscription_factor = -0.35
+			}
+		}
+
+		YIN_no_rice_to_eat_relief = {
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.2
+				conscription_factor = -0.25
+			}
+		}
+
+		YIN_zhongzugeli = {
+			removal_cost = -1
+			allowed = { always = no } 
+            available = { always = yes } 
+			modifier = {
+				stability_factor = -0.15
+				experience_gain_air = -0.02
+				experience_gain_army = -0.02
+				experience_gain_navy = -0.02
+				political_power_gain = -0.2
+			}
+		}
+
+	}
+}

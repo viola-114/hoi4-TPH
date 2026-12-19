@@ -1,0 +1,404 @@
+focus_tree = {
+	id = yin_custom_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = YIN
+		}
+	}
+	initial_show_position = {
+		focus = YIN_zongjieyan
+	}
+	continuous_focus_position = {
+		x = 50
+		y = 1000
+	}
+	default = no
+	focus = {
+		id = YIN_xiaoshidedayangbian
+		x = 9
+		y = 2
+		cost = 5
+		icon = GFX_focus_usa_focus_on_asia
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		available_if_capitulated = no
+		prerequisite = {
+			focus = YIN_zongjieyan
+		}
+		completion_reward = {
+			swap_ideas = {
+				add_political_power = 10
+				remove_idea = YIN_no_rice_to_eat
+				add_idea = YIN_no_rice_to_eat_relief
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = YIN_feifajihui
+		x = 10
+		y = 3
+		cost = 2
+		icon = GFX_focus_PER_subserviant_to_noone
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		available_if_capitulated = no
+		prerequisite = {
+			focus = YIN_jiushizhu
+		}
+		completion_reward = {
+			country_event = {
+				id = yinzhou.e.4
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = YIN_yexin
+		x = 12
+		y = 3
+		cost = 2
+		icon = GFX_focus_BRA_north_and_south_america
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		available_if_capitulated = no
+		prerequisite = {
+			focus = YIN_jiushizhu
+		}
+		completion_reward = {
+			add_war_support = 0.15
+			add_political_power = 10
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = YIN_jianshe
+		x = 8
+		y = 3
+		cost = 2
+		icon = GFX_focus_generic_truck
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		available_if_capitulated = no
+		prerequisite = {
+			focus = YIN_xiaoshidedayangbian
+		}
+		completion_reward = {
+			add_stability = 0.05
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = YIN_jiushizhu
+		x = 11
+		y = 2
+		cost = 5
+		icon = GFX_focus_generic_improve_the_administration
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		available_if_capitulated = no
+		prerequisite = {
+			focus = YIN_zongjieyan
+		}
+		completion_reward = {
+			country_event = {
+				id = yinzhou.e.3
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = YIN_fanduipai
+		x = 14
+		y = 3
+		cost = 2
+		icon = GFX_focus_generic_support_the_left_right
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		available_if_capitulated = no
+		prerequisite = {
+			focus = YIN_jiushizhu
+		}
+		completion_reward = {
+			country_event = {
+				id = yinzhou.e.5
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = YIN_jingjin
+		x = 10
+		y = 5
+		cost = 4
+		icon = GFX_focus_ARG_capitalize_the_beef_industry
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		available_if_capitulated = no
+		prerequisite = {
+			focus = YIN_nanbei
+		}
+		prerequisite = {
+			focus = YIN_shengqi
+		}
+		completion_reward = {
+			country_event = {
+				id = yinzhou.e.6
+			}
+			hidden_effect = {
+				YIN = {
+					country_event = {
+						id = yinzhou.fire.1
+						days = 14
+						random_days = 2
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = YIN_nanbei
+		x = 8
+		y = 4
+		cost = 2
+		icon = GFX_focus_BRA_reach_out_to_military_dem
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		available_if_capitulated = no
+		prerequisite = {
+			focus = YIN_jianshe
+		}
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+			country_event = {
+				id = yinzhou.e.2
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = YIN_zongjieyan
+		x = 10
+		y = 1
+		cost = 2
+		icon = GFX_focus_AFG_against_kabul
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = YIN_zhongzugeli
+			country_event = {
+				id = yinzhou.e.1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = yin_fire_1
+		x = 10
+		y = 6
+		cost = 0
+		icon = GFX_focus_INS_eventual_autonomy
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = YIN_jingjin
+		}
+		bypass = {
+			has_country_flag = yin_fire_1_visible
+		}
+		allow_branch = { has_country_flag = yin_fire_1_visible }
+	}
+	focus = {
+		id = yin_fire_2
+		x = 8
+		y = 9
+		cost = 3
+		icon = GFX_focus_generic_workers
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = yin_fire_3
+		}
+		completion_reward = {
+			add_ideas = YIN_pin_ming_jia_you
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 25000
+			}
+		}
+	}
+	focus = {
+		id = yin_fire_3
+		x = 8
+		y = 8
+		cost = 3
+		icon = GFX_focus_generic_public_works
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = yin_fire_7
+		}
+		completion_reward = {
+			add_offsite_building = {
+				type = arms_factory
+				level = 2
+			}
+			add_stability = -0.05
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = yin_fire_4
+		x = 12
+		y = 8
+		cost = 4
+		icon = GFX_focus_generic_annex_country_2
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = yin_fire_7
+		}
+		completion_reward = {
+			add_command_power = 45
+			add_ideas = YIN_for_whom_to_fight
+		}
+	}
+	focus = {
+		id = yin_fire_5
+		x = 12
+		y = 9
+		cost = 5
+		icon = GFX_focus_generic_swooping_falcon
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = yin_fire_4
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YIN_for_whom_to_fight
+				add_idea = YIN_for_whom_to_fight_2
+			}
+		}
+	}
+	focus = {
+		id = yin_fire_6
+		x = 10
+		y = 10
+		cost = 1
+		icon = GFX_focus_PHI_declare_military_emergency
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = yin_fire_5
+		}
+		prerequisite = {
+			focus = yin_fire_2
+		}
+		prerequisite = {
+			focus = yin_fire_9
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = yin_fire_7
+		x = 10
+		y = 7
+		cost = 1
+		icon = GFX_focus_GER_end_european_communism
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = yin_fire_1
+		}
+		completion_reward = {
+			add_political_power = 20
+			add_stability = -0.05
+		}
+	}
+	focus = {
+		id = yin_fire_8
+		x = 10
+		y = 8
+		cost = 2
+		icon = GFX_focus_generic_modernize_industry
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = yin_fire_7
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+			}
+		}
+	}
+	focus = {
+		id = yin_fire_9
+		x = 10
+		y = 9
+		cost = 2
+		icon = GFX_focus_generic_total_war
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = yin_fire_8
+		}
+		completion_reward = {
+			add_war_support = 0.1
+			add_manpower = -15000
+			country_event = {
+				id = yinzhou.e.9
+			}
+		}
+	}
+	focus = {
+		id = YIN_shengqi
+		x = 12
+		y = 4
+		cost = 5
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_ITA_moschettieri_del_duce
+		prerequisite = {
+			focus = YIN_feifajihui
+		}
+		prerequisite = {
+			focus = YIN_yexin
+		}
+		prerequisite = {
+			focus = YIN_fanduipai
+		}
+		completion_reward = {
+			add_war_support = 0.05
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

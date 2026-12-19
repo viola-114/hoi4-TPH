@@ -1,0 +1,15 @@
+# LMA history overrides · emitted by 殷洲内容 export
+# Filename idiom `LMA - z<modname>.txt` · loads after vanilla `LMA - <Name>.txt`(z > U/G/F/etc 字母序覆盖)
+
+recruit_character = LMA_chenjing
+
+set_politics = {
+	ruling_party = fascism
+	elections_allowed = no
+}
+
+set_popularities = {
+	fascism = 100
+}
+
+set_oob = ZHAZHASHI_1145

@@ -1,0 +1,588 @@
+guiTypes = {
+	containerWindowType = {
+		name = "solar_probe_overview"
+		position = { x = 0 y = 0 }
+		size = { width = 2298 height = 1352 }
+		orientation = CENTER
+		origo = CENTER
+		moveable = no
+		clipping = yes
+
+		iconType = {
+			name = "solar_probe_overview_frame"
+			position = { x = 0 y = 0 }
+			size = { width = 2298 height = 1352 }
+			spriteType = "GFX_tiled_window"
+		}
+		instantTextBoxType = {
+			name = "solar_probe_overview_title"
+			position = { x = 0 y = 14 }
+			font = "hoi_24header"
+			text = "SOLAR_PROBE_TITLE"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 2298
+			maxHeight = 34
+			format = centre
+			alwaystransparent = yes
+		}
+		guiButtonType = {
+			name = "solar_close"
+			position = { x = 2194 y = 12 }
+			size = { width = 92 height = 32 }
+			buttonFont = "hoi_18b"
+			buttonText = "SOLAR_PROBE_CLOSE"
+		}
+		iconType = {
+			name = "solar_ov_bg"
+			position = { x = 8 y = 54 }
+			size = { width = 2282 height = 1286 }
+			spriteType = "GFX_solar_probe_bg"
+		}
+		iconType = {
+			name = "solar_ov_sun"
+			position = { x = 1029 y = 584 }
+			size = { width = 240 height = 240 }
+			spriteType = "GFX_solar_sun"
+			scale = 0.2344
+		}
+		iconType = {
+			name = "solar_ov_orbits_fg"
+			position = { x = 8 y = 54 }
+			size = { width = 2282 height = 1286 }
+			spriteType = "GFX_solar_orbits_fg"
+		}
+		buttonType = {
+			name = "solar_pick_mercury"
+			position = { x = 954 y = 661 }
+			size = { width = 20 height = 20 }
+			quadTextureSprite = "GFX_solar_shade_mercury"
+			scale = 0.0195
+			delayedTooltip = 0.05
+			tooltip = "SOLAR_PROBE_MERCURY"
+		}
+		iconType = {
+			name = "solar_box_mercury"
+			position = { x = 922 y = 687 }
+			size = { width = 84 height = 22 }
+			spriteType = "GFX_solar_label"
+		}
+		instantTextBoxType = {
+			name = "solar_lb_mercury"
+			position = { x = 922 y = 690 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_MERCURY"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 84
+			maxHeight = 18
+			format = centre
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "solar_pick_venus"
+			position = { x = 1062 y = 572 }
+			size = { width = 20 height = 20 }
+			quadTextureSprite = "GFX_solar_shade_venus"
+			scale = 0.0195
+			delayedTooltip = 0.05
+			tooltip = "SOLAR_PROBE_VENUS"
+		}
+		iconType = {
+			name = "solar_box_venus"
+			position = { x = 1030 y = 598 }
+			size = { width = 84 height = 22 }
+			spriteType = "GFX_solar_label"
+		}
+		instantTextBoxType = {
+			name = "solar_lb_venus"
+			position = { x = 1030 y = 601 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_VENUS"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 84
+			maxHeight = 18
+			format = centre
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "solar_pick_earth"
+			position = { x = 1316 y = 543 }
+			size = { width = 20 height = 20 }
+			quadTextureSprite = "GFX_solar_shade_earth"
+			scale = 0.0195
+			delayedTooltip = 0.05
+			tooltip = "SOLAR_PROBE_EARTH"
+		}
+		iconType = {
+			name = "solar_box_earth"
+			position = { x = 1284 y = 569 }
+			size = { width = 84 height = 22 }
+			spriteType = "GFX_solar_label"
+		}
+		instantTextBoxType = {
+			name = "solar_lb_earth"
+			position = { x = 1284 y = 572 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_EARTH"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 84
+			maxHeight = 18
+			format = centre
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "solar_pick_mars"
+			position = { x = 1563 y = 615 }
+			size = { width = 20 height = 20 }
+			quadTextureSprite = "GFX_solar_shade_mars"
+			scale = 0.0195
+			delayedTooltip = 0.05
+			tooltip = "SOLAR_PROBE_MARS"
+		}
+		iconType = {
+			name = "solar_box_mars"
+			position = { x = 1531 y = 641 }
+			size = { width = 84 height = 22 }
+			spriteType = "GFX_solar_label"
+		}
+		instantTextBoxType = {
+			name = "solar_lb_mars"
+			position = { x = 1531 y = 644 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_MARS"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 84
+			maxHeight = 18
+			format = centre
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "solar_pick_jupiter"
+			position = { x = 1472 y = 891 }
+			size = { width = 48 height = 48 }
+			quadTextureSprite = "GFX_solar_shade_jupiter"
+			scale = 0.0469
+			delayedTooltip = 0.05
+			tooltip = "SOLAR_PROBE_JUPITER"
+		}
+		iconType = {
+			name = "solar_box_jupiter"
+			position = { x = 1454 y = 945 }
+			size = { width = 84 height = 22 }
+			spriteType = "GFX_solar_label"
+		}
+		instantTextBoxType = {
+			name = "solar_lb_jupiter"
+			position = { x = 1454 y = 948 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_JUPITER"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 84
+			maxHeight = 18
+			format = centre
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "solar_pick_saturn"
+			position = { x = 804 y = 982 }
+			size = { width = 43 height = 43 }
+			quadTextureSprite = "GFX_solar_shade_saturn"
+			scale = 0.0420
+			delayedTooltip = 0.05
+			tooltip = "SOLAR_PROBE_SATURN"
+		}
+		iconType = {
+			name = "solar_box_saturn"
+			position = { x = 784 y = 1031 }
+			size = { width = 84 height = 22 }
+			spriteType = "GFX_solar_label"
+		}
+		instantTextBoxType = {
+			name = "solar_lb_saturn"
+			position = { x = 784 y = 1034 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_SATURN"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 84
+			maxHeight = 18
+			format = centre
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "solar_pick_uranus"
+			position = { x = 366 y = 829 }
+			size = { width = 23 height = 23 }
+			quadTextureSprite = "GFX_solar_shade_uranus"
+			scale = 0.0225
+			delayedTooltip = 0.05
+			tooltip = "SOLAR_PROBE_URANUS"
+		}
+		iconType = {
+			name = "solar_box_uranus"
+			position = { x = 336 y = 858 }
+			size = { width = 84 height = 22 }
+			spriteType = "GFX_solar_label"
+		}
+		instantTextBoxType = {
+			name = "solar_lb_uranus"
+			position = { x = 336 y = 861 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_URANUS"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 84
+			maxHeight = 18
+			format = centre
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "solar_pick_neptune"
+			position = { x = 306 y = 545 }
+			size = { width = 20 height = 20 }
+			quadTextureSprite = "GFX_solar_shade_neptune"
+			scale = 0.0195
+			delayedTooltip = 0.05
+			tooltip = "SOLAR_PROBE_NEPTUNE"
+		}
+		iconType = {
+			name = "solar_box_neptune"
+			position = { x = 274 y = 571 }
+			size = { width = 84 height = 22 }
+			spriteType = "GFX_solar_label"
+		}
+		instantTextBoxType = {
+			name = "solar_lb_neptune"
+			position = { x = 274 y = 574 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_NEPTUNE"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 84
+			maxHeight = 18
+			format = centre
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "solar_probe_detail_earth"
+		position = { x = 0 y = 0 }
+		size = { width = 2298 height = 1352 }
+		orientation = CENTER
+		origo = CENTER
+		moveable = no
+		clipping = yes
+
+		iconType = {
+			name = "solar_probe_detail_earth_frame"
+			position = { x = 0 y = 0 }
+			size = { width = 2298 height = 1352 }
+			spriteType = "GFX_tiled_window"
+		}
+		iconType = {
+			name = "solar_probe_detail_earth_bg"
+			position = { x = 8 y = 54 }
+			size = { width = 2282 height = 1286 }
+			spriteType = "GFX_solar_probe_bg"
+		}
+		instantTextBoxType = {
+			name = "solar_probe_detail_earth_title"
+			position = { x = 0 y = 14 }
+			font = "hoi_24header"
+			text = "SOLAR_PROBE_EARTH_TITLE"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 2298
+			maxHeight = 34
+			format = centre
+			alwaystransparent = yes
+		}
+		guiButtonType = {
+			name = "solar_close"
+			position = { x = 2194 y = 12 }
+			size = { width = 92 height = 32 }
+			buttonFont = "hoi_18b"
+			buttonText = "SOLAR_PROBE_CLOSE"
+		}
+		iconType = {
+			name = "solar_earth_ball"
+			position = { x = 120 y = 120 }
+			size = { width = 780 height = 780 }
+			spriteType = "GFX_solar_shade_earth"
+			scale = 0.7617
+		}
+		iconType = {
+			name = "solar_earth_panel"
+			position = { x = 980 y = 180 }
+			size = { width = 640 height = 780 }
+			spriteType = "GFX_tiled_window"
+		}
+		instantTextBoxType = {
+			name = "solar_earth_name"
+			position = { x = 1004 y = 204 }
+			font = "hoi_24header"
+			text = "SOLAR_PROBE_EARTH"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 592
+			maxHeight = 36
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "solar_earth_desc"
+			position = { x = 1004 y = 258 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_EARTH_DESC"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 592
+			maxHeight = 620
+			alwaystransparent = yes
+		}
+		guiButtonType = {
+			name = "solar_back_earth"
+			position = { x = 1004 y = 904 }
+			size = { width = 140 height = 36 }
+			buttonFont = "hoi_18b"
+			buttonText = "SOLAR_PROBE_BACK"
+		}
+	}
+
+	containerWindowType = {
+		name = "solar_probe_detail_mars"
+		position = { x = 0 y = 0 }
+		size = { width = 2298 height = 1352 }
+		orientation = CENTER
+		origo = CENTER
+		moveable = no
+		clipping = yes
+
+		iconType = {
+			name = "solar_probe_detail_mars_frame"
+			position = { x = 0 y = 0 }
+			size = { width = 2298 height = 1352 }
+			spriteType = "GFX_tiled_window"
+		}
+		iconType = {
+			name = "solar_probe_detail_mars_bg"
+			position = { x = 8 y = 54 }
+			size = { width = 2282 height = 1286 }
+			spriteType = "GFX_solar_probe_bg"
+		}
+		instantTextBoxType = {
+			name = "solar_probe_detail_mars_title"
+			position = { x = 0 y = 14 }
+			font = "hoi_24header"
+			text = "SOLAR_PROBE_MARS_TITLE"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 2298
+			maxHeight = 34
+			format = centre
+			alwaystransparent = yes
+		}
+		guiButtonType = {
+			name = "solar_close"
+			position = { x = 2194 y = 12 }
+			size = { width = 92 height = 32 }
+			buttonFont = "hoi_18b"
+			buttonText = "SOLAR_PROBE_CLOSE"
+		}
+		iconType = {
+			name = "solar_mars_ball"
+			position = { x = 120 y = 120 }
+			size = { width = 780 height = 780 }
+			spriteType = "GFX_solar_shade_mars"
+			scale = 0.7617
+		}
+		iconType = {
+			name = "solar_mars_panel"
+			position = { x = 980 y = 180 }
+			size = { width = 640 height = 780 }
+			spriteType = "GFX_tiled_window"
+		}
+		instantTextBoxType = {
+			name = "solar_mars_name"
+			position = { x = 1004 y = 204 }
+			font = "hoi_24header"
+			text = "SOLAR_PROBE_MARS"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 592
+			maxHeight = 36
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "solar_mars_desc"
+			position = { x = 1004 y = 258 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_MARS_DESC"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 592
+			maxHeight = 620
+			alwaystransparent = yes
+		}
+		guiButtonType = {
+			name = "solar_back_mars"
+			position = { x = 1004 y = 904 }
+			size = { width = 140 height = 36 }
+			buttonFont = "hoi_18b"
+			buttonText = "SOLAR_PROBE_BACK"
+		}
+	}
+
+	containerWindowType = {
+		name = "solar_probe_detail_jupiter"
+		position = { x = 0 y = 0 }
+		size = { width = 2298 height = 1352 }
+		orientation = CENTER
+		origo = CENTER
+		moveable = no
+		clipping = yes
+
+		iconType = {
+			name = "solar_probe_detail_jupiter_frame"
+			position = { x = 0 y = 0 }
+			size = { width = 2298 height = 1352 }
+			spriteType = "GFX_tiled_window"
+		}
+		iconType = {
+			name = "solar_probe_detail_jupiter_bg"
+			position = { x = 8 y = 54 }
+			size = { width = 2282 height = 1286 }
+			spriteType = "GFX_solar_probe_bg"
+		}
+		instantTextBoxType = {
+			name = "solar_probe_detail_jupiter_title"
+			position = { x = 0 y = 14 }
+			font = "hoi_24header"
+			text = "SOLAR_PROBE_JUPITER_TITLE"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 2298
+			maxHeight = 34
+			format = centre
+			alwaystransparent = yes
+		}
+		guiButtonType = {
+			name = "solar_close"
+			position = { x = 2194 y = 12 }
+			size = { width = 92 height = 32 }
+			buttonFont = "hoi_18b"
+			buttonText = "SOLAR_PROBE_CLOSE"
+		}
+		iconType = {
+			name = "solar_jupiter_ball"
+			position = { x = 120 y = 120 }
+			size = { width = 780 height = 780 }
+			spriteType = "GFX_solar_shade_jupiter"
+			scale = 0.7617
+		}
+		iconType = {
+			name = "solar_jupiter_panel"
+			position = { x = 980 y = 180 }
+			size = { width = 640 height = 780 }
+			spriteType = "GFX_tiled_window"
+		}
+		instantTextBoxType = {
+			name = "solar_jupiter_name"
+			position = { x = 1004 y = 204 }
+			font = "hoi_24header"
+			text = "SOLAR_PROBE_JUPITER"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 592
+			maxHeight = 36
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "solar_jupiter_desc"
+			position = { x = 1004 y = 258 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_JUPITER_DESC"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 592
+			maxHeight = 620
+			alwaystransparent = yes
+		}
+		guiButtonType = {
+			name = "solar_back_jupiter"
+			position = { x = 1004 y = 904 }
+			size = { width = 140 height = 36 }
+			buttonFont = "hoi_18b"
+			buttonText = "SOLAR_PROBE_BACK"
+		}
+	}
+
+	containerWindowType = {
+		name = "solar_probe_detail_saturn"
+		position = { x = 0 y = 0 }
+		size = { width = 2298 height = 1352 }
+		orientation = CENTER
+		origo = CENTER
+		moveable = no
+		clipping = yes
+
+		iconType = {
+			name = "solar_probe_detail_saturn_frame"
+			position = { x = 0 y = 0 }
+			size = { width = 2298 height = 1352 }
+			spriteType = "GFX_tiled_window"
+		}
+		iconType = {
+			name = "solar_probe_detail_saturn_bg"
+			position = { x = 8 y = 54 }
+			size = { width = 2282 height = 1286 }
+			spriteType = "GFX_solar_probe_bg"
+		}
+		instantTextBoxType = {
+			name = "solar_probe_detail_saturn_title"
+			position = { x = 0 y = 14 }
+			font = "hoi_24header"
+			text = "SOLAR_PROBE_SATURN_TITLE"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 2298
+			maxHeight = 34
+			format = centre
+			alwaystransparent = yes
+		}
+		guiButtonType = {
+			name = "solar_close"
+			position = { x = 2194 y = 12 }
+			size = { width = 92 height = 32 }
+			buttonFont = "hoi_18b"
+			buttonText = "SOLAR_PROBE_CLOSE"
+		}
+		iconType = {
+			name = "solar_saturn_ball"
+			position = { x = 120 y = 120 }
+			size = { width = 780 height = 780 }
+			spriteType = "GFX_solar_shade_saturn"
+			scale = 0.7617
+		}
+		iconType = {
+			name = "solar_saturn_panel"
+			position = { x = 980 y = 180 }
+			size = { width = 640 height = 780 }
+			spriteType = "GFX_tiled_window"
+		}
+		instantTextBoxType = {
+			name = "solar_saturn_name"
+			position = { x = 1004 y = 204 }
+			font = "hoi_24header"
+			text = "SOLAR_PROBE_SATURN"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 592
+			maxHeight = 36
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "solar_saturn_desc"
+			position = { x = 1004 y = 258 }
+			font = "hoi_16mbs"
+			text = "SOLAR_PROBE_SATURN_DESC"
+			borderSize = { x = 0 y = 0 }
+			maxWidth = 592
+			maxHeight = 620
+			alwaystransparent = yes
+		}
+		guiButtonType = {
+			name = "solar_back_saturn"
+			position = { x = 1004 y = 904 }
+			size = { width = 140 height = 36 }
+			buttonFont = "hoi_18b"
+			buttonText = "SOLAR_PROBE_BACK"
+		}
+	}
+
+}

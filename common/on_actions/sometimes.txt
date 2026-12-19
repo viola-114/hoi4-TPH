@@ -1,0 +1,31 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			ENG = {
+				country_event = {
+					id = civil_war.1	
+					days = 67
+				}
+			}
+			POR = {
+				country_event = {
+					id = civil_war.2	
+					days = 200
+				}
+			}
+			AZT = {
+				country_event = {
+					id = YDA_START.1
+					days = 351
+				}
+			}
+			FLO = {
+				country_event = {
+					id = NAR_CAB_GO.1
+					days = 387
+				}
+			}
+		}
+	}
+}
+

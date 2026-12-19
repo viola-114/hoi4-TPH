@@ -1,0 +1,29 @@
+state = {
+	id = 781
+	name = "STATE_781" # Niger
+	manpower = 543817
+	
+	state_category = rural
+
+	history = { 
+
+		owner =  SCS
+
+		victory_points = {
+			2056 1 # Niamey
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+
+		add_core_of = SCS
+		add_core_of = WAF
+	}
+
+	provinces = {
+		1975 2056 12707 14146 14170 14175 14184 14187 12762 15218 14104 14088 2001 14127 14157 7950 
+	}
+
+	local_supplies = 1.0 
+}

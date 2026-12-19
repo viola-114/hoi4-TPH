@@ -1,0 +1,10 @@
+set_politics = {
+	ruling_party = fascism
+	elections_allowed = no
+}
+
+set_popularities = {
+	fascism = 100
+}
+
+set_oob = ZHAZHASHI_1145

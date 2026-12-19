@@ -1,0 +1,5 @@
+MIN_welcome_clrflag = {
+	clr_global_flag = MING_WELCOME_1
+	clr_global_flag = MING_WELCOME_2
+	clr_global_flag = MING_WELCOME_3
+}

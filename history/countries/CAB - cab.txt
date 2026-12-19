@@ -1,0 +1,22 @@
+# CAB history overrides · emitted by 殷洲内容 export
+# Filename idiom `CAB - z<modname>.txt` · loads after vanilla `CAB - <Name>.txt`(z > U/G/F/etc 字母序覆盖)
+
+recruit_character = CAB_baka
+
+set_politics = {
+	ruling_party = communism
+	elections_allowed = no
+}
+
+set_popularities = {
+	communism = 100
+}
+
+set_stability = 0.64
+set_war_support = 0.76
+set_research_slots = 1
+oob = "CAB_war" 
+add_ideas = { gouyancanchuang }
+add_ideas = { autarkic_economy }
+add_ideas = { limited_conscription }
+set_oob = ZHAZHASHI_1145

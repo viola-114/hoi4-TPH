@@ -1,0 +1,25 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_PRY_minzu"
+		texturefile = "gfx/interface/PRY/minzu.dds"
+	}
+}
+spriteTypes = {
+	spriteType = {
+		name = "GFX_PRY_minzhu"
+		texturefile = "gfx/interface/PRY/minzhu.dds"
+	}
+}
+spriteTypes = {
+	spriteType = {
+		name = "GFX_PRY_ming"
+		texturefile = "gfx/interface/PRY/ming.dds"
+	}
+}
+spriteTypes = {
+	spriteType = {
+		name = "GFX_PRY_tianzhu"
+		texturefile = "gfx/interface/PRY/tianzhu.dds"
+	}
+}
+

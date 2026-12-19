@@ -1,0 +1,5 @@
+set_politics = {
+	ruling_party = neutrality
+}
+oob = "VAL_1636"
+set_oob = ZHAZHASHI_1145

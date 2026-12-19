@@ -1,0 +1,59 @@
+state = {
+	id = 1044
+	name = "STATE_1044"
+	manpower = 1010300
+	state_category = pastoral
+
+	history = {
+
+		owner =  MIN
+		add_core_of =  MIN
+		add_core_of =  MIN
+		add_core_of =  MIN
+
+		buildings = {
+			infrastructure = 1
+		}
+
+		victory_points = {
+			5100 1 #Wuwei
+		}
+		victory_points = {
+			5031 1 # Alxa Right Banner
+		}
+
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				MIN  = { transfer_state = PREV }
+				add_core_of =  MIN
+				remove_core_of =  MIN
+			}
+		}
+
+		1938.10.25 = {
+			if = {
+				limit = {
+					MIN  = {
+						has_dlc = "Waking the Tiger" 
+					}
+				}
+				MIN  = {
+					transfer_state = PREV
+				}
+			}
+		}
+
+	}
+
+	provinces = {
+		1630 5031 5057 5100  12327 12776 16783 16844 16857
+	}
+	
+	buildings_max_level_factor = 1.000
+	
+
+	local_supplies = 0.0 
+}

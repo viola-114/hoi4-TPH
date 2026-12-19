@@ -1,0 +1,81 @@
+add_namespace = MING.e.wenyuan
+country_event = {
+	id = MING.e.wenyuan.1
+	title = MING.e.wenyuan.1.t
+	desc = MING.e.wenyuan.1.d
+	is_triggered_only = yes
+	fire_only_once = no
+	option = {		
+		name = MING.e.wenyuan.1.a
+		country_event = MING.e.wenyuan.2
+	}
+}
+country_event = {
+	id = MING.e.wenyuan.2
+	title = MING.e.wenyuan.2.t
+	desc = MING.e.wenyuan.2.d
+	is_triggered_only = yes
+	fire_only_once = no
+	option = {
+		name = MING.e.wenyuan.2.a
+		country_event = MING.e.wenyuan.3
+	}
+}
+country_event = {
+	id = MING.e.wenyuan.3
+	title = MING.e.wenyuan.3.t
+	desc = MING.e.wenyuan.3.d
+	is_triggered_only = yes
+	fire_only_once = no
+	option = {
+		name = MING.e.wenyuan.3.a
+		country_event = MING.e.wenyuan.4
+	}
+}
+country_event = {
+	id = MING.e.wenyuan.4
+	title = MING.e.wenyuan.4.t
+	desc = MING.e.wenyuan.4.d
+	is_triggered_only = yes
+	fire_only_once = no
+	option = {
+		name = MING.e.wenyuan.4.a
+		country_event = MING.e.wenyuan.5
+	}
+}
+country_event = {
+	id = MING.e.wenyuan.5
+	title = MING.e.wenyuan.5.t
+	desc = MING.e.wenyuan.5.d
+	is_triggered_only = yes
+	fire_only_once = no
+	option = {
+		name = MING.e.wenyuan.5.a
+		country_event = MING.e.wenyuan.6
+	}
+}
+country_event = {
+	id = MING.e.wenyuan.6
+	title = MING.e.wenyuan.6.t
+	desc = MING.e.wenyuan.6.d
+	is_triggered_only = yes
+	fire_only_once = no
+	option = {
+		name = MING.e.wenyuan.6.a
+		country_event = MING.e.wenyuan.7
+	}
+}
+country_event = {
+	id = MING.e.wenyuan.7
+	title = MING.e.wenyuan.7.t
+	desc = MING.e.wenyuan.7.d
+	is_triggered_only = yes
+	fire_only_once = no
+	option = {
+		name = MING.e.wenyuan.7.a
+	}
+}
+#}
+#——————————————————————————————————————————————————
+#——————————————————————-
+#——————

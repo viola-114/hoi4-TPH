@@ -1,0 +1,15 @@
+state={
+	id=854
+	name="STATE_854"
+	provinces={
+		2057 4974 5027 10815 10901 13465 13473 13474 18548 18550 18564
+	}
+	history = {
+		owner =  NAJ
+		add_core_of =  NAJ
+	}
+	manpower=5000
+	state_category=pastoral
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

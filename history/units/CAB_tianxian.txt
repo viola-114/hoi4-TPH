@@ -1,0 +1,60 @@
+division_template = {
+	name = "应征兵"
+	regiments = {
+	
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 0 y = 2 }
+	}
+}
+units = {
+	division = {
+		name = "应征队"
+		location = 10380
+		division_template = "应征兵"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "应征队"
+		location = 7640
+		division_template = "应征兵"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "应征队"
+		location = 860
+		division_template = "应征兵"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "应征队"
+		location = 11509
+		division_template = "应征兵"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "应征队"
+		location = 9996
+		division_template = "应征兵"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "应征队"
+		location = 7118
+		division_template = "应征兵"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "应征队"
+		location = 1547
+		division_template = "应征兵"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+}

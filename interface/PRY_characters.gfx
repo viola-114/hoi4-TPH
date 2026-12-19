@@ -1,0 +1,30 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_PRY_anasaqi
+		texturefile = "gfx/leaders/PRY/portrait_PRY_anasaqi.png"
+	}
+	spriteType = {
+		name = GFX_portrait_PRY_aisitewan
+		texturefile = "gfx/leaders/PRY/portrait_PRY_aisitewan.png"
+	}
+	spriteType = {
+		name = GFX_portrait_PRY_luohasi
+		texturefile = "gfx/leaders/PRY/portrait_PRY_luohasi.png"
+	}
+	spriteType = {
+		name = GFX_portrait_PRY_kuxi
+		texturefile = "gfx/leaders/PRY/portrait_PRY_kuxi.png"
+	}
+	spriteType = {
+		name = GFX_portrait_PRY_kepan
+		texturefile = "gfx/leaders/PRY/portrait_PRY_kepan.png"
+	}
+	spriteType = {
+		name = GFX_portrait_PRY_kepan_jiang
+		texturefile = "gfx/leaders/PRY/portrait_PRY_kepan_jiang.png"
+	}
+	spriteType = {
+		name = GFX_portrait_YSA_puweibuluo
+		texturefile = "gfx/leaders/PRY/portrait_YSA_puweibuluo.png"
+	}
+}

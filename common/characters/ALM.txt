@@ -1,0 +1,15 @@
+characters = {
+	ALM_aermageluo = {
+		name = ALM_aermageluo
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALM/portrait_ALM_aermageluo.png"
+			}
+		}
+		country_leader = {
+			ideology = japan_militarism_ideology
+			id = -1
+		}
+	}
+}

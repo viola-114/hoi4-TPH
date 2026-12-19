@@ -1,0 +1,43 @@
+spriteTypes = {
+	# TNO 风格的底部大按钮（3 帧：常态/悬停/按下）
+	textSpriteType = {
+		name = "GFX_tph_lobby_button"
+		textureFile = "gfx/interface/tno_style/main_lobby_button.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	# 左侧一列小图标
+	spriteType = {
+		name = "GFX_tph_icon_settings"
+		texturefile = "gfx/interface/tno_style/icon_settings.dds"
+	}
+	spriteType = {
+		name = "GFX_tph_icon_credits"
+		texturefile = "gfx/interface/tno_style/icon_credits.dds"
+	}
+	spriteType = {
+		name = "GFX_tph_icon_career"
+		texturefile = "gfx/interface/tno_style/icon_career_profile.dds"
+	}
+	spriteType = {
+		name = "GFX_tph_icon_friends"
+		texturefile = "gfx/interface/tno_style/ui_friendo.dds"
+	}
+	spriteType = {
+		name = "GFX_tph_icon_nudge"
+		texturefile = "gfx/interface/tno_style/icon_nudge.dds"
+	}
+	spriteType = {
+		name = "GFX_tph_pic1"
+		texturefile = "gfx/interface/tno_style/frontend_pic_1.dds"
+	}
+	spriteType = {
+		name = "GFX_tph_pic2"
+		texturefile = "gfx/interface/tno_style/frontend_pic_2.dds"
+	}
+	spriteType = {
+		name = "GFX_tph_pic3"
+		texturefile = "gfx/interface/tno_style/frontend_pic_3.dds"
+	}
+}

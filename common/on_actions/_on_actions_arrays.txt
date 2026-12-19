@@ -1,0 +1,33 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			ENG = {
+				country_event = {
+					id = civil_war.1	
+					days = 67
+				}
+			}
+			MIN = {
+				country_event = {
+					id = MING.E.B.13
+					days = 40
+				}
+				country_event = {
+					id = MING.E.D.1
+					days = 35
+				}
+				news_event = {
+					id = MING.n.3
+					days = 91
+				}
+			}
+			POR = {
+				country_event = {
+					id = civil_war.2	
+					days = 200
+				}
+			}
+		}
+	}
+}
+

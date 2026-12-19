@@ -1,0 +1,33 @@
+state = {
+	id = 588
+	name = "STATE_588" # Semipalatinsk
+	
+	state_category = rural
+	
+	resources = {
+		chromium = 10 
+	}
+
+	history = {
+		owner =  MON
+
+		#victory_points = {
+		#	7350 1 # Kurchatov
+		#}
+
+		buildings = {
+			infrastructure = 2
+		}
+		
+		add_core_of = SIK
+		add_core_of = MON
+	}
+
+	provinces = {
+		12635 4867 1668 7784 10680 1864 12564 4674 12662
+	}
+	manpower = 429213
+	buildings_max_level_factor = 1.000
+
+	local_supplies = 0.0 
+}

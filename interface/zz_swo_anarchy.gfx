@@ -1,0 +1,7 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_swo_anarchy_banner"
+		texturefile = "gfx/interface/swo/swo_anarchy_banner.dds"
+	}
+}

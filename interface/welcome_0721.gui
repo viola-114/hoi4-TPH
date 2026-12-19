@@ -1,0 +1,87 @@
+
+guiTypes = {
+    containerWindowType = {
+        name = "MIN_WELCOME_0721"
+        position = { x = 0 y = 150 }
+        size = { width = 800 height = 600 }
+        orientation = CENTER
+        origo = CENTER
+        moveable = yes
+        buttonType = {
+            name = "MIN0721_LOGO_A1"
+            position = {
+                x = 100
+                y = -300
+            }
+            orientation = UPPER_LEFT
+            quadTextureSprite = "GFX_MIN0721_logo"
+            scale = 0.5
+        }
+        # ===== 标题文本 =====
+	    containerWindowType = {
+            name = "welcome_scroll_01_container"
+            position = { x = 202 y = 50 }
+            orientation = UPPER_LEFT
+            size = { width = 400 height = 65 }
+            background = {
+                name = "Background_01"
+                quadTextureSprite = "GFX_tiled_window_thin_border"
+            }
+            instantTextBoxType = {
+                name = "welcome_title_text"
+                position = { x = -200 y = 12 }
+                orientation = UPPER_LEFT
+                text = "WELCOME_MOD_TITLE"
+                font = "hoi_36header"
+                maxWidth = 800
+                maxHeight = 60
+                format = center
+                alwaystransparent = yes
+            }
+        }
+
+        # ===== 滚动文本容器 =====
+        containerWindowType = {
+	    moveable = yes
+            name = "welcome_scroll_container"
+            position = { x = 30 y = 100 }
+            orientation = UPPER_LEFT
+            size = { width = 740 height = 380 }
+            background = {
+                name = "Background"
+                quadTextureSprite = "GFX_tiled_window_thin_border"
+            }
+            verticalScrollbar = right_vertical_slider
+            scroll_wheel_factor = 40
+            smooth_scrolling = yes
+            drag_scroll = {
+				left
+			}
+            margin = { top = 10 bottom = 10 left = 15 right = 25 }
+
+            instantTextBoxType = {
+                name = "welcome_content_text"
+                position = { x = 10 y = 10 }
+                orientation = UPPER_LEFT
+                text = "WELCOME_MOD_DESCRIPTION"
+                font = "hoi_20bs"
+                maxWidth = 690
+                format = left
+                alwaystransparent = yes
+            }
+            
+            
+        }
+        buttonType = {
+            scale = 1
+            name = "MIN_WELCOME_0721_button_01"
+            position = { x = 250 y = 425 }
+            orientation = UPPER_LEFT
+            quadTextureSprite = "GFX_main_lobby_button"
+            clicksound = click_default
+            buttonText = "WELCOME_CLOSE_BUTTON"
+            buttonFont = "hoi_24header"
+        }
+        # ===== 返回按钮（放在最后，确保画在最上层） =====
+    }
+}

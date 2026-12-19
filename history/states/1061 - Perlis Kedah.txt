@@ -1,0 +1,41 @@
+state = {
+	id = 1061
+	name = "STATE_1061"
+	manpower = 323100
+	
+	state_category = town
+	
+	resources = {
+		rubber = 25
+	}
+
+	history = {
+
+		owner =  OPS
+		add_core_of =  OPS
+
+		victory_points = {
+			1291 1 # Alor Setar
+		}
+
+		victory_points = {
+			12144 1 # Kangar 
+		}
+
+		buildings = {
+
+			infrastructure = 1
+
+		}
+		
+		victory_points = {
+			7236 1 
+		}
+	}
+
+	provinces = {
+		1291 12144 19032 4297 1279 12131 19122 10156 7236 
+	}
+
+	local_supplies = 0.0 
+}

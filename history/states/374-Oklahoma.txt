@@ -1,0 +1,40 @@
+
+state={
+	id=374
+	name="STATE_374"
+	manpower = 2396039
+	
+	state_category = city
+	
+	resources={
+		oil=40 # was: 100 #2025-12-12: was: 60
+		aluminium=20 # was: 32
+	}
+
+
+	history={
+		owner =  INY
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			air_base = 2
+		}
+		add_core_of =  INY
+		victory_points = {
+			1806 1 
+		}
+
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 3
+			}
+		}
+
+	}
+
+	provinces={
+		1618 1806 2043 5103 6803 7945 8025 9822 10798 11743 4567 7485 7904 11802 12778
+	}
+
+	local_supplies=0.0 
+}

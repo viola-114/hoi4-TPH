@@ -1,0 +1,15 @@
+characters = {
+	CAB_baka = {
+		name = CAB_baka
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAB/portrait_CAB_baka.png"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			id = -1
+		}
+	}
+}

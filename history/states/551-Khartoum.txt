@@ -1,0 +1,26 @@
+
+state={
+	id=551
+	name = "STATE_551"
+	manpower = 821003
+
+	history={
+		owner =  NUB
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 2
+		}
+		
+		
+
+	}
+
+	provinces={
+		14312 18479 18514 18515 10745 4963 8105 12836 14433 14269 18485 18491 12796 18504 14254 18498 14246 18503 14227 18483 14241 
+	}
+	
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

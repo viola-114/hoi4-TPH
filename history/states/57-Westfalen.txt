@@ -1,0 +1,51 @@
+state = {
+	id = 57
+	name = "STATE_57"
+	manpower = 5109333
+	state_category = large_city
+
+	history = {
+		owner =  HAS
+
+		victory_points = {
+			495 5 # Dortmund
+		}
+
+		#victory_points = {
+		#	9509 1 # Hamm
+		#}
+
+		buildings = {
+
+			infrastructure = 4
+			arms_factory = 3
+			industrial_complex = 1
+			air_base = 3
+
+			# Möhne Reservoir
+			11431 = { dam = 1 }
+
+		}
+
+		victory_points = {
+			6469 10 # Essen
+		}
+		add_core_of = HAS
+		1939.1.1 = {
+			buildings = {
+				radar_station = 1
+				arms_factory = 6
+				industrial_complex = 3
+				3444 = {
+					bunker = 2
+				}
+			}
+		}
+	}
+
+	provinces = {
+		405 495 3355 3398 6535 6622 9443 9509 9547 11388 11431 15853 15854 18139 18141 529 9482 6570 6469 3512 3444 18143 
+	}
+
+	local_supplies = 0.0 
+}

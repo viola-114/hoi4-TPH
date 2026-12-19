@@ -1,0 +1,33 @@
+focus_tree = {
+	id = Nurgan_focustree_A
+	reset_on_civilwar = no
+	default = no
+	country = {
+		factor = 0
+		modifier = {
+			add = 91
+			tag = NRM
+		}
+	}
+	continuous_focus_position = {
+		x = 1200
+		y = 9178
+	}
+	#focus = {
+	#	id = NRM_FOCUS_REVOLUTION
+	#	icon = "GFX_focus_MYGO"
+	#	cost = 2
+	#	x = 1
+	#	y = 1
+	#	cancelable = no
+	#	completion_reward = {
+	#		custom_effect_tooltip = "NRM_FOCUS_REVOLUTION_tip"
+	#		country_event = {
+	#			id = NRM.e.8
+	#			days = 10
+	#		}
+	#		add_command_power = 10
+	#		add_war_support = 0.15
+	#	}
+	#}
+}

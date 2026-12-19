@@ -1,0 +1,13 @@
+l_english:
+ # Anarchy Diplomacy Screen
+ ANARCHY_TITLE:0 "Un Governed"
+ ANARCHY_HINT:0 "This is an ungoverned area. We cannot interact with them."
+ ANARCHY_IDEAS:0 "National Spirit"
+ ANARCHY_ECON:0 "Economy"
+ ANARCHY_READ:0 ">Read"
+ ANARCHY_LOGISTICS:0 "Open Logistics Menu"
+ ANARCHY_COLDWAR_TAB:0 "Cold War"
+ 
+ # National Spirit Description
+ anarchy_ungovernable:0 "Anarchy"
+ anarchy_ungovernable_desc:0 "There is no central government in this land. Various factions fight endlessly. Normal diplomatic interaction is impossible."

@@ -1,0 +1,6 @@
+objectTypes = {
+    pdxmesh = {
+        name = "ming_infantry"
+        meshfile = "gfx/models/ming_infantry.mesh"
+    }
+}

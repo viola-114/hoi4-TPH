@@ -1,0 +1,11 @@
+scripted_gui = {
+    PRY_decision_tab_ui = {
+        context_type = decision_category
+        window_name = "PRY_decision_tab_ui_panel"
+        
+        visible = {
+            always = yes
+        }
+        effects = { "PRY_decision_tab_ui_panel_click" = {} }
+    }
+}

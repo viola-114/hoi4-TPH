@@ -1,0 +1,174 @@
+division_template = { #六步
+	name = "PRS_1"
+	regiments = { 
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		location = 12356
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 517
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 12356
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 517
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 12356
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 517
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 16846
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 5025
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 7511
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 11849
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 16836
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 12356
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 517
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 12356
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 517
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 12356
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 517
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}
+units = {
+	division = {
+		location = 16846
+		division_template = PRS_1
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+		start_manpower_factor = 1
+	}
+}

@@ -1,0 +1,48 @@
+division_template = {
+	name = "探险队"
+	regiments = {
+		penal_battalion = { x = 0 y = 0 }
+		penal_battalion = { x = 0 y = 1 }
+		penal_battalion = { x = 1 y = 0 }
+		penal_battalion = { x = 1 y = 1 }
+	}
+	support = {
+	}
+}
+units = {
+	division = {
+		name = "探险一队"
+		location = 9834
+		division_template = "探险队"
+		start_experience_factor = 0.6
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "探险二队"
+		location = 1843
+		division_template = "探险队"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "探险三队"
+		location = 15277
+		division_template = "探险队"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "探险四队"
+		location = 9834
+		division_template = "探险队"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "探险五队"
+		location = 9834
+		division_template = "探险队"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.5
+	}
+}

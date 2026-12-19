@@ -1,0 +1,5 @@
+ESAT_GO = {
+    icon = GFX_decision_generic_operation
+    visible = { tag = PRY }
+    visible_when_empty = yes
+}

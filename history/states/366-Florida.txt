@@ -1,0 +1,32 @@
+
+state={
+	id=366
+	name="STATE_366"
+	manpower = 1468210
+	
+	state_category = city
+
+	history={
+		owner =  NAR
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			air_base = 8
+			1843 = {
+				naval_base = 5
+			}
+		}
+		add_core_of =  NAR
+		victory_points = {
+			1843 5 
+		}
+
+	}
+
+	provinces={
+		1843 4272 9834 15277
+	}
+	
+
+	local_supplies=10.0 
+}

@@ -1,0 +1,26 @@
+state = {
+	id = 786
+	name = "STATE_786" # Mauritanian Desert
+	manpower = 124200
+	
+	state_category = wasteland
+	impassable = yes
+	force_link_ownership_to = 557 # Mauritania
+
+	history = {
+
+		owner =  MOR
+
+		buildings = {
+			infrastructure = 0
+		}
+
+		add_core_of = MOR
+	}
+
+	provinces = {
+		1962 14253 14289 14376 14365 8035 17309 1958 14392 8088 10731 18056 14410
+	}
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,11 @@
+spriteTypes = {
+    spriteType = { name = "GFX_common" texturefile = "gfx/leaders/portraits/common.dds" }
+	spriteType = { name = "GFX_Anime_Liulang" texturefile = "gfx/leaders/portraits/liulang.dds" }
+	spriteType = { name = "GFX_Anime_Dalang" texturefile = "gfx/leaders/portraits/dalang.dds" }
+	spriteType = { name = "GFX_Anime_Fangdong" texturefile = "gfx/leaders/portraits/fangdong.dds" }
+	spriteType = { name = "GFX_Anime_Jiumao" texturefile = "gfx/leaders/portraits/jiumao.dds" }
+	spriteType = { name = "GFX_Anime_Niguizi" texturefile = "gfx/leaders/portraits/niguzi.dds" }
+	spriteType = { name = "GFX_Anime_Xingai" texturefile = "gfx/leaders/portraits/xingai.dds" }
+	spriteType = { name = "GFX_Anime_Guanxi" texturefile = "gfx/leaders/portraits/guanxi.dds" }
+	spriteType = { name = "GFX_Anime_Yaomao" texturefile = "gfx/leaders/portraits/yaomao.dds" }
+}

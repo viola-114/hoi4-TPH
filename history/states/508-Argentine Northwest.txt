@@ -1,0 +1,34 @@
+state = {
+	id = 508
+	name = "STATE_508" # Tucuman
+	manpower = 1141311
+	
+	state_category = town
+
+	history = {
+
+		owner =  ALM
+		add_core_of =  ALM
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		
+		victory_points = {
+			8216 5 
+		}
+
+		victory_points = {
+			13309 2 
+		}
+
+	}
+
+	provinces = {
+		8195 8216    13310 14899   14992 15082  15098 17485 17510 
+		8253 14991 15033 15068 15079
+	}
+
+	local_supplies = 0.0 
+}

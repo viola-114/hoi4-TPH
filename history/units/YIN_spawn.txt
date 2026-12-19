@@ -1,0 +1,62 @@
+division_template = {
+	name = "总督常备军"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+# 模板二：精锐党卫军
+division_template = {
+	name = "帝国党卫军"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	# --- 总督常备军（殖民地基础武装） ---
+	division = {
+		name = "第一殖民师"
+		location = 4799  
+		division_template = "总督常备军"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.6
+	}
+	division = {
+		name = "第二殖民师"
+		location = 11814 
+		division_template = "总督常备军"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.6
+	}
+	
+	# --- 帝国党卫军（大明派来的核心精锐） ---
+	division = {
+		name = "党卫军第一镇抚司"
+		location = 9814  
+		division_template = "帝国党卫军"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+}

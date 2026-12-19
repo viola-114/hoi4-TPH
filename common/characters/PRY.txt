@@ -1,0 +1,138 @@
+characters = {
+	PRY_anasaqi = {
+		name = PRY_anasaqi
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRY/portrait_PRY_anasaqi.png"
+			}
+			army = {
+				large = "gfx/leaders/PRY/portrait_PRY_anasaqi.png"
+			}
+		}
+		field_marshal = {
+			traits = { infantry_officer trait_reckless harsh_leader }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+}
+
+characters = {
+	PRY_aisitewan = {
+		name = PRY_aisitewan
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRY/portrait_PRY_aisitewan.png"
+			}
+			army = {
+				large = "gfx/leaders/PRY/portrait_PRY_aisitewan.png"
+			}
+		}
+		corps_commander = {
+			traits = { organizer war_hero }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+}
+
+characters = {
+	PRY_luohasi = {
+		name = PRY_luohasi
+		gender = female
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRY/portrait_PRY_luohasi.png"
+			}
+			army = {
+				large = "gfx/leaders/PRY/portrait_PRY_luohasi.png"
+			}
+		}
+		corps_commander = {
+			traits = { organizer urban_assault_specialist }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+}
+
+characters = {
+	PRY_kuxi = {
+		name = PRY_kuxi
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRY/portrait_PRY_kuxi.png"
+			}
+			army = {
+				large = "gfx/leaders/PRY/portrait_PRY_kuxi.png"
+			}
+		}
+		corps_commander = {
+			traits = { scavenger old_guard }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+}
+characters = {
+	kepan = {
+		name = kepan
+		desc = kepan_desc
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRY/portrait_PRY_kepan.png"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { cornered_fox idealist_revolutionary }
+			id = -1
+		}
+	}
+}
+
+characters = {
+	kepan_jiang = {
+		name = kepan_jiang
+		desc = kepan_desc
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRY/portrait_PRY_kepan_jiang.png"
+			}
+			army = {
+				large = "gfx/leaders/PRY/portrait_PRY_kepan_jiang.png"
+			}
+		}
+		field_marshal = {
+			traits = { organisational_leader unyielding_defender }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = -1
+		}
+	}
+}

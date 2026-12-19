@@ -1,0 +1,27 @@
+state={
+	id=1138
+	name="STATE_1138"
+	manpower = 456212
+	
+	state_category = city
+
+	history={
+		owner =  HAS
+		victory_points = { 12735 1 }
+
+		buildings = {
+			infrastructure = 3
+		}
+		add_core_of =  HAS
+		victory_points =  { 6666 5 }
+		victory_points =  {
+			3522 5 # Magdeburg
+		}
+	}
+	
+	provinces={
+    	11219 9456 18135 11359 3522 9560 6487
+    }	
+
+	local_supplies=0.0 
+}

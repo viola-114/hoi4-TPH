@@ -1,0 +1,23 @@
+state={
+	id=1137
+	name="STATE_1137"
+	manpower = 456212
+	
+	state_category = city
+
+	history={
+		owner =  GEN
+		victory_points = { 12735 1 }
+
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points =  { 6666 5 }
+	}
+	
+	provinces={
+         6666 6668 
+	} 
+
+	local_supplies=0.0 
+}

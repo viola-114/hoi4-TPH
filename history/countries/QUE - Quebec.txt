@@ -1,0 +1,20 @@
+# QUE history overrides · emitted by 殷洲内容 export
+# Filename idiom `QUE - z<modname>.txt` · loads after vanilla `QUE - <Name>.txt`(z > U/G/F/etc 字母序覆盖)
+# P1 minimal · recruit_character for new characters
+
+recruit_character = QUE_taka
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 100
+}
+set_stability = 0.88
+set_war_support = 0
+set_research_slots = 0
+add_ideas = { undisturbed_isolation }
+add_ideas = { autarkic_economy }
+set_oob = ZHAZHASHI_1145

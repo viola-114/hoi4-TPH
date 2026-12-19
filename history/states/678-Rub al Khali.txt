@@ -1,0 +1,23 @@
+state={
+	id=678
+	name="STATE_678"
+
+	history={
+		owner =  NAJ
+		buildings = {
+			infrastructure = 0
+
+		}
+
+		add_core_of =  NAJ
+	}
+
+	provinces={
+		12768 17963 17975
+	}
+	manpower=42
+	impassable = yes
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+	local_supplies=0.000
+}

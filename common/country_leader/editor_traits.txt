@@ -1,0 +1,7 @@
+leader_traits = {
+	CC_fortness_architect = {
+		ai_will_do = { factor = 1 }
+		war_support_factor = 0.05
+		stability_factor = 0.05
+	}
+}

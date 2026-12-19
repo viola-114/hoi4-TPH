@@ -1,0 +1,36 @@
+state = {
+	id = 509
+	name = "STATE_509" # Chaco Australis
+	manpower = 704241
+	
+	state_category = rural
+	
+	resources = {
+		tungsten = 30 # was: 46, then 35
+		steel = 4 # was: 8, then 6
+	}
+
+	history = {
+
+		owner =  ALM
+		
+
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+
+		victory_points = {
+			2106 1 
+		}
+		
+		controller=ALM
+		add_core_of=ALM
+	}
+
+	provinces = {
+		2106 2208 5143 5213 8169  14796 14890  14903   14980 14988 14990 15007 15042 15048 15051 15054 15055  15076 15078 15081 15083 15089 
+	}
+
+	local_supplies = 6.0 
+}

@@ -1,0 +1,33 @@
+
+state={
+	id=424
+	name="STATE_424" # Madras
+	manpower = 15791700
+
+	resources = {
+		coal = 3 #initial distribution
+	}
+	state_category = rural
+	
+
+	history={
+		owner =  GOC
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+
+		victory_points = {
+			8087 15 
+		
+		}
+		victory_points = { 12114 1 }
+		add_core_of = GOC
+	}
+
+	provinces={
+		4365 7340 1228 18963 4237 7297 18865 10255 10001 18860 11978 18875 1317 8087 1275 12114 4280 12462 10060 18838 
+	}
+
+	local_supplies=0.0 
+}

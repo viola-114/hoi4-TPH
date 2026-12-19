@@ -1,0 +1,38 @@
+
+state = {
+	id = 825
+	name = "STATE_825" # Nenets
+	manpower = 21795
+	
+	state_category = rural
+	
+	resources = {
+		oil = 7 # was: 8
+	}
+
+	history = {
+		victory_points = {
+			105 1 
+		}
+		owner =  WSI
+		buildings = {
+			infrastructure = 1
+			12530 = {
+				naval_base = 1
+			}
+			#
+			16817 = {
+				naval_base = 1
+			}
+
+		}
+		add_core_of =  NGR
+		add_core_of =  NGR
+	}
+
+	provinces = {
+		105 198 6040 9205 10207 11047 11119 11182 12530 16816 16817 16818 16820 16821 
+	}
+
+	local_supplies = 0.0 
+}

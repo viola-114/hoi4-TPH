@@ -1,0 +1,23 @@
+state = {
+	id = 886
+	name = "STATE_886"
+	manpower = 661102
+	state_category = pastoral
+	history = {
+		owner =  NUB
+		add_core_of =  SWO
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			12806 3 
+		}
+		add_core_of = NUB
+	}
+	provinces = {
+		1914 4918 10784 12862 12887 14192 18489 18509 18524 18530 18532 18534 18538 10743 18484 18488 18499 14205 12806 14225 18481 18513 14221 14193 18487 2088 18510 14233 2046 14252 18480 12881 12826 18506 18516 18496 18508 
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

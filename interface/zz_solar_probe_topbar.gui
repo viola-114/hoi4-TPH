@@ -1,0 +1,18 @@
+guiTypes = {
+	containerWindowType = {
+		name = "solar_probe_topbar"
+		position = { x = -470 y = 8 }
+		orientation = UPPER_RIGHT
+		origo = UPPER_RIGHT
+		moveable = no
+		size = { width = 46 height = 46 }
+		buttonType = {
+			name = "solar_open"
+			position = { x = 0 y = 0 }
+			size = { width = 46 height = 46 }
+			quadTextureSprite = "GFX_solar_probe_icon"
+			delayedTooltip = 0.05
+			tooltip = "SOLAR_PROBE_OPEN"
+		}
+	}
+}

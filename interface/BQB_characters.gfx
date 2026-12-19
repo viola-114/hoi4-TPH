@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_BQB_pilaoban
+		texturefile = "gfx/leaders/BQB/portrait_BQB_pilaoban.png"
+	}
+}

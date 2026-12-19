@@ -1,0 +1,39 @@
+state = {
+	id = 610
+	name = "STATE_610" # Jehol
+	manpower = 1975377
+	
+	state_category = pastoral
+
+	resources = {
+		oil = 1
+		coal = 1
+	}
+
+	history = {
+
+		owner =  MIN
+		add_core_of =  NRM
+		add_core_of =  NRM
+		add_core_of =  NRM
+
+		victory_points = {
+			11801 2 # Jehol
+		}
+
+		victory_points = {
+			934 1 # Chaoyang
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+
+	}
+
+	provinces = {
+		814 881 934 3814 3881 3934 3955 6898 6969 9873 9927 11801 11886 14627 19491 19514 
+	}
+
+	local_supplies = 0.0 
+}

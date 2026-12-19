@@ -1,0 +1,230 @@
+ideas = {
+	country = {
+		MIN_IDEA_BLUE_FORM = {
+			picture = MIN_BLUE_FORM
+			modifier = {
+				consumer_goods_expected_value = -0.02
+				consumer_goods_factor = -0.2
+				production_speed_buildings_factor = 0.2
+				industrial_capacity_factory = 0.2
+				production_factory_efficiency_gain_factor = 0.2
+				industrial_capacity_dockyard = 0.2
+				local_resources_factor = 0.25
+			}
+		}
+		MIN_IDEA_offical_power = {
+			picture = MIN_offical_power
+			modifier = {
+				consumer_goods_factor = 0.4
+				political_power_gain = -0.3
+				navy_advisor_cost_factor = 0.75
+				army_advisor_cost_factor = 0.75
+				air_advisor_cost_factor = 0.75
+			}
+		}
+		
+		MIN_IDEA_PEOPLE_POOR = {
+			picture = MIN_PEOPLE_POOR
+			modifier = {
+				stability_factor = -0.3
+				political_power_gain = -0.1
+				resistance_growth = 0.2
+				consumer_goods_factor = -0.15
+				compliance_growth = -0.02
+			}
+		}
+		MIN_IDEA_AIR_LLLLL = {
+			picture = MIN_AIR_LLLLL
+			modifier = {
+				air_doctrine_cost_factor = 0.5
+				air_ace_generation_chance_factor = -0.5
+				air_accidents_factor = 0.3
+			}
+		}
+		MIN_IDEA_YONGLE_BOOK = {
+			picture = MIN_YONGLE_BOOK
+			modifier = {
+				research_speed_factor = 0.75
+				stability_factor = 0.2
+			}
+		}
+		MIN_IDEA_SEA_LLLL = {
+			picture = MIN_SEA_LLLL
+			modifier = {
+				naval_morale_factor = -0.3
+				naval_damage_factor = -0.3
+				industrial_capacity_dockyard = -0.3
+				naval_defense_factor = -0.3
+				naval_speed_factor = -0.3
+				navy_max_range = -0.3
+			}
+		}
+		MIN_ACCELERATE_PRODUCTION = {
+			picture = GFX_idea_generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.025
+				stability_weekly = -0.001
+			}
+		}
+		#MIN_IDEA_ECONOMIC_CRISIS = {#经济危机
+		#	picture = ""
+		#	modifier = {
+		#		consumer_goods_factor = 0.6
+		#		state_production_speed_arms_factory_factor = -0.2
+		#		production_speed_buildings_factor = -0.3
+		#		monthly_population = -0.3
+		#	}
+		#}
+		MIN_IDEA_elite_troops_capable_generals = {
+			picture = 0
+			modifier = {
+				land_mastery_gain_factor = 0.1
+				experience_gain_army_factor = 0.1
+				experience_gain_factor = 0.1
+				army_leader_start_attack_level = 1
+				army_leader_start_defense_level = 1
+				army_leader_start_logistics_level = 1
+				army_leader_start_planning_level = 1
+			}
+		}
+		MIN_IDEA_TOTTERING_ECONOMY = {#摇摇欲坠的经济
+			picture = GFX_idea_generic_economic_crisis
+			modifier = {
+				consumer_goods_expected_value = 0.05
+				consumer_goods_factor = 0.75
+				production_speed_buildings_factor = -0.2
+				production_factory_max_efficiency_factor = -0.25
+				production_factory_efficiency_gain_factor = -0.3
+				industrial_capacity_dockyard = -0.3
+				industrial_capacity_factory = -0.3
+				local_resources_factor = -0.5
+			}
+		}
+		MIN_IDEA_INCREASE_ARMY = {
+			picture = GFX_idea_generic_army_asia_1
+			modifier = {
+				mobilization_speed = 0.2
+			}
+		}
+		MIN_IDEA_GARRISON_WEISUO = {
+			picture = GFX_idea_generic_army_asia_1
+			modifier = {
+				conscription = 0.015
+				mobilization_speed = 0.2
+				training_time_factor = -0.15
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_morale_factor = 0.15
+				consumer_goods_factor = 0.05
+			}
+		}
+		MIN_IDEA_MILITART_CORRUPTION = {
+			picture = GFX_idea_MIN_MILITART_CORRUPTION
+			modifier = {
+				land_doctrine_cost_factor = 0.5
+				land_reinforce_rate = -0.15
+				army_attack_factor = -0.2
+				army_defence_factor = -0.2
+				breakthrough_factor = -0.3
+				army_non_core_attack_factor = -0.4
+				army_non_core_defence_factor = -0.4
+				army_speed_factor = -0.2
+				dig_in_speed_factor = -0.3
+				max_dig_in = -2
+				army_org_factor = -0.3
+				army_org_regain = -0.3
+				supply_consumption_factor = 0.75
+				winter_attrition_factor = 0.2
+				heat_attrition = 0.2
+				training_time_factor = 0
+				army_core_attack_factor = 0
+				army_core_defence_factor = 0
+				army_fuel_consumption_factor = 0
+				conscription = 0
+				mobilization_speed = 0
+				weekly_manpower = 0
+			}
+		}
+		MIN_IDEA_old_appearance = {
+			picture = GFX_idea_generic_army_asia_1
+			modifier = {
+				dig_in_speed_factor = 0.2
+				experience_loss_factor = -0.2
+			}
+		}
+		MIN_IDEA_new_appearance = {
+			picture = GFX_idea_MIN_MILITART_CORRUPTION
+			modifier = {
+				dig_in_speed_factor = 0.2
+				experience_loss_factor = -0.2
+				land_reinforce_rate = 0.1
+				experience_gain_army_factor = 0.1
+				experience_gain_factor = 0.1
+				army_leader_start_attack_level = 1
+				army_leader_start_defense_level = 1
+				army_leader_start_logistics_level = 1
+				army_leader_start_planning_level = 1
+			}
+		}
+		MIN_IDEA_new_appearance_B = {
+			picture = GFX_idea_MIN_offical_power
+			modifier = {
+				dig_in_speed_factor = 0.2
+				experience_loss_factor = -0.2
+				land_reinforce_rate = 0.1
+				experience_gain_army_factor = 0.2
+				experience_gain_factor = 0.2
+				army_leader_start_attack_level = 1
+				army_leader_start_defense_level = 1
+				army_leader_start_logistics_level = 1
+				army_leader_start_planning_level = 1
+				command_power_gain_mult = 0.1
+			}
+		}
+		MIN_IDEA_swarming = {
+			picture = GFX_idea_MIN_BLUE_FORM
+			modifier = {
+				recon_factor = 0.3
+				max_dig_in = 1
+				army_speed_factor = 0.1
+				breakthrough_factor = 0.1
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				motorized_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		}
+		MIN_IDEA_COLLAPSED_TRANSPORTATION = {
+			picture = GFX_0721
+			modifier = {
+				supply_consumption_factor = 0.1
+				consumer_goods_factor = 0.1
+			}
+		}
+		MIN_SOLVE_LEE_REVOLUTION = {
+			picture = 0721
+			modifier = {
+				army_org_factor = 0.45
+			}
+			targeted_modifier = {
+				tag = PRS
+				attack_bonus_against = 75
+				defense_bonus_against = 75
+			}
+		}
+	}
+}

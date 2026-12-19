@@ -1,0 +1,15 @@
+capital = 16 
+set_oob = ZHAZHASHI_1145
+recruit_character = Louis_13
+set_popularities = { Conservatism = 35 Despotism = 30 reactionism = 10 Revolutionism = 5 Radicalism = 10 Moderatism = 10 }
+set_stability = 0.25
+set_war_support = 0.45
+add_ideas = { limited_conscription }
+add_ideas = { bishop_chancellor }
+add_ideas = { Pain_of_FRASPR_war }
+add_ideas = { Franch_armed_forces }
+add_ideas = { Kingdom_chess }
+add_ideas = { Chaotic_socio_economy }
+add_ideas = { farmers_dissatisfaction }
+set_politics = { ruling_party = Despotism last_election = "1636.1.1" election_frequency = 48 }
+set_research_slots = 3

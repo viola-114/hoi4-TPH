@@ -1,0 +1,5 @@
+# 无政府面板的可见性判断
+# 直接把 original_tag 写在 scripted_gui 的 visible 里不生效，必须包成 scripted trigger 再引用
+SWO_is_anarchy_visible = {
+	original_tag = SWO
+}

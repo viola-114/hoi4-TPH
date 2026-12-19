@@ -1,0 +1,15 @@
+characters = {
+	YIN_zhengheyuan = {
+		name = YIN_zhengheyuan
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/YIN/portrait_YIN_zhengheyuan.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			id = -1
+		}
+	}
+}

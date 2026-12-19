@@ -1,0 +1,186 @@
+continent = {
+	name = north_america
+	army = {
+		male = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+		female = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+		female = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+	}
+	operative = {
+		male = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+		female = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+	}
+	scientist = {
+		male = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+		female = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+	}
+}
+continent = {
+	name = south_america
+	
+	army = {
+		male = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+		female = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+		female = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+	}
+
+	operative = {
+		male = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+		female = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+	}
+	
+	scientist = {
+		male = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+		female = {
+			"GFX_Anime_Liulang"
+			"GFX_Anime_Dalang"
+			"GFX_Anime_Fangdong"
+			"GFX_Anime_Jiumao"
+			"GFX_Anime_Niguizi"
+			"GFX_Anime_Xingai"
+			"GFX_Anime_Guanxi"
+			"GFX_Anime_Yaomao"
+		}
+	}
+}

@@ -1,0 +1,28 @@
+
+state={
+	id=385
+	name="STATE_385"
+	manpower = 953785
+	
+	state_category = town
+
+	history={
+		owner =  YIN
+		buildings = {
+			infrastructure = 3 #was: 5
+			industrial_complex = 1
+			air_base = 6
+		}
+		add_core_of =  YIN
+		victory_points = {
+			3513 1 
+		}
+
+	}
+
+	provinces={
+		505 528 1414 3471 3513 4274 4328 4347 4380 7398 10151 10305 11495 11733 12281
+	}
+
+	local_supplies=0.0 
+}

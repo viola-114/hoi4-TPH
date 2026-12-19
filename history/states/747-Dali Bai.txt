@@ -1,0 +1,44 @@
+state={
+	id=747
+	name="STATE_747"
+	provinces={
+		1082 1934 4318 4425 4559 4937 4996 5009 7965 7976 8063 8126 8425 8531 10413 10863 10920 12789 12898 19042 19068 19080 19622 19625 19643 19653 19655 19665 19674 19683 19705 19731 19737 19745 19788 19793 19795
+	}
+	manpower=1000000
+	buildings_max_level_factor=1.000
+	state_category = pastoral
+	history={
+		owner =  MIN
+		add_core_of =  MIN
+		add_core_of =  MIN
+		add_core_of =  MIN
+		victory_points = {
+			7965 3 
+		}
+		victory_points = {
+			4425 1 
+		}
+		buildings = {
+			infrastructure = 2
+		}
+		1938.10.25 = {
+			if = {
+				limit = {
+					MIN  = {
+						has_dlc = "Waking the Tiger" 
+					}
+
+				}
+				MIN  = {
+					transfer_state = PREV
+
+				}
+
+			}
+
+		}
+
+	}
+
+	local_supplies=0.0 
+}

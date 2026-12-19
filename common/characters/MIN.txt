@@ -1,0 +1,16 @@
+characters = {
+	MIN_CHONGZHEN = {
+		name = MIN_CHONGZHEN
+		portraits = {
+			civilian = {
+				large = "GFX_CHA_MIN_CHONGZHEN_A"
+			}
+		}
+		country_leader = {
+			id = -1
+			expire = 1976.1.1
+			desc = MIN_CHONGZHEN_desca
+			ideology = conservatism_sub
+		}
+	}
+}

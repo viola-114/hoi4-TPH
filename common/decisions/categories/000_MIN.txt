@@ -1,0 +1,46 @@
+MIN_wenyuan_pavilion = {
+	visible = {#满足条件即可显示决议（开局）
+		always = no
+	}
+	icon = GFX_decision_generic_political_rally
+	allowed = {
+		always = no
+	}
+	priority = 0
+}
+MIN_DEBUG_ZZS = {
+	visible = {
+		always = no
+	}
+	allowed = {
+		is_debug = yes
+		original_tag = MIN
+	}
+	priority = 9178
+}
+MIN_ECONOMIC_CRISIS = {
+	scripted_gui = MIN_ECONOMIC_CRISIS_GUI
+	allowed = {
+		original_tag = MIN
+	}
+	visible = {#满足条件即可显示决议（开局）
+		original_tag = MIN
+		has_completed_focus = MIN_FOCUS_A_PILE_OF_CHIANG
+	}
+	visible_when_empty = yes
+}
+MIN_ECONOMIC_REFORM = {
+	visible = {#满足条件即可显示决议（开局）
+		always = no
+	}
+	icon = ger_mefo_bills
+	picture = GFX_decision_cat_generic_mefo_bills
+}
+MIN_NURGAN_WAR = {
+	allowed = {
+		original_tag = MIN
+	}
+	visible_when_empty = yes
+	icon = GFX_decision_category_infiltration
+	picture = GFX_decision_cat_picture_chi_infiltration
+}

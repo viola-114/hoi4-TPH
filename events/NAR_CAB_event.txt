@@ -1,0 +1,55 @@
+add_namespace = NAR_CAB_GO
+country_event = {
+	id = NAR_CAB_GO.1
+	title = NAR_CAB_GO.1.t
+	desc = NAR_CAB_GO.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = NAR_CAB_GO.1.a
+	}
+	immediate = { 
+        hidden_effect = { 
+            CAB = { 
+                declare_war_on = { 
+                    target = FLO 
+                    type = annex_everything 
+                } 
+            } 
+            NAR = { 
+                declare_war_on = { 
+                    target = FLO 
+                    type = annex_everything 
+                } 
+            } 
+        } 
+    }
+	hidden = yes
+}
+news_event = {
+	id = NAR_CAB_GO.2
+	title = NAR_CAB_GO.2.t
+	desc = NAR_CAB_GO.2.d
+	picture = GFX_news_event_004
+	is_triggered_only = yes
+	option = {
+		name = NAR_CAB_GO.2.a
+	}
+}
+country_event = {
+	id = NAR_CAB_GO.3
+	title = NAR_CAB_GO.3.t
+	desc = NAR_CAB_GO.3.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = NAR_CAB_GO.3.a
+	}
+	hidden = yes
+    immediate = { 
+		hidden_effect = {
+			CAB = { load_oob = CAB_tianxian }
+            NAR = { declare_war_on = { target = CAB type = annex_everything } load_oob = NAR_tianxian }
+		}
+    }
+}

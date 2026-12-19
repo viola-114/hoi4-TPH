@@ -1,0 +1,2 @@
+capital = 617
+set_oob = ZHAZHASHI_1145

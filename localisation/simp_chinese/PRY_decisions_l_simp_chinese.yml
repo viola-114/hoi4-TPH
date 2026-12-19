@@ -1,0 +1,24 @@
+﻿l_simp_chinese:
+ PRY_YIN: "驱逐郑匪"
+ PRY_YIN_desc: "郑和远在这片土地上的统治结束了"
+ PRY_YSA: "收拾叛徒"
+ PRY_YSA_desc: "该死的普韦布洛"
+ one_YIN: "殷洲事务"
+ PRY_NEW_guo: "成立殷地人民共和国"
+ PRY_NEW_guo_desc: "为殷地安人欢呼吧！"
+ ESAT_GO: "东进运动"
+ GOGOGOESAT: "向[FROM.GetName]进军"
+ GOGOGOESAT_desc: "科潘同志号召我们：把革命的火种播撒过去！在[FROM.GetName]的荒野与城镇中，将那些被遗弃的土地重新交还给殷地安人民，建立我们自己的殷地安祖国！"
+ expanding: "正在向东进军"
+ NEW_PRY: "我们已经独立"
+ decision_cost_CP_100:0 "国家动力: £active_button [?national_drive|0]"
+ decision_cost_CP_110:0 "£active_button §Y10§!"
+ decision_cost_CP_110_blocked:0 "£active_button §R10§!"
+ decision_cost_CP_110_tooltip:0 "需要 £active_button §Y10§! 点国家动力"
+ decision_cost_CP_200:0 "§Y影响力:[?anasaqi_influence|0]§!"
+ decision_cost_CP_210:0 "§Y影响力:[?puweibuluo_influence|0]§!"
+ decision_cost_CP_220:0 "§Y影响力:[?limazi_influence|0]§!"
+ decision_cost_CP_230:0 "§Y影响力:[?yangren_influence|0]§!"
+
+
+

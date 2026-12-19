@@ -1,0 +1,31 @@
+
+state={
+	id=482
+	name="STATE_482"
+	manpower = 520751
+	
+	state_category = rural
+
+	history={
+		owner =  AZT
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of =  AZT
+
+		victory_points = {
+			8097 10
+		}
+		victory_points = {
+			10830 10
+		}
+		add_core_of = YDA
+	}
+
+	provinces={
+		2037 4898 8097 10830 10916 12745 12850 12897 17326 1954 4955 5038 10894 10740
+	}
+	
+
+	local_supplies=0.0 
+}

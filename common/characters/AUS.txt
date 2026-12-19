@@ -1,0 +1,11 @@
+characters = {
+	AUS_Ferdinand_2 = {
+		name = AUS_Ferdinand_2
+		country_leader = {
+			traits = { Great_legislator The_imperator }
+			expire = datetime_field
+			desc = "AUS_Ferdinand_2_desc"
+			ideology = despotism_sub
+		}
+	}
+}

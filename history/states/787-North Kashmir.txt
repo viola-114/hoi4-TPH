@@ -1,0 +1,25 @@
+state={
+	id=787
+	name="STATE_787" # Northern Kashmir
+	manpower = 1672000
+	
+	state_category = rural
+
+	history={
+		
+		owner =  TIB
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of =  SIK
+		add_claim_by =  SIK
+		add_core_of =  SIK
+		add_core_of =  SIK  
+	}
+
+	provinces={
+		2041 10821 15552 16008 16012
+	}
+
+	local_supplies=0.0 
+}

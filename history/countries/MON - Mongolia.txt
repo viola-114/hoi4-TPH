@@ -1,0 +1,3 @@
+capital = 330
+#set_oob = MON_1936
+set_oob = ZHAZHASHI_1145

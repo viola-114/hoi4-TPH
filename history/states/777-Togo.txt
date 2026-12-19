@@ -1,0 +1,29 @@
+state={
+	id=777
+	name="STATE_777"
+
+	history={
+		owner =  POR
+		add_core_of =  SHD
+		buildings = {
+			infrastructure = 2
+
+			10862 = {
+				naval_base = 2
+			}
+		}
+
+		victory_points = {
+			10862 2 # Accra 
+		}
+	}
+
+	provinces={
+		12742 15281 15423 10862 19318 
+	}
+	manpower=1101346
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+
+	local_supplies=0.0 
+}

@@ -1,0 +1,30 @@
+
+state={
+	id=384
+	name="STATE_384"
+	manpower = 1377962
+	
+	state_category = large_town
+
+	history={
+		owner =  INY
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of =  INY
+		victory_points = {
+			12586 1 
+		}
+
+		victory_points = {
+			1836 1 
+		}
+	}
+
+	provinces={
+		1683 3855 7852 12516 12586 7771 10569 12667 10595 12620 7862 4880 10685 3719 1752 4772 1836
+	}
+
+	local_supplies=0.0 
+}

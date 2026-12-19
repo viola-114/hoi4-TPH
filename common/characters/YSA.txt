@@ -1,0 +1,15 @@
+characters = {
+	puweibuluo = {
+		name = puweibuluo
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_YSA_puweibuluo"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			id = -1
+		}
+	}
+}

@@ -1,0 +1,27 @@
+
+state = {
+	id = 157
+	name = "STATE_157"
+	manpower = 2979335
+	
+	state_category = city
+
+	history = {
+		owner =  TTS
+		buildings = {
+			infrastructure = 3 #was: 6
+			industrial_complex = 1
+			6831 = {
+				naval_base = 1
+			}
+		}
+		add_core_of =  TTS
+		add_core_of =  TTS
+	}
+
+	provinces = {
+		963 3923 3966 6831 9838 14656 14658
+	}
+
+	local_supplies = 0.0 
+}

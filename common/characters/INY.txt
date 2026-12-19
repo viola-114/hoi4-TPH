@@ -1,0 +1,14 @@
+characters = {
+	INY_common = {
+		name = INY_common
+		portraits = { 
+		    civilian = { 
+			    large = "GFX_common" 
+			}
+		}
+		country_leader = {
+			ideology = anarchist_communism
+            id = -1
+		}
+	}
+}

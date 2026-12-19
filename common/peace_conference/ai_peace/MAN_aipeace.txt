@@ -1,0 +1,14 @@
+peace_ai_desires = {
+	MAN_annex_allstate_ofMIN = {
+		peace_action_type = { take_states }
+		enable = {
+			FROM.FROM.FROM = {
+				is_core_of = MAN
+			}
+			ROOT = {
+				original_tag = MAN
+			}
+		}
+		ai_desire = 1000
+	}
+}

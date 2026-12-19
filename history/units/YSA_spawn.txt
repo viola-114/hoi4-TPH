@@ -1,0 +1,64 @@
+division_template = {
+	name = "国民卫队"
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 1 y = 1 }
+		militia = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "地方警备队"
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+		militia = { x = 1 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "第一国民卫队师"
+		location = 7315  # ⚠️ 
+		division_template = "国民卫队"
+		start_experience_factor = 0.4   
+		start_equipment_factor = 0.8   
+	}
+	division = {
+		name = "第二国民卫队师"
+		location = 7315 
+		division_template = "国民卫队"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "第三国民卫队师"
+		location = 7315 
+		division_template = "国民卫队"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.8
+	}
+	
+	# --- 地方警备序列 ---
+	division = {
+		name = "第一大队"
+		location = 12211  
+		division_template = "地方警备队"
+		start_experience_factor = 0.2   
+		start_equipment_factor = 0.5    
+	}
+	division = {
+		name = "第二大队"
+		location = 12211  
+		division_template = "地方警备队"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+}

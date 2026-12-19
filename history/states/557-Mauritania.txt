@@ -1,0 +1,23 @@
+
+state={
+	id=557
+	name="STATE_557" # Mauritania
+	manpower = 225000
+	
+	state_category = pastoral
+
+	history={
+		owner =  MLI
+		buildings = {
+			infrastructure = 1
+		}
+
+		add_core_of = MLI
+	}
+
+	provinces={
+		5077 14248 14266 18009 18015 18032 18021 15424 14209 12710 
+	}
+
+	local_supplies=0.0 
+}

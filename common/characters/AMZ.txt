@@ -1,0 +1,15 @@
+characters = {
+	AMZ_pisaluo = {
+		name = AMZ_pisaluo
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AMZ/portrait_AMZ_pisaluo.png"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			id = -1
+		}
+	}
+}

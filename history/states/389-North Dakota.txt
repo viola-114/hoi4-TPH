@@ -1,0 +1,28 @@
+
+state={
+	id=389
+	name="STATE_389"
+	manpower = 680844
+	state_category = rural
+	resources={
+		steel=17 # was: 24
+		oil=7 # was: 10
+		coal = 12 # initial distribution = with infra 25.2 / 1280 total
+	}
+
+	history={
+		owner =  INY
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of =  INY
+
+	}
+
+	provinces={
+		1870 4759 10709 12685 1788 1848 4790 7883 10706 12145 12603 3721 12688 7877
+	}
+
+	local_supplies=9.0 
+}

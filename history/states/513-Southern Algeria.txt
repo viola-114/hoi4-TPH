@@ -1,0 +1,25 @@
+
+state={
+	id=513
+	name="STATE_513" # Tlmecen
+	manpower = 811486
+	
+	state_category = wasteland
+
+	history={
+		owner =  BBE
+		victory_points = {
+			12034 1 
+		}
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = BBE
+	}
+
+	provinces={
+		1126 1967 4970 5053 7149 9943 9960 12888 13074 14223 15113 18010 18013 18022 18028 18045 18053 4018 18047 18031 12018 18044 
+	}
+
+	local_supplies=0.0 
+}

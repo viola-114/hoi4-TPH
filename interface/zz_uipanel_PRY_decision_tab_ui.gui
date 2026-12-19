@@ -1,0 +1,78 @@
+# generated-by: ui-panels builder · token=PRY_decision_tab_ui · ONE-WAY
+guiTypes = {
+	containerWindowType = {
+		name = "PRY_decision_tab_ui_panel"
+		position = { x = 13 y = 204.259909 }
+		size = { width = 492.289785 height = 536.746135 }
+		orientation = "UPPER_LEFT"
+		instantTextBoxType = { name = "anasaqi_minzu" position = { x = -187.644892 y = -40.234161 } orientation = "CENTER" origo = "UPPER_LEFT" text = "民族解放运动" font = "loadscreen_tip" size = { width = 120 height = 18 } }
+		instantTextBoxType = { name = "puweibul_minzu" position = { x = 28.355108 y = -40.234161 } orientation = "CENTER" origo = "UPPER_LEFT" text = "和平民主运动" font = "loadscreen_tip" size = { width = 120 height = 18 } }
+		instantTextBoxType = { name = "limazi_ming" position = { x = -187.644892 y = 199.765839 } orientation = "CENTER" origo = "UPPER_LEFT" text = "日月工人党" font = "loadscreen_tip" size = { width = 120 height = 18 } }
+		instantTextBoxType = { name = "kaerfute_yang" position = { x = 28.355108 y = 199.765839 } orientation = "CENTER" origo = "UPPER_LEFT" text = "自由天主协同会" font = "loadscreen_tip" size = { width = 120 height = 18 } }
+		instantTextBoxType = { name = "guojiadongli" position = { x = -205.644892 y = -256.234161 } orientation = "CENTER" origo = "UPPER_LEFT" text = "decision_cost_CP_100" font = "hoi_18" size = { width = 275 height = 23 } tooltip = "" scale = 2 }
+		iconType = {
+			name = "PRY_decision_tab_ui_toumei"
+			position = { x = -214.644892 y = -230.234161 }
+			size = { width = 180 height = 180 }
+			orientation = "CENTER"
+			spriteType = "GFX_PRY_minzu"
+			scale = 0.25
+		}
+		iconType = {
+			name = "PRY_decision_tab_ui_toumei_2"
+			position = { x = 2.355108 y = -244.234161 }
+			size = { width = 180 height = 180 }
+			orientation = "CENTER"
+			spriteType = "GFX_PRY_minzhu"
+			scale = 0.25
+		}
+		iconType = {
+			name = "PRY_decision_tab_ui_toumei_3"
+			position = { x = -214.644892 y = 9.765839 }
+			size = { width = 180 height = 180 }
+			orientation = "CENTER"
+			spriteType = "GFX_PRY_ming"
+			scale = 0.25
+		}
+		iconType = {
+			name = "PRY_decision_tab_ui_toumei_2_2"
+			position = { x = 11.355108 y = 19.765839 }
+			size = { width = 170 height = 170 }
+			orientation = "CENTER"
+			spriteType = "GFX_PRY_tianzhu"
+			scale = 0.25
+		}
+		instantTextBoxType = {
+			name = "PRY_decision_tab_ui_panel_anasaqi_influence"
+			position = { x = -187.644892 y = -17 }
+			size = { width = 200 height = 20 }
+			text = "decision_cost_CP_200"
+			font = "Main_14"
+			orientation = "CENTER"
+		}
+		instantTextBoxType = {
+			name = "PRY_decision_tab_ui_panel_puweibuluo_influence"
+			position = { x = 29 y = -17 }
+			size = { width = 200 height = 20 }
+			text = "decision_cost_CP_210"
+			font = "Main_14"
+			orientation = "CENTER"
+		}
+		instantTextBoxType = {
+			name = "PRY_decision_tab_ui_panel_limazi_influence"
+			position = { x = -187.644892 y = 223.765839 }
+			size = { width = 200 height = 20 }
+			text = "decision_cost_CP_220"
+			font = "Main_14"
+			orientation = "CENTER"
+		}
+		instantTextBoxType = {
+			name = "PRY_decision_tab_ui_panel_yangren_influence"
+			position = { x = 29 y = 223 }
+			size = { width = 200 height = 20 }
+			text = "decision_cost_CP_230"
+			font = "Main_14"
+			orientation = "CENTER"
+		}
+	}
+}

@@ -1,0 +1,11 @@
+characters = {
+	BAB_PI = {
+		name = BAB_PI
+		portraits = { civilian = { large = "GFX_portrait_BQB_pilaoban" } }
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {  }
+			expire = "1965.1.1.1"
+		}
+	}
+}

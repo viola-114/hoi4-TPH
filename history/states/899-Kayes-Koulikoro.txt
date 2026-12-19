@@ -1,0 +1,24 @@
+state={
+	id=899
+	name="STATE_899"
+	manpower = 1163674
+	state_category = pastoral
+
+	history={
+		owner =  MLI
+		
+		buildings = {
+			infrastructure = 2
+
+		}
+
+		add_core_of = MLI
+	}
+
+	provinces={
+		2012 10812 10829 10915 12751 12838 14149 14165 14178 14182 14186 14194 15206 14198 18050 18027 14203 14218 18049 14238 10771 14213 18036 18037 
+	}
+	
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

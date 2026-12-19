@@ -1,0 +1,2846 @@
+focus_tree = {
+    id = Ming_focustree_A
+    country = {
+        factor = 0
+        modifier = {
+            add = 91
+            tag = MIN
+        }
+    }
+    default = no
+    reset_on_civilwar = no
+    continuous_focus_position = { x = 1200 y = 9178 }
+
+    focus = {
+        #allow_branch = {
+        #   always = no
+        #}
+        id = MIN_FOCUS_TURNIP_WINTER
+        icon = GFX_focus_MYGO
+        x = 33
+        y = 31
+        cost = 0
+        available = {
+            always = no
+        }
+        completion_reward = {
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_TURNIP_WINTER completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_DEFENSE_FIRST
+        icon = GFX_focus_MYGO
+        x = 36
+        y = 32
+        cost = 91
+        prerequisite = { focus = MIN_FOCUS_TURNIP_WINTER }
+        available = {
+            always = no
+        }
+        mutually_exclusive = {
+            focus = MIN_FOCUS_PEOPLE_CENTERED
+        }
+        completion_reward = {
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_DEFENSE_FIRST completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_PEOPLE_CENTERED
+        icon = GFX_focus_MYGO
+        x = 30
+        y = 32
+        cost = 91
+        prerequisite = { focus = MIN_FOCUS_TURNIP_WINTER }
+        available = {
+            always = no
+        }
+        mutually_exclusive = {
+            focus = MIN_FOCUS_DEFENSE_FIRST
+        }
+        completion_reward = {
+            custom_effect_tooltip = "MIN_FOCUS_PEOPLE_CENTERED_tip"
+            add_days_mission_timeout = {
+                mission = MIN_ECONOMIC_REFORM_END
+                days = -30
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_consumer_goods_factor = -0.2
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_production_speed_buildings_factor = 0.1
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.1
+            }
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_MONTHLY_POPULATION = 0.25
+            }
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_CONSUMER_GOODS_EXPECTED_VALUE = -0.02
+            }
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_PLOW_THE_FIELDS
+        icon = GFX_focus_MYGO
+        x = 28
+        y = 33
+        cost = 4
+        prerequisite = { focus = MIN_FOCUS_PEOPLE_CENTERED }
+        completion_reward = {
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_MONTHLY_POPULATION = 0.1
+            }
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_PRODUCTION_SPEED_BUILDINGS_FACTOR = 0.02
+            }
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_CONSCRIPTION_FACTOR = 0.2
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_PRODUCTION_SPEED_BUILDINGS_FACTOR = 0.04
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_INDUSTRIAL_CAPACITY_FACTORY = -0.05
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_FACTOR = -0.15
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_EXPECTED_VALUE = -0.01
+            }
+            custom_effect_tooltip = "MIN_FOCUS_PEOPLE_CENTERED_tip"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_WATER_CONSERVANCY
+        icon = GFX_focus_MYGO
+        x = 30
+        y = 33
+        cost = 4
+        prerequisite = { focus = MIN_FOCUS_PEOPLE_CENTERED }
+        completion_reward = {
+            custom_effect_tooltip = "MIN_FOCUS_PEOPLE_CENTERED_tip"
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_MONTHLY_POPULATION = 0.10
+            }
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_CONSCRIPTION_FACTOR = 0.10
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_FACTOR = -0.20
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_EXPECTED_VALUE = -0.01
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_PRODUCTION_SPEED_BUILDINGS_FACTOR = 0.05
+            }
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_REDUCE_LAND_TAXES
+        icon = GFX_focus_MYGO
+        x = 32
+        y = 33
+        cost = 4
+        prerequisite = { focus = MIN_FOCUS_PEOPLE_CENTERED }
+        completion_reward = {
+            custom_effect_tooltip = "MIN_FOCUS_PEOPLE_CENTERED_tip"
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_MONTHLY_POPULATION = 0.10
+            }
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_PRODUCTION_SPEED_BUILDINGS_FACTOR = 0.04
+            }
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_CONSCRIPTION_FACTOR = 0.20
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_FACTOR = -0.10
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_EXPECTED_VALUE = -0.01
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_PRODUCTION_SPEED_BUILDINGS_FACTOR = 0.08
+            }
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_REVIVE_AGRICULTURE
+        icon = GFX_focus_MYGO
+        x = 29
+        y = 34
+        cost = 10
+        prerequisite = { focus = MIN_FOCUS_PLOW_THE_FIELDS }
+        prerequisite = { focus = MIN_FOCUS_WATER_CONSERVANCY }
+        prerequisite = { focus = MIN_FOCUS_REDUCE_LAND_TAXES }
+        completion_reward = {
+            custom_effect_tooltip = "MIN_FOCUS_PEOPLE_CENTERED_tip"
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_MONTHLY_POPULATION = 0.20
+            }
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_CONSUMER_GOODS_EXPECTED_VALUE = -0.02
+            }
+            add_to_variable = {
+                MIN_IDEA_LITTLE_ICE_AGE_PRODUCTION_SPEED_BUILDINGS_FACTOR = 0.04
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_EXPECTED_VALUE = -0.01
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_FACTOR = -0.10
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_PRODUCTION_SPEED_BUILDINGS_FACTOR = 0.025
+            }
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_HANDLE_CRISIS
+        icon = GFX_focus_MYGO
+        x = 34
+        y = 33
+        cost = 1
+        prerequisite = { focus = MIN_FOCUS_DEFENSE_FIRST focus = MIN_FOCUS_PEOPLE_CENTERED }
+        completion_reward = {
+            unlock_decision_tooltip = MIN_ECONOMIC_REFORM_DISTRIBUTE_FOOD
+            unlock_decision_tooltip = MIN_ECONOMIC_REFORM_REDUCE_MILITARY_PAY
+            unlock_decision_tooltip = MIN_ECONOMIC_REFORM_SLIVER_SUPPLY_WORKSHOP
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_UNKNOWN_A
+        icon = GFX_focus_MYGO
+        x = 36
+        y = 34
+        cost = 91
+        prerequisite = { focus = MIN_FOCUS_DEFENSE_FIRST }
+        completion_reward = {
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_UNKNOWN_A completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED
+        icon = GFX_focus_MYGO
+        x = 32
+        y = 35
+        cost = 91
+        prerequisite = { focus = MIN_FOCUS_REVIVE_AGRICULTURE focus = MIN_FOCUS_UNKNOWN_A }
+        prerequisite = { focus = MIN_FOCUS_HANDLE_CRISIS }
+        completion_reward = {
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_NORTHERN_MANDATE_OF_HEAVEN
+	    cancelable = no
+        icon = GFX_focus_MYGO
+        x = 7
+        y = 0
+        cost = 1
+        completion_reward = {
+            country_event = {
+                id = MING.E.B.14
+                days = 7
+            }
+            unlock_decision_tooltip = MIN_NURGAN_WAR_REVOLUTION_START
+            country_event = MING.E.B.1
+            add_stability = 0.025
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_NEVER_COMPROMISE
+        icon = GFX_focus_MYGO
+        
+        available = {
+            
+        }
+        x = 4
+        y = 1
+        cost = 2
+        prerequisite = {
+            focus = MIN_FOCUS_NORTHERN_MANDATE_OF_HEAVEN
+        }
+        mutually_exclusive = {
+            focus = MIN_FOCUS_THERE_IS_PEACE
+        }
+        completion_reward = {
+            unlock_decision_tooltip = MIN_NURGAN_WAR_MILITARY_PARADE
+            unlock_decision_tooltip = MIN_NURGAN_WAR_DOMESTIC_PUBLICITY
+            unlock_decision_tooltip = MIN_NURGAN_WAR_PUBLICITY_IS_POWERFUL
+            unlock_decision_tooltip = MIN_NURGAN_WAR_PUBLICITY_VICTORY
+            country_event = MING.E.B.5
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        available = {
+            always = no
+        }
+        id = MIN_FOCUS_THERE_IS_PEACE
+        icon = GFX_focus_MYGO
+        x = 10
+        y = 1
+        mutually_exclusive = {
+            focus = MIN_FOCUS_NEVER_COMPROMISE
+        }
+        cost = 91
+        prerequisite = {
+            focus = MIN_FOCUS_NORTHERN_MANDATE_OF_HEAVEN
+        }
+        completion_reward = {
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_PROJECT_WILD_BOAR
+        icon = GFX_focus_MYGO
+        cancelable = no
+        cancel_if_invalid = yes
+        available = {
+            hidden_trigger = {
+                NOT = {
+                    has_country_flag = MIN_BOMB
+                }
+            }
+            OR = {
+                has_completed_focus = MIN_FOCUS_SABER_RATTLING
+                has_country_flag = MING_FAIL_NEGOTIATION
+            }
+        }
+        cancel_if_invalid = yes
+        x = 7
+        y = 2
+        cost = 6
+        prerequisite = {
+            focus = MIN_FOCUS_THERE_IS_PEACE
+            focus = MIN_FOCUS_NEVER_COMPROMISE
+        }
+        completion_reward = {
+            custom_effect_tooltip = MIN_FOCUS_PROJECT_WILD_BOAR_TOOLTIP
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_STEP_UP_ARMS_PRODUCTION
+        icon = GFX_focus_MYGO
+        x = 3
+        y = 2
+        cost = 1
+        prerequisite = {
+            focus = MIN_FOCUS_NEVER_COMPROMISE
+        }
+        completion_reward = {
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 1000
+            }
+            MIN = {
+                custom_effect_tooltip = "MIN_FOCUS_SWORD_POINTS_NORTH_tip"
+                add_to_variable = {
+                    MIN_NURGAN_WAR_READY = 0.1
+                }
+                add_timed_idea = {
+                    idea = MIN_ACCELERATE_PRODUCTION
+                    days = 45
+                }
+            }
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_SWORD_POINTS_NORTH
+        icon = GFX_focus_MYGO
+        x = 5
+        y = 2
+        cost = 1
+        prerequisite = {
+            focus = MIN_FOCUS_NEVER_COMPROMISE
+        }
+        completion_reward = {
+            custom_effect_tooltip = "MIN_FOCUS_SWORD_POINTS_NORTH_tip"
+            country_event = MING.E.B.2
+            add_to_variable = {
+                MIN_NURGAN_WAR_READY = 0.2
+            }
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_A_TITLE_FOR_PEACE
+        icon = GFX_focus_MYGO
+        x = 9
+        y = 2
+        cost = 91
+        prerequisite = {
+            focus = MIN_FOCUS_THERE_IS_PEACE
+        }
+        completion_reward = {
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_ATTEMPT_CONTACT_FOR_NEGOTIATIONS
+        icon = GFX_focus_MYGO
+        x = 11
+        y = 2
+        cost = 91
+        prerequisite = {
+            focus = MIN_FOCUS_THERE_IS_PEACE
+        }
+        completion_reward = {
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_SABER_RATTLING
+        icon = GFX_focus_MYGO
+        available = {
+            has_country_flag = MING_SOLVE_LEE_CRISIS
+            custom_override_tooltip = {
+                tooltip = NRM_READY_70
+                check_variable = {
+                    MIN_NURGAN_WAR_READY > 0.7
+                }
+            }
+        }
+        x = 4
+        y = 3
+        cost = 2
+        prerequisite = {
+            focus = MIN_FOCUS_STEP_UP_ARMS_PRODUCTION
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_SWORD_POINTS_NORTH
+        }
+        completion_reward = {
+            country_event = MING.E.B.3
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_A_BREATHING_SPACE
+        icon = GFX_focus_MYGO
+        x = 10
+        y = 3
+        cost = 91
+        prerequisite = {
+            focus = MIN_FOCUS_A_TITLE_FOR_PEACE
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_ATTEMPT_CONTACT_FOR_NEGOTIATIONS
+        }
+        completion_reward = {
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_THE_FARCE_IS_OVER
+        icon = GFX_focus_MYGO
+        x = 9
+        y = 4
+        cost = 91
+        prerequisite = {
+            focus = MIN_FOCUS_SABER_RATTLING
+            focus = MIN_FOCUS_A_BREATHING_SPACE
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_THOUGHTS_OF_AN_AI
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_RESTART_REFORM_WORK
+        }
+        completion_reward = {
+            add_stability = 0.25
+            country_event = MING.E.B.12
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_IRON_MEN_REBELLION
+        icon = GFX_focus_MYGO
+        available = {
+            always = no
+        }
+        x = 13
+        y = 0
+        cost = 2
+        allow_branch = {
+            has_country_flag = LEE_REVOLUTION
+        }
+        completion_reward = {
+           
+            MIN = {
+                country_event = {
+                    id = MING.E.D.2
+                }
+                add_ideas = MIN_IDEA_COLLAPSED_TRANSPORTATION
+            }
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_DREAM_OF_ARTIFICIAL_INTELLIGENCE
+        icon = GFX_focus_MYGO
+        x = 13
+        y = 2
+        cost = 2
+        prerequisite = {
+            focus = MIN_FOCUS_IRON_MEN_REBELLION
+        }
+        completion_reward = {
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_THOUGHTS_OF_AN_AI
+        icon = GFX_focus_MYGO
+        x = 12
+        y = 3
+        prerequisite = {
+            focus = MIN_FOCUS_DREAM_OF_ARTIFICIAL_INTELLIGENCE
+        }
+        cost = 2
+        completion_reward = {
+            country_event = {
+                id = MING.E.D.3
+            }
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_RESTART_REFORM_WORK
+        icon = GFX_focus_MYGO
+        x = 14
+        y = 3
+        prerequisite = {
+            focus = MIN_FOCUS_DREAM_OF_ARTIFICIAL_INTELLIGENCE
+        }
+        cost = 2
+        completion_reward = {
+            remove_ideas = MIN_IDEA_COLLAPSED_TRANSPORTATION
+            add_political_power = 25
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_GROUPONE_END
+        icon = GFX_focus_MYGO
+        prerequisite = { focus = MIN_FOCUS_NORTHERN_MANDATE_OF_HEAVEN }
+        allow_branch = {
+            always = no
+            #has_country_flag = NRM_rebellion
+        }
+        available = {
+            has_country_flag = NRM_rebellion
+            hidden_trigger = {
+                NOT = {
+                     has_country_flag = MIN_BOMB
+                }
+            }
+        }
+        cancel_if_invalid = yes
+        select_effect = {
+            news_event = {
+                id = MING.n.3
+                days = 7
+                random_days = 7
+            }
+        }
+        cancelable = no
+        x = 7
+        y = 4
+        cost = 5
+        completion_reward = {
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_INITAL_ECONOMIC_FERORMS_COMPLETED completed"
+        }
+    }
+    focus = {
+        allow_branch = {
+            has_country_flag = DEBUG_MIN
+        }
+        #allow_branch = {
+        #    always = no
+        #}
+        id = MIN_FOCUS_SEE_BIG_FROM_SMALL
+        available = {
+            power_balance_value = {
+                id = MIN_EMPEROR_OFFICER
+                value > 0.5
+            }
+        }
+        mutually_exclusive = {
+            focus = MIN_FOCUS_CIVIL_MILITARY_DIVERGE
+        }
+        completion_reward = {
+            1039 = {
+                add_province_modifier = {
+                    static_modifiers = { MIN_province_modifer_defense }
+                    province = { all_provinces = yes }
+                    days = 9178
+                }
+            }
+            609 = {
+                add_province_modifier = {
+                    static_modifiers = { MIN_province_modifer_defense }
+                    province = { all_provinces = yes }
+                    days = 9178
+                }
+            }
+            608 = {
+                add_province_modifier = {
+                    static_modifiers = { MIN_province_modifer_defense }
+                    province = { all_provinces = yes }
+                    days = 9178
+                }
+            }
+            614 = {
+                add_province_modifier = {
+                    static_modifiers = { MIN_province_modifer_defense }
+                    province = { all_provinces = yes }
+                    days = 9178
+                }
+            }
+            custom_effect_tooltip = MIN_IDEA_MILITART_CORRUPTION_tt
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_training_time_factor = -0.05
+                tooltip = training_time_factor_tt
+            }
+        }
+        icon = GFX_focus_MYGO
+        x = 54
+        y = 0
+        cost = 5
+    }
+
+    focus = {
+        allow_branch = {
+            has_country_flag = DEBUG_MIN
+        }
+        #allow_branch = {
+        #    always = no
+        #}
+        id = MIN_FOCUS_CIVIL_MILITARY_DIVERGE
+        icon = GFX_focus_MYGO
+        mutually_exclusive = {
+            focus = MIN_FOCUS_SEE_BIG_FROM_SMALL
+        }
+        x = 63
+        y = 0
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_SEE_BIG_FROM_SMALL
+        }
+        id = MIN_FOCUS_THREE_REDUNDANCIES_ISSUES
+        icon = GFX_focus_MYGO
+        x = 56
+        y = 1
+        completion_reward = {
+            custom_effect_tooltip = MIN_IDEA_MILITART_CORRUPTION_tt
+            add_to_variable = {
+                supply_consumption_factor = -0.1
+                tooltip = supply_consumption_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_army_fuel_consumption_factor = -0.1
+                tooltip = army_fuel_consumption_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_army_org_factor = 0.1
+                tooltip = army_org_factor_tt
+            }
+        }
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_SEE_BIG_FROM_SMALL
+        }
+        id = MIN_FOCUS_FORBIDDEN_CITY_FOREST
+        icon = GFX_focus_MYGO
+        x = 52
+        y = 1
+        cost = 5
+        completion_reward = {
+            custom_effect_tooltip = MIN_IDEA_MILITART_CORRUPTION_tt
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_army_core_defence_factor = 0.1
+                tooltip = army_core_defence_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_army_core_attack_factor = 0.1
+                tooltip = army_core_attack_factor_tt
+            }
+        }
+    }
+
+    focus = {
+        mutually_exclusive = {
+            focus = MIN_FOCUS_RESTORE_GUARD_STATIONS
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_THREE_REDUNDANCIES_ISSUES
+        }
+        available = {
+            has_army_manpower = {
+                size = 1200000
+            }
+        }
+        completion_reward = {
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_CONSUMER_GOODS_FACTOR = -0.1
+                tooltip = consumer_goods_factor_tt
+            }
+            army_experience = 100
+        }
+        id = MIN_FOCUS_CUT_THREE_ARMIES
+        icon = GFX_focus_MYGO
+        x = 57
+        y = 2
+        cost = 5
+    }
+
+    focus = {
+        id = MIN_FOCUS_RESTORE_GUARD_STATIONS
+        icon = GFX_focus_MYGO
+        mutually_exclusive = {
+            focus = MIN_FOCUS_CUT_THREE_ARMIES
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_THREE_REDUNDANCIES_ISSUES
+        }
+        completion_reward = {
+            add_stability = 0.05
+            custom_effect_tooltip = MIN_IDEA_MILITART_CORRUPTION_tt
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_conscription = 0.005
+                tooltip = conscription_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_mobilization_speed = 0.1
+                tooltip = mobilization_speed_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_weekly_manpower = 1000
+                tooltip = weekly_manpower_tt
+            }
+        }
+        x = 51
+        y = 2
+        cost = 5
+    }
+
+    focus = {
+        available = {
+            has_tech = improved_medium_tank
+            has_tech = improved_light_tank
+            power_balance_value = {
+                id = MIN_EMPEROR_OFFICER
+                value > 0.8
+            }
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_FORBIDDEN_CITY_FOREST
+        }
+        id = MIN_FOCUS_THREE_CAMPS_CENTURIES_LEFT
+        icon = GFX_focus_MYGO
+        x = 54
+        y = 3
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_RESTORE_GUARD_STATIONS
+        }
+        id = MIN_FOCUS_QUELL_REBELLIONS
+        icon = GFX_focus_MYGO
+        x = 50
+        y = 3
+        completion_reward = {
+            MIN = {
+                add_ideas = {
+                    service_by_requirement
+                }
+                add_ideas = {
+                    MIN_IDEA_INCREASE_ARMY
+                }
+                add_manpower = 200000
+            }
+        }
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_RESTORE_GUARD_STATIONS
+        }
+        id = MIN_FOCUS_SECURE_BORDERS
+        icon = GFX_focus_MYGO
+        x = 52
+        y = 3
+        cost = 5
+        completion_reward = {
+            615 = {
+                add_building_construction = {
+                    type = bunker
+                    level = 2
+                    instant_build = yes
+                    province = {
+                        all_provinces = yes
+                        limit_to_border = yes
+                    }
+                }
+            }
+            1039 = {
+                add_building_construction = {
+                    type = bunker
+                    level = 2
+                    instant_build = yes
+                    province = {
+                        all_provinces = yes
+                        limit_to_border = yes
+                    }
+                }
+            }
+            610 = {
+                add_building_construction = {
+                    type = bunker
+                    level = 2
+                    instant_build = yes
+                    province = {
+                        all_provinces = yes
+                        limit_to_border = yes
+                    }
+                }
+            }
+            716 = {
+                add_building_construction = {
+                    type = bunker
+                    level = 2
+                    instant_build = yes
+                    province = {
+                        all_provinces = yes
+                        limit_to_border = yes
+                    }
+                }
+            }
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_QUELL_REBELLIONS
+        }
+        id = MIN_FOCUS_ELIMINATE_REBELS
+        icon = GFX_focus_MYGO
+        x = 49
+        y = 4
+        cost = 5
+        completion_reward = {
+            add_stability = 0.05
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_SECURE_BORDERS
+        }
+        id = MIN_FOCUS_GUARD_MOUNTAINS_SEAS
+        icon = GFX_focus_MYGO
+        x = 53
+        y = 4
+        cost = 5
+        completion_reward = {
+            609 = {
+                add_building_construction = {
+                    type = bunker
+                    level = 3
+                    instant_build = yes
+                    province = {
+                        all_provinces = yes
+                        limit_to_border_country = NRM
+                    }
+                }
+                add_province_modifier = {
+                    static_modifiers = { MIN_province_modifer_defense }
+                    province = {
+                        all_provinces = yes
+                        limit_to_border = yes
+                    }
+                    days = 9178
+                }
+            }
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_ARMY_THREE_YEAR_PLAN
+        icon = GFX_focus_MYGO
+        prerequisite = {
+            focus = MIN_FOCUS_GUARD_MOUNTAINS_SEAS
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_ELIMINATE_REBELS
+        }
+        completion_reward = {
+            army_experience = 150
+        }
+        x = 51
+        y = 5
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_ARMY_THREE_YEAR_PLAN
+        }
+        id = MIN_FOCUS_GUARD_STATION_REFORM
+        icon = GFX_focus_MYGO
+        x = 49
+        y = 6
+        cost = 5
+        completion_reward = {
+	        custom_effect_tooltip = MIN_IDEA_MILITART_CORRUPTION_tt
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_conscription = 0.015
+                tooltip = conscription_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_mobilization_speed = 0.2
+                tooltip = mobilization_speed_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_army_attack_factor = 0.1
+                tooltip = army_attack_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_army_defence_factor = 0.1
+                tooltip = army_defence_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_army_org_regainr = 0.15
+                tooltip = army_org_regain_tt
+            }
+	        custom_effect_tooltip = MIN_IDEA_TOTTERING_ECONOMY_tt
+	        add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_FACTOR = 0.05
+                tooltip = consumer_goods_factor_tt
+            }
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_GUARD_STATION_REFORM
+        }
+        id = MIN_FOCUS_CONTROL_REGIONS
+        icon = GFX_focus_MYGO
+        x = 50
+        y = 7
+        cost = 5
+        completion_reward = {
+            add_stability = 0.05
+            add_war_support = 0.05
+            custom_effect_tooltip = MIN_IDEA_MILITART_CORRUPTION_tt
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_army_core_defence_factor = 0.1
+                tooltip = army_core_defence_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_supply_consumption_factor = -0.1
+                tooltip = supply_consumption_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_state_production_speed_supply_node_factor = 0.1
+                tooltip = state_production_speed_supply_node_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_state_production_speed_rail_way_factor = 0.1
+                tooltip = state_production_speed_rail_way_factor_tt
+            }
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_ARMY_THREE_YEAR_PLAN
+        }
+        id = MIN_FOCUS_OLD_LOOK
+        icon = GFX_focus_MYGO
+        x = 51
+        y = 6
+        cost = 5
+        completion_reward = {
+            MIN = {
+                add_ideas = {
+                    MIN_IDEA_old_appearance
+                }
+            }
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_OLD_LOOK
+        }
+        id = MIN_FOCUS_NEW_LOOK
+        icon = GFX_focus_MYGO
+        x = 52
+        y = 7
+        cost = 5
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = MIN_IDEA_old_appearance
+                add_idea = MIN_IDEA_new_appearance
+            }
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_ARMY_THREE_YEAR_PLAN
+        }
+        id = MIN_FOCUS_TRAIN_EQUIPMENT
+        icon = GFX_focus_MYGO
+        x = 53
+        y = 6
+        completion_reward = {
+            custom_effect_tooltip = MIN_IDEA_TOTTERING_ECONOMY_tt
+	        add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_INDUSTRIAL_CAPACITY_FACTORY = 0.1
+                tooltip = industrial_capacity_factory_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_TOTTERING_ECONOMY_PRODUCTION_FACTORY_EFFICIENCY_GAIN_FACTOR = 0.1
+                tooltip = production_factory_efficiency_gain_factor_tt
+            }
+            add_tech_bonus = {
+                name = infantry_weapons
+                bonus = 0.75
+                uses = 2
+                category = infantry_weapons
+            }
+            add_tech_bonus = {
+                name = support_tech
+                bonus = 0.75
+                uses = 2
+                category = support_tech
+            }
+            add_tech_bonus = {
+                name = artillery
+                bonus = 0.75
+                uses = 2
+                category = artillery
+            }
+        }
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_TRAIN_EQUIPMENT
+        }
+	prerequisite = {
+            focus = MIN_FOCUS_NEW_LOOK
+        }
+        id = MIN_FOCUS_MILITARY_ACADEMY
+        icon = GFX_focus_MYGO
+        x = 51
+        y = 8
+        cost = 5
+        completion_reward = {
+            swap_ideas = {
+                remove_idea = MIN_IDEA_new_appearance
+                add_idea = MIN_IDEA_new_appearance_B
+            }
+            MIN = {
+                every_army_leader = {
+                    add_planning = 1
+                }
+                every_army_leader = {
+                    add_logistics = 1
+                }
+                army_experience = 100
+            }
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_NEW_LOOK
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_MILITARY_ACADEMY
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_CONTROL_REGIONS
+        }
+        id = MIN_FOCUS_GROUP_COMBAT
+        icon = GFX_focus_MYGO
+        x = 51
+        y = 9
+        cost = 5
+        completion_reward = {
+            MIN = {
+                add_ideas = {
+                    MIN_IDEA_swarming
+                }
+            }
+        }
+    }
+
+    focus = {
+        available = {
+            has_tech = tech_logistics_company
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_CUT_THREE_ARMIES
+        }
+        id = MIN_FOCUS_LOGISTICS_SUPPORT
+        icon = GFX_focus_MYGO
+        x = 55
+        y = 4
+        cost = 5
+        completion_reward = { 
+            #补给联效果+10%？
+            custom_effect_tooltip = MIN_IDEA_MILITART_CORRUPTION_tt
+            add_to_variable = { 
+                MIN_IDEA_MILITART_CORRUPTION_supply_consumption_factor = -0.1
+                tooltip = supply_consumption_factor_tt
+            } 
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_no_supply_grace = 24
+                tooltip = no_supply_grace_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_supply_node_range = 0.1
+                tooltip = supply_node_range_tt
+            }
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_CUT_THREE_ARMIES
+        }
+        id = MIN_FOCUS_ELITE_TROOPS_GENERALS
+        icon = GFX_focus_MYGO
+        x = 56
+        y = 3
+        completion_reward = {
+            MIN = {
+                add_ideas = MIN_IDEA_elite_troops_capable_generals
+            }
+            army_experience = 100
+        }
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_CUT_THREE_ARMIES
+        }
+        id = MIN_FOCUS_INNOVATE_ACQUIRE
+        icon = GFX_focus_MYGO
+        x = 57
+        y = 4
+        completion_reward = {
+            add_tech_bonus = {
+                name = artillery
+                bonus = 0.75
+                uses = 2
+                category = artillery
+            }
+            add_tech_bonus = {
+                name = armor
+                bonus = 1
+                uses = 1
+                category = armor
+            }
+        }
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_CUT_THREE_ARMIES
+        }
+        completion_reward = {
+            add_offsite_building = {
+                type = arms_factory
+                level = 4
+            }
+        }
+        id = MIN_FOCUS_HEAVY_WEAPONS_SUPPLIES
+        icon = GFX_focus_MYGO
+        x = 58
+        y = 3
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_CUT_THREE_ARMIES
+        }
+        id = MIN_FOCUS_EFFICIENT_DEPLOYMENT
+        icon = GFX_focus_MYGO
+        completion_reward = {
+            custom_effect_tooltip = MIN_IDEA_MILITART_CORRUPTION_tt
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_state_production_speed_rail_way_factor = 0.2
+                tooltip = state_production_speed_rail_way_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_state_production_speed_infrastructure_factor = 0.1
+                tooltip = state_production_speed_infrastructure_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_land_reinforce_rate = 0.1
+                tooltip = land_reinforce_rate_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_army_speed_factor = 0.1
+                tooltip = army_speed_factor_tt
+            }
+            add_to_variable = {
+                MIN_IDEA_MILITART_CORRUPTION_state_production_speed_supply_node_factor = 0.1
+                tooltip = state_production_speed_supply_node_factor_tt
+            }
+        }
+        x = 59
+        y = 4
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_LOGISTICS_SUPPORT      
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_ELITE_TROOPS_GENERALS      
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_INNOVATE_ACQUIRE      
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_HEAVY_WEAPONS_SUPPLIES    
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_EFFICIENT_DEPLOYMENT     
+        }
+        
+        id = MIN_FOCUS_TEN_YEAR_ARMY
+        icon = GFX_focus_MYGO
+        x = 57
+        y = 5
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_TEN_YEAR_ARMY
+        }
+        id = MIN_FOCUS_SWIFT_AS_WIND
+        icon = GFX_focus_MYGO
+        x = 55
+        y = 6
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_TEN_YEAR_ARMY
+        }
+        id = MIN_FOCUS_FIERCE_AS_FIRE
+        icon = GFX_focus_MYGO
+        x = 56
+        y = 7
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_TEN_YEAR_ARMY
+        }
+        id = MIN_FOCUS_SLOW_AS_FOREST
+        icon = GFX_focus_MYGO
+        x = 57
+        y = 6
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_TEN_YEAR_ARMY
+        }
+        id = MIN_FOCUS_STEADFAST_AS_MOUNTAIN
+        icon = GFX_focus_MYGO
+        x = 58
+        y = 7
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_TEN_YEAR_ARMY
+        }
+        id = MIN_FOCUS_IMPROVED_ENGINE
+        icon = GFX_focus_MYGO
+        x = 59
+        y = 6
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_IMPROVED_ENGINE
+        }
+        id = MIN_FOCUS_SLOPED_ARMOR
+        icon = GFX_focus_MYGO
+        x = 60
+        y = 7
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_SWIFT_AS_WIND
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_FIERCE_AS_FIRE
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_SLOW_AS_FOREST
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_STEADFAST_AS_MOUNTAIN
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_IMPROVED_ENGINE
+        }
+        id = MIN_FOCUS_RESTORE_GLORY
+        icon = GFX_focus_MYGO
+        x = 57
+        y = 8
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_RESTORE_GLORY
+        }
+        id = MIN_FOCUS_MOMENTUM_LIKE_YANGTZE_SWALLOWING_RIVERS
+        icon = GFX_focus_MYGO
+        x = 56
+        y = 9
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_RESTORE_GLORY
+        }
+        id = MIN_FOCUS_GRAND_MOUNTAINS_SEAS_DEFEND_BORDERS
+        icon = GFX_focus_MYGO
+        x = 57
+        y = 10
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_RESTORE_GLORY
+        }
+        id = MIN_FOCUS_MAGNIFICENT_AS_TAIHANG_GUARD_MOUNTAINS
+        icon = GFX_focus_MYGO
+        x = 58
+        y = 9
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_RESTORE_GLORY
+        }
+        id = MIN_FOCUS_WAR_BEAST
+        icon = GFX_focus_MYGO
+        x = 60
+        y = 9
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_WAR_BEAST
+        }
+        id = MIN_FOCUS_AUTOMATON_TEST
+        icon = GFX_focus_MYGO
+        x = 60
+        y = 10
+        cost = 5
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_MOMENTUM_LIKE_YANGTZE_SWALLOWING_RIVERS
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_GRAND_MOUNTAINS_SEAS_DEFEND_BORDERS
+        }
+        prerequisite = {
+            focus = MIN_FOCUS_MAGNIFICENT_AS_TAIHANG_GUARD_MOUNTAINS
+        }
+        id = MIN_FOCUS_PACIFY_FIVE_MOUNTAINS
+        icon = GFX_focus_MYGO
+        x = 57
+        y = 11
+        cost = 5
+    }
+
+    focus = {
+        allow_branch = {
+            has_country_flag = DEBUG_MIN
+        }
+        id = MIN_FOCUS_RALLY_THE_FLAG
+        icon = GFX_focus_MYGO
+        x = 24
+        y = 7
+        prerequisite = { focus = MIN_FOCUS_RETURN_TO_STABILITY }
+        cost = 5
+        #prerequisite = { focus = MIN_FOCUS_GROUPONE_END }
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_RALLY_THE_FLAG }
+        id = MIN_FOCUS_REINVESTIGATE_TIANQI_BLAST
+        icon = GFX_focus_MYGO
+        x = 20
+        y = 8
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_REINVESTIGATE_TIANQI_BLAST }
+        mutually_exclusive = { focus = MIN_FOCUS_DE_SUZERAINIZATION }
+        id = MIN_FOCUS_FRAME_THE_MILITARY
+        icon = GFX_focus_MYGO
+        x = 19
+        y = 9
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_FRAME_THE_MILITARY }
+        id = MIN_FOCUS_UNIFY_THE_ARMY
+        icon = GFX_focus_MYGO
+        x = 19
+        y = 10
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+         prerequisite = { focus = MIN_FOCUS_REINVESTIGATE_TIANQI_BLAST }
+        id = MIN_FOCUS_DE_SUZERAINIZATION
+        mutually_exclusive = { focus = MIN_FOCUS_FRAME_THE_MILITARY }
+        icon = GFX_focus_MYGO
+        x = 21
+        y = 9
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_DE_SUZERAINIZATION }
+        id = MIN_FOCUS_RESTORE_MOUNT_BUZHOU
+        icon = GFX_focus_MYGO
+        x = 21
+        y = 10
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_RALLY_THE_FLAG }
+        mutually_exclusive = { focus = MIN_FOCUS_ONE_PARTY }
+        id = MIN_FOCUS_RESTORE_CIVIL_OFFICIALS
+        icon = GFX_focus_MYGO
+        x = 23
+        y = 8
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_RALLY_THE_FLAG }
+        mutually_exclusive = { focus = MIN_FOCUS_RESTORE_CIVIL_OFFICIALS }
+        id = MIN_FOCUS_ONE_PARTY
+        icon = GFX_focus_MYGO
+        x = 25
+        y = 8
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_ONE_PARTY }
+        id = MIN_FOCUS_DEMOCRACY_QUESTION
+        icon = GFX_focus_MYGO
+        x = 25
+        y = 9
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_RESTORE_CIVIL_OFFICIALS }
+        id = MIN_FOCUS_REPUBLIC_QUESTION
+        icon = GFX_focus_MYGO
+        x = 23
+        y = 9
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_REPUBLIC_QUESTION }
+        prerequisite = { focus = MIN_FOCUS_DEMOCRACY_QUESTION }
+        id = MIN_FOCUS_THE_SAME_PATH
+        icon = GFX_focus_MYGO
+        x = 24
+        y = 10
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_RALLY_THE_FLAG }
+        id = MIN_FOCUS_GLACIER_RETREAT
+        icon = GFX_focus_MYGO
+        x = 28
+        y = 8
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_GLACIER_RETREAT }
+        id = MIN_FOCUS_REBUILD
+        icon = GFX_focus_MYGO
+        x = 28
+        y = 10
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_DREAM
+        icon = GFX_focus_MYGO
+        x = 24
+        y = 11
+        cost = 5
+        prerequisite = { focus = MIN_FOCUS_THE_SAME_PATH }
+        prerequisite = { focus = MIN_FOCUS_REBUILD }
+        prerequisite = {
+            focus = MIN_FOCUS_UNIFY_THE_ARMY
+            focus = MIN_FOCUS_RESTORE_MOUNT_BUZHOU
+        }
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_FUTURE
+        icon = GFX_focus_MYGO
+        x = 26
+        y = 12
+        cost = 5
+        prerequisite = { focus = MIN_FOCUS_DREAM }
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_PAST
+        icon = GFX_focus_MYGO
+        x = 22
+        y = 12
+        cost = 5
+        prerequisite = { focus = MIN_FOCUS_DREAM }
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_EMPEROR_QUESTION
+        icon = GFX_focus_MYGO
+        x = 24
+        y = 13
+        cost = 5
+        prerequisite = { focus = MIN_FOCUS_PAST }
+        prerequisite = { focus = MIN_FOCUS_FUTURE }
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        allow_branch = {
+            has_country_flag = DEBUG_MIN
+        }
+        id = MIN_FOCUS_SNOW_BEFORE_THE_DOOR
+        icon = GFX_focus_MYGO
+        x = 41
+        y = 8
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_ANNAM_QUESTION
+        icon = GFX_focus_MYGO
+        x = 43
+        prerequisite = { focus = MIN_FOCUS_SNOW_BEFORE_THE_DOOR }
+        y = 10
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_SWORD_POINTS_SOUTHEAST_ASIA
+        icon = GFX_focus_MYGO
+        x = 39
+        y = 9
+        prerequisite = { focus = MIN_FOCUS_SNOW_BEFORE_THE_DOOR }
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_CONCORD
+        icon = GFX_focus_MYGO
+        x = 40
+        y = 10
+        mutually_exclusive = { focus = MIN_FOCUS_DARKNESS_DESCENDS }
+        prerequisite = { focus = MIN_FOCUS_SWORD_POINTS_SOUTHEAST_ASIA }
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_DARKNESS_DESCENDS
+        icon = GFX_focus_MYGO
+        x = 38
+        prerequisite = { focus = MIN_FOCUS_SWORD_POINTS_SOUTHEAST_ASIA }
+        y = 10
+        mutually_exclusive = { focus = MIN_FOCUS_CONCORD }
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_DARKNESS_DESCENDS
+            focus = MIN_FOCUS_CONCORD
+        }
+        prerequisite = { focus = MIN_FOCUS_ANNAM_QUESTION }
+        id = MIN_FOCUS_FROST_ON_THE_TILES
+        icon = GFX_focus_MYGO
+        x = 41
+        y = 11
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_FROST_ON_THE_TILES }
+        id = MIN_FOCUS_REBUILD_TRIBUTARY_SYSTEM
+        icon = GFX_focus_MYGO
+        x = 36
+        y = 12
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_REBUILD_TRIBUTARY_SYSTEM }
+        id = MIN_FOCUS_ECONOMIC_INTEGRATION
+        icon = GFX_focus_MYGO
+        x = 36
+        y = 13
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_ECONOMIC_INTEGRATION }
+        id = MIN_FOCUS_UNIFICATION
+        icon = GFX_focus_MYGO
+        x = 36
+        y = 14
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_FROST_ON_THE_TILES }
+        id = MIN_FOCUS_AFRICA
+        icon = GFX_focus_MYGO
+        x = 41
+        y = 12
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        mutually_exclusive = { focus = MIN_FOCUS_STRENGTHEN_RULE }
+        id = MIN_FOCUS_DISMANTLE_THE_PURGE_ZONE
+        icon = GFX_focus_MYGO
+        x = 40
+        y = 13
+        cost = 5
+        prerequisite = { focus = MIN_FOCUS_AFRICA }
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        mutually_exclusive = { focus = MIN_FOCUS_DISMANTLE_THE_PURGE_ZONE }
+        prerequisite = { focus = MIN_FOCUS_AFRICA }
+        id = MIN_FOCUS_STRENGTHEN_RULE
+        icon = GFX_focus_MYGO
+        x = 42
+        y = 13
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_DISMANTLE_THE_PURGE_ZONE
+            focus = MIN_FOCUS_STRENGTHEN_RULE
+        }
+        id = MIN_FOCUS_SPARKS_IN_THE_SOUTH
+        icon = GFX_focus_MYGO
+        x = 42
+        y = 14
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = {
+            focus = MIN_FOCUS_DISMANTLE_THE_PURGE_ZONE
+            focus = MIN_FOCUS_STRENGTHEN_RULE
+        }
+        id = MIN_FOCUS_NORTH_AFRICA_WAR
+        icon = GFX_focus_MYGO
+        x = 40
+        y = 14
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_FROST_ON_THE_TILES }
+        id = MIN_FOCUS_EUROPE
+        icon = GFX_focus_MYGO
+        x = 38
+        y = 12
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_IBERIAN_DISASTER
+        icon = GFX_focus_MYGO
+        x = 38
+        y = 13
+        cost = 5
+        prerequisite = { focus = MIN_FOCUS_EUROPE }
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_IBERIAN_DISASTER }
+        id = MIN_FOCUS_EUROPEAN_FARCE
+        icon = GFX_focus_MYGO
+        x = 38
+        y = 14
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_FROST_ON_THE_TILES }
+        id = MIN_FOCUS_AMERICAS
+        icon = GFX_focus_MYGO
+        x = 45
+        y = 12
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_ANOTHER_ZHENG_HE
+        icon = GFX_focus_MYGO
+        x = 44
+        y = 13
+        prerequisite = { focus = MIN_FOCUS_AMERICAS }
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_ANOTHER_ZHENG_HE }
+        id = MIN_FOCUS_DREAM_OF_YINDIAN
+        icon = GFX_focus_MYGO
+        x = 44
+        y = 14
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_CONTROL_THE_SOUTH
+        icon = GFX_focus_MYGO
+        x = 46
+        y = 14
+        cost = 5
+        prerequisite = { focus = MIN_FOCUS_AMERICAS }
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_FROST_ON_THE_TILES }
+        id = MIN_FOCUS_ASIA
+        icon = GFX_focus_MYGO
+        x = 48
+        y = 12
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_ASIA }
+        id = MIN_FOCUS_INTERVENE_IN_INDIA
+        icon = GFX_focus_MYGO
+        x = 48
+        y = 14
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_A_TRUE_ARMY }
+        prerequisite = { focus = MIN_FOCUS_UNIFICATION }
+        prerequisite = { focus = MIN_FOCUS_NORTH_AFRICA_WAR }
+        prerequisite = { focus = MIN_FOCUS_SPARKS_IN_THE_SOUTH }
+        prerequisite = { focus = MIN_FOCUS_EUROPEAN_FARCE }
+        prerequisite = { focus = MIN_FOCUS_DREAM_OF_YINDIAN }
+        prerequisite = { focus = MIN_FOCUS_CONTROL_THE_SOUTH }
+        prerequisite = { focus = MIN_FOCUS_INTERVENE_IN_INDIA }
+        id = MIN_FOCUS_AND_THEN
+        icon = GFX_focus_MYGO
+        x = 41
+        y = 15
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_AND_THEN }
+        id = MIN_FOCUS_WAR_TO_END_WAR
+        icon = GFX_focus_MYGO
+        x = 41
+        y = 16
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_FROST_ON_THE_TILES }
+        id = MIN_FOCUS_EXPAND_VOLUNTEER_SCALE
+        icon = GFX_focus_MYGO
+        x = 34
+        y = 12
+        cost = 5
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_EXPAND_VOLUNTEER_SCALE }
+        id = MIN_FOCUS_A_TRUE_ARMY
+        icon = GFX_focus_MYGO
+        x = 34
+        y = 14
+        cost = 5
+        completion_reward = {
+        }
+    }
+    focus = {
+        id = MIN_FOCUS_A_PILE_OF_CHIANG
+        icon = GFX_focus_MYGO
+        x = 24
+        y = 0
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_A_PILE_OF_CHIANG_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_consumer_goods_factor = -0.10
+                tooltip = consumer_goods_factor_tt
+            }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_A_PILE_OF_CHIANG_tt
+            add_to_variable = { MIN_inflation = -0.05 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_MILLENNIAL_EMPIRE_DREAM
+        icon = GFX_focus_MYGO
+        x = 19
+        y = 1
+        prerequisite = { focus = MIN_FOCUS_A_PILE_OF_CHIANG }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_MILLENNIAL_EMPIRE_DREAM_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_consumer_goods_factor = -0.10
+                tooltip = consumer_goods_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_production_speed_buildings_factor = 0.05
+                tooltip = production_speed_buildings_factor_tt
+            }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_MILLENNIAL_EMPIRE_DREAM_tt
+            add_to_variable = { MIN_inflation = 0.03 }
+            add_to_variable = { MIN_saving = 300 }
+}
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_MILLENNIAL_EMPIRE_DREAM }
+        id = MIN_FOCUS_SQUEEZE_THEM_DRY
+        icon = GFX_focus_MYGO
+        x = 18
+        y = 2
+        mutually_exclusive = { focus = MIN_FOCUS_OPEN_SPECIAL_ECONOMIC_ZONES }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_SQUEEZE_THEM_DRY_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_consumer_goods_factor = -0.10
+                tooltip = consumer_goods_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+            unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_exploit_colonies
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_SQUEEZE_THEM_DRY_tt
+            add_to_variable = { MIN_inflation = 0.04 }
+            add_to_variable = { MIN_cash = 2000 }
+            add_to_variable = { MIN_saving = -800 }
+}
+    }
+
+    focus = {
+        prerequisite = { focus = MIN_FOCUS_MILLENNIAL_EMPIRE_DREAM }
+        id = MIN_FOCUS_OPEN_SPECIAL_ECONOMIC_ZONES
+        icon = GFX_focus_MYGO
+        x = 20
+        y = 2
+		cost = 4
+        mutually_exclusive = {
+            focus = MIN_FOCUS_SQUEEZE_THEM_DRY
+        }
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_OPEN_SPECIAL_ECONOMIC_ZONES_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_consumer_goods_factor = -0.10
+                tooltip = consumer_goods_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+            unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_shared_prosperity
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_OPEN_SPECIAL_ECONOMIC_ZONES_tt
+            add_to_variable = { MIN_unemployment = -0.03 }
+            add_to_variable = { MIN_cash = 1500 }
+            add_to_variable = { MIN_saving = 500 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_MILITARY_FEEDS_CIVILIAN
+        icon = GFX_focus_MYGO
+        x = 17
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_SQUEEZE_THEM_DRY }
+        mutually_exclusive = { }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_MILITARY_FEEDS_CIVILIAN_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor = 0.05
+                tooltip = production_speed_arms_factory_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_production_speed_buildings_factor = 0.05
+                tooltip = production_speed_buildings_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_MILITARY_FEEDS_CIVILIAN_tt
+            add_to_variable = { MIN_unemployment = -0.04 }
+            add_to_variable = { MIN_cash = -500 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_DEEPEN_COOPERATION
+        icon = GFX_focus_MYGO
+        x = 19
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_OPEN_SPECIAL_ECONOMIC_ZONES }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_DEEPEN_COOPERATION_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor = 0.05
+                tooltip = production_speed_arms_factory_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_production_speed_buildings_factor = 0.05
+                tooltip = production_speed_buildings_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_DEEPEN_COOPERATION_tt
+            add_to_variable = { MIN_cash = 600 }
+            add_to_variable = { MIN_saving = 400 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_TOWARD_PROSPERITY
+        icon = GFX_focus_MYGO
+        x = 20
+        y = 4
+        prerequisite = { focus = MIN_FOCUS_DEEPEN_COOPERATION focus = MIN_FOCUS_MILITARY_FEEDS_CIVILIAN }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_TOWARD_PROSPERITY_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_production_speed_buildings_factor = 0.05
+                tooltip = production_speed_buildings_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_TOWARD_PROSPERITY_tt
+            add_to_variable = { MIN_unemployment = -0.04 }
+            add_to_variable = { MIN_saving = 800 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_REPAIR_TIANQI_BLAST
+        icon = GFX_focus_MYGO
+        x = 18
+        y = 4
+        prerequisite = { focus = MIN_FOCUS_MILITARY_FEEDS_CIVILIAN focus = MIN_FOCUS_DEEPEN_COOPERATION }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_REPAIR_TIANQI_BLAST_tip"
+            add_stability = 0.05
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_REPAIR_TIANQI_BLAST_tt
+            add_to_variable = { MIN_cash = -800 }
+            add_to_variable = { MIN_saving = 400 }
+}
+    }
+
+    focus = {
+        mutually_exclusive = { focus = MIN_FOCUS_CONTINUE_ECONOMIC_POLICY }
+        id = MIN_FOCUS_ABOLISH_DA_MING_BAOCHAO
+        icon = GFX_focus_MYGO
+        x = 22
+        y = 1
+        prerequisite = { focus = MIN_FOCUS_A_PILE_OF_CHIANG }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_ABOLISH_DA_MING_BAOCHAO_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_consumer_goods_factor = -0.10
+                tooltip = consumer_goods_factor_tt
+            }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_ABOLISH_DA_MING_BAOCHAO_tt
+            add_to_variable = { MIN_inflation = -0.1 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_NEW_MONETARY_POLICY
+        icon = GFX_focus_MYGO
+        x = 22
+        y = 2
+        prerequisite = { focus = MIN_FOCUS_ABOLISH_DA_MING_BAOCHAO }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_NEW_MONETARY_POLICY_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_production_speed_buildings_factor = 0.05
+                tooltip = production_speed_buildings_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+            unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_establish_currency_positioning
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_NEW_MONETARY_POLICY_tt
+            add_to_variable = { MIN_inflation = -0.06 }
+            add_to_variable = { MIN_saving = 600 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_CURB_INFLATION
+        icon = GFX_focus_MYGO
+        x = 21
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_NEW_MONETARY_POLICY }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_CURB_INFLATION_tip"
+            add_political_power = 50
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_CURB_INFLATION_tt
+            add_to_variable = { MIN_inflation = -0.08 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_RELIEVE_THE_POOR
+        icon = GFX_focus_MYGO
+        x = 23
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_NEW_MONETARY_POLICY }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_RELIEVE_THE_POOR_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor = 0.05
+                tooltip = production_speed_arms_factory_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+            unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_social_welfare
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_RELIEVE_THE_POOR_tt
+            add_to_variable = { MIN_unemployment = -0.05 }
+            add_to_variable = { MIN_cash = -500 }
+            add_to_variable = { MIN_saving = -600 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_ISSUE_CURRENCY
+        icon = GFX_focus_MYGO
+        x = 22
+        y = 4
+        prerequisite = { focus = MIN_FOCUS_NEW_MONETARY_POLICY }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_ISSUE_CURRENCY_tip"
+            add_war_support = 0.05
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_ISSUE_CURRENCY_tt
+            add_to_variable = { MIN_inflation = 0.04 }
+            add_to_variable = { MIN_cash = 1500 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_REEMPLOYMENT_PROGRAM
+        icon = GFX_focus_MYGO
+        x = 24
+        y = 4
+        prerequisite = { focus = MIN_FOCUS_RELIEVE_THE_POOR }
+        mutually_exclusive = { }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_REEMPLOYMENT_PROGRAM_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor = 0.05
+                tooltip = production_speed_arms_factory_factor_tt
+            }
+            unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_Reemployment_Plan
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_REEMPLOYMENT_PROGRAM_tt
+            add_to_variable = { MIN_unemployment = -0.06 }
+            add_to_variable = { MIN_cash = -700 }
+}
+    }
+
+    focus = {
+        mutually_exclusive = { focus = MIN_FOCUS_ABOLISH_DA_MING_BAOCHAO }
+        id = MIN_FOCUS_CONTINUE_ECONOMIC_POLICY
+        icon = GFX_focus_MYGO
+        x = 26
+        y = 1
+        prerequisite = { focus = MIN_FOCUS_A_PILE_OF_CHIANG }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_CONTINUE_ECONOMIC_POLICY_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_consumer_goods_factor = -0.10
+                tooltip = consumer_goods_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor = 0.05
+                tooltip = production_speed_arms_factory_factor_tt
+            }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_CONTINUE_ECONOMIC_POLICY_tt
+            add_to_variable = { MIN_inflation = 0.02 }
+            add_to_variable = { MIN_saving = 500 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_MILITARIZED_STATE
+        icon = GFX_focus_MYGO
+        x = 26
+        y = 2
+        prerequisite = { focus = MIN_FOCUS_CONTINUE_ECONOMIC_POLICY }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_MILITARIZED_STATE_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_production_speed_buildings_factor = 0.05
+                tooltip = production_speed_buildings_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+            unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_military_aid_economy
+unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_purge_military_influence
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_MILITARIZED_STATE_tt
+            add_to_variable = { MIN_inflation = 0.03 }
+            add_to_variable = { MIN_unemployment = -0.03 }
+            add_to_variable = { MIN_cash = 1200 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_ENRICH_THE_NATION
+        icon = GFX_focus_MYGO
+        x = 27
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_MILITARIZED_STATE }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_ENRICH_THE_NATION_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor = 0.05
+                tooltip = production_speed_arms_factory_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+            unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_seize_social_wealth
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_ENRICH_THE_NATION_tt
+            add_to_variable = { MIN_cash = 1800 }
+            add_to_variable = { MIN_saving = 400 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_UNEMPLOYED_ARMY
+        icon = GFX_focus_MYGO
+        x = 26
+        y = 4
+        prerequisite = { focus = MIN_FOCUS_ENRICH_THE_NATION }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_UNEMPLOYED_ARMY_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor = 0.05
+                tooltip = production_speed_arms_factory_factor_tt
+            }
+            unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_social_military_program
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_UNEMPLOYED_ARMY_tt
+            add_to_variable = { MIN_unemployment = -0.06 }
+            add_to_variable = { MIN_cash = 800 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_SUPPRESS_DISSENT
+        icon = GFX_focus_MYGO
+        x = 29
+        y = 1
+        prerequisite = { focus = MIN_FOCUS_A_PILE_OF_CHIANG }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_SUPPRESS_DISSENT_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_consumer_goods_factor = -0.10
+                tooltip = consumer_goods_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_SUPPRESS_DISSENT_tt
+            add_to_variable = { MIN_unemployment = 0.02 }
+            add_to_variable = { MIN_cash = -400 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_RELY_ON_THE_ARMY
+        icon = GFX_focus_MYGO
+        x = 28
+        y = 2
+        prerequisite = { focus = MIN_FOCUS_SUPPRESS_DISSENT }
+        mutually_exclusive = { }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_RELY_ON_THE_ARMY_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor = 0.05
+                tooltip = production_speed_arms_factory_factor_tt
+            }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_RELY_ON_THE_ARMY_tt
+            add_to_variable = { MIN_unemployment = -0.03 }
+            add_to_variable = { MIN_cash = -600 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_CONTACT_THE_MOON
+        icon = GFX_focus_MYGO
+        x = 30
+        y = 2
+        prerequisite = { focus = MIN_FOCUS_SUPPRESS_DISSENT }
+        mutually_exclusive = { }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_CONTACT_THE_MOON_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor = 0.05
+                tooltip = production_speed_arms_factory_factor_tt
+            }
+            unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_request_aid_for_the_poor
+unlock_decision_tooltip = MIN_ECONOMIC_CRISIS_request_funding
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_CONTACT_THE_MOON_tt
+            add_to_variable = { MIN_moon_influence = 0.1 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_STABILIZE_THE_SITUATION
+        icon = GFX_focus_MYGO
+        x = 29
+        y = 4
+        prerequisite = { focus = MIN_FOCUS_RELY_ON_THE_ARMY focus = MIN_FOCUS_CONTACT_THE_MOON }
+        mutually_exclusive = { }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_STABILIZE_THE_SITUATION_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_production_speed_buildings_factor = 0.05
+                tooltip = production_speed_buildings_factor_tt
+            }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_STABILIZE_THE_SITUATION_tt
+            add_to_variable = { MIN_inflation = -0.03 }
+            add_to_variable = { MIN_unemployment = -0.03 }
+}
+    }
+
+    focus = {
+        id = MIN_FOCUS_RETURN_TO_STABILITY
+        icon = GFX_focus_MYGO
+        x = 24
+        y = 5
+        prerequisite = { focus = MIN_FOCUS_UNEMPLOYED_ARMY focus = MIN_FOCUS_REEMPLOYMENT_PROGRAM }
+        prerequisite = { focus = MIN_FOCUS_TOWARD_PROSPERITY }
+        prerequisite = { focus = MIN_FOCUS_STABILIZE_THE_SITUATION }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_RETURN_TO_STABILITY_tip"
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_consumer_goods_factor = -0.10
+                tooltip = consumer_goods_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_production_speed_buildings_factor = 0.05
+                tooltip = production_speed_buildings_factor_tt
+            }
+            add_to_variable = {
+                MIN_ECONOMIC_CRISIS_monthly_population = 0.05
+                tooltip = monthly_population_tt
+            }
+            clamp_variable = { var = MIN_ECONOMIC_CRISIS_consumer_goods_factor min = 0 max = 1 }
+            clamp_variable = { var = MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor min = -1 max = 0 }
+            clamp_variable = { var = MIN_ECONOMIC_CRISIS_production_speed_buildings_factor min = -1 max = 0 }
+            clamp_variable = { var = MIN_ECONOMIC_CRISIS_monthly_population min = -1 max = 0 }
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_RETURN_TO_STABILITY_tt
+            add_to_variable = { MIN_inflation = -0.05 }
+            add_to_variable = { MIN_unemployment = -0.05 }
+            add_to_variable = { MIN_saving = 300 }
+}
+    }
+    focus = {
+        id = MIN_FOCUS_RECLAIM_SALT_AND_IRON_TRADE
+        icon = GFX_focus_MYGO
+        x = 25
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_MILITARIZED_STATE focus = MIN_FOCUS_NEW_MONETARY_POLICY }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_RECLAIM_SALT_AND_IRON_TRADE_tip"
+            add_political_power = 75
+            add_stability = 0.05
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_RECLAIM_SALT_AND_IRON_TRADE_tt
+            add_to_variable = { MIN_inflation = 0.02 }
+            add_to_variable = { MIN_cash = 1200 }
+            add_to_variable = { MIN_saving = 300 }
+}
+    }
+    focus = {
+        id = MIN_FOCUS_RESTORE_MOUNT_BUZHOU_B
+        icon = GFX_focus_MYGO
+        x = 30
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_CONTACT_THE_MOON }
+		cost = 4
+        completion_reward = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_tt
+            custom_effect_tooltip = "MIN_FOCUS_RESTORE_MOUNT_BUZHOU_B_tip"
+            add_stability = 0.05
+            add_political_power = 50
+                    # MIN_ECON_APPLIED
+			add_to_variable = { MIN_ECON_focus_done = 1 }
+            custom_effect_tooltip = MIN_ECON_MIN_FOCUS_RESTORE_MOUNT_BUZHOU_B_tt
+            add_to_variable = { MIN_inflation = 0.02 }
+            add_to_variable = { MIN_cash = -1500 }
+}
+    }
+
+
+    focus = {
+        id = MIN_FOCUS_POL_EMPEROR_SUPREME
+        icon = GFX_focus_MYGO
+        x = 41
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 50
+            add_stability = 0.05
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_EMPEROR_SUPREME completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_EXPLOIT_RIFTS
+        icon = GFX_focus_MYGO
+        x = 38
+        y = 1
+        prerequisite = { focus = MIN_FOCUS_POL_EMPEROR_SUPREME }
+        cost = 10
+        completion_reward = {
+            add_political_power = 75
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_EXPLOIT_RIFTS completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_SET_TIGERS
+        icon = GFX_focus_MYGO
+        x = 37
+        y = 2
+        prerequisite = { focus = MIN_FOCUS_POL_EXPLOIT_RIFTS }
+        cost = 10
+        completion_reward = {
+            add_political_power = 75
+            add_stability = -0.05
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_SET_TIGERS completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_CONTROL_EUNUCHS
+        icon = GFX_focus_MYGO
+        x = 34
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_POL_SET_TIGERS }
+        cost = 10
+        completion_reward = {
+            add_political_power = 100
+            add_stability = -0.05
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_CONTROL_EUNUCHS completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_ACCUSE_DONGLIN
+        icon = GFX_focus_MYGO
+        x = 36
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_POL_SET_TIGERS }
+        cost = 10
+        completion_reward = {
+            add_political_power = 75
+            add_stability = -0.05
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_ACCUSE_DONGLIN completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_MUZZLE_CENSORS
+        icon = GFX_focus_MYGO
+        x = 38
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_POL_SET_TIGERS }
+        cost = 10
+        completion_reward = {
+            add_political_power = 50
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_MUZZLE_CENSORS completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_CHECK_BUREAUCRATS
+        icon = GFX_focus_MYGO
+        x = 37
+        y = 4
+        prerequisite = { focus = MIN_FOCUS_POL_CONTROL_EUNUCHS }
+        prerequisite = { focus = MIN_FOCUS_POL_ACCUSE_DONGLIN }
+        prerequisite = { focus = MIN_FOCUS_POL_MUZZLE_CENSORS }
+        cost = 10
+        completion_reward = {
+            add_political_power = 100
+            add_stability = 0.05
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_CHECK_BUREAUCRATS completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_WOO_FRONTIER_ARMY
+        icon = GFX_focus_MYGO
+        x = 41
+        y = 1
+        prerequisite = { focus = MIN_FOCUS_POL_EMPEROR_SUPREME }
+        cost = 10
+        completion_reward = {
+            army_experience = 25
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_WOO_FRONTIER_ARMY completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_LIAODONG_OATH
+        icon = GFX_focus_MYGO
+        x = 41
+        y = 2
+        prerequisite = { focus = MIN_FOCUS_POL_WOO_FRONTIER_ARMY }
+        cost = 10
+        completion_reward = {
+            add_war_support = 0.1
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_LIAODONG_OATH completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_SCORCHED_EARTH
+        icon = GFX_focus_MYGO
+        x = 40
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_POL_LIAODONG_OATH }
+        cost = 10
+        completion_reward = {
+            add_stability = 0.05
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_SCORCHED_EARTH completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_DEFENSE_AS_OFFENSE
+        icon = GFX_focus_MYGO
+        x = 42
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_POL_LIAODONG_OATH }
+        cost = 10
+        completion_reward = {
+            army_experience = 25
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_DEFENSE_AS_OFFENSE completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_BUY_TIME
+        icon = GFX_focus_MYGO
+        x = 41
+        y = 4
+        prerequisite = { focus = MIN_FOCUS_POL_DEFENSE_AS_OFFENSE }
+        prerequisite = { focus = MIN_FOCUS_POL_SCORCHED_EARTH }
+        cost = 10
+        completion_reward = {
+            add_political_power = 75
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_BUY_TIME completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_PROMOTE_CONFIDANTS
+        icon = GFX_focus_MYGO
+        x = 44
+        y = 1
+        prerequisite = { focus = MIN_FOCUS_POL_EMPEROR_SUPREME }
+        cost = 10
+        completion_reward = {
+            add_political_power = 50
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_PROMOTE_CONFIDANTS completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_ABDICATE_POWER
+        icon = GFX_focus_MYGO
+        x = 46
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_POL_SELECT_WORTHY }
+        cost = 5
+        completion_reward = {
+            add_stability = 0.1
+            add_political_power = -50
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_ABDICATE_POWER completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_RESHAPE_CABINET
+        icon = GFX_focus_MYGO
+        x = 44
+        y = 3
+        prerequisite = { focus = MIN_FOCUS_POL_SELECT_WORTHY }
+        cost = 10
+        completion_reward = {
+            add_political_power = 100
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_RESHAPE_CABINET completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_WIN_HEARTS
+        icon = GFX_focus_MYGO
+        x = 45
+        y = 4
+        prerequisite = { focus = MIN_FOCUS_POL_RESHAPE_CABINET }
+        prerequisite = { focus = MIN_FOCUS_POL_ABDICATE_POWER }
+        cost = 10
+        completion_reward = {
+            add_stability = 0.1
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_WIN_HEARTS completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_PURGE_TRAITORS
+        icon = GFX_focus_MYGO
+        x = 39
+        y = 5
+        prerequisite = { focus = MIN_FOCUS_POL_CHECK_BUREAUCRATS }
+        prerequisite = { focus = MIN_FOCUS_POL_BUY_TIME }
+        prerequisite = { focus = MIN_FOCUS_POL_WIN_HEARTS }
+        cost = 15
+        completion_reward = {
+            add_stability = 0.1
+            add_war_support = 0.05
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_PURGE_TRAITORS completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_WIELD_THUNDER
+        icon = GFX_focus_MYGO
+        x = 43
+        y = 5
+        prerequisite = { focus = MIN_FOCUS_POL_WIN_HEARTS }
+        prerequisite = { focus = MIN_FOCUS_POL_BUY_TIME }
+        prerequisite = { focus = MIN_FOCUS_POL_CHECK_BUREAUCRATS }
+        cost = 15
+        completion_reward = {
+            add_political_power = 150
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_WIELD_THUNDER completed"
+        }
+    }
+
+    focus = {
+        id = MIN_FOCUS_POL_ONE_SUN
+        icon = GFX_focus_MYGO
+        x = 41
+        y = 6
+        prerequisite = { focus = MIN_FOCUS_POL_WIELD_THUNDER }
+        prerequisite = { focus = MIN_FOCUS_POL_PURGE_TRAITORS }
+        cost = 20
+        completion_reward = {
+            add_stability = 0.15
+            add_political_power = 150
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_ONE_SUN completed"
+        }
+    }
+
+
+    focus = {
+        id = MIN_FOCUS_POL_SELECT_WORTHY
+        icon = GFX_focus_MYGO
+        x = 45
+        y = 2
+        prerequisite = { focus = MIN_FOCUS_POL_PROMOTE_CONFIDANTS }
+        cost = 10
+        completion_reward = {
+            add_political_power = 50
+            add_stability = 0.05
+            log = "[GetDateText]: [Root.GetName]: Focus MIN_FOCUS_POL_SELECT_WORTHY completed"
+        }
+    }
+
+}

@@ -1,0 +1,11 @@
+characters={
+	
+	ENG_Charles_1={
+		name = ENG_Charles_1
+		country_leader = {
+			traits = {  }
+			expire = "1965.1.1.1"
+			ideology = despotism_sub
+		}
+	}
+}

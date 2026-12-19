@@ -1,0 +1,53 @@
+state = {
+	id = 753
+	name = "STATE_753"
+	
+	manpower = 3000000
+	buildings_max_level_factor = 1.000
+	state_category = rural
+
+	history = {
+
+		owner =  MIN
+		add_core_of =  MIN
+		add_core_of =  MIN
+		add_core_of =  MIN
+
+		victory_points = {
+			5193 1 # Minsien
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				transfer_state_to =  MIN
+				add_core_of =  MIN
+				remove_core_of =  MIN
+			}
+		}
+
+		1938.10.25 = {
+		IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				remove_core_of =  MIN
+			}		
+			owner =  MIN
+			controller =  MIN
+		}
+
+	}
+
+	provinces = {
+		1257 4375 4403 9966 19682 19742 8532 19776 14676
+	}
+	local_supplies = 1.0
+ 
+}

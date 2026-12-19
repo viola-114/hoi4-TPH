@@ -1,0 +1,558 @@
+MIN_wenyuan_pavilion = {
+    MIN_wenyuan_on = {#开启文渊阁
+        allowed = {
+            always = yes
+        }
+        visible = {
+            NOT = {
+                has_global_flag = MIN_wenyuan_on
+            }
+        }
+        available = {
+            NOT = {
+                has_global_flag = MIN_wenyuan_on
+            }
+        }
+        complete_effect = {
+            set_global_flag = MIN_wenyuan_on
+        }
+    }
+    MIN_wenyuan_off = {#关闭
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_global_flag = MIN_wenyuan_on
+        }
+        available = {
+            has_global_flag = MIN_wenyuan_on
+        }
+        complete_effect = {
+            clr_global_flag = MIN_wenyuan_on
+        }
+    }
+    MIN_wenyuan_1 = {#史料
+        allowed = {
+            always = yes
+        }
+        visible = {
+            has_global_flag = MIN_wenyuan_on
+        }
+        available = {
+            has_global_flag = MIN_wenyuan_on
+        }
+        complete_effect = {
+            country_event = MING.e.wenyuan.1
+        }
+    }
+}
+
+MIN_DEBUG_ZZS = {#调试
+    MIN_DEBUG_ZZS_JJBK = {
+        allowed = {
+            always = yes
+        }
+        complete_effect = {
+            country_event = MING.E.A.1
+        }
+    }
+}
+MIN_ECONOMIC_REFORM = {
+    MIN_ECONOMIC_REFORM_END = {#经济危机结束
+        days_mission_timeout = 365
+        visible = {
+            has_completed_focus = MIN_FOCUS_TURNIP_WINTER
+        }
+        activation = {
+            has_completed_focus = MIN_FOCUS_TURNIP_WINTER
+        }
+        fire_only_once = yes
+        is_good = yes
+        available = {
+            always = no
+        } 
+        timeout_effect = {
+            remove_dynamic_modifier = {
+                modifier = MIN_ECONOMIC_CRISIS
+            }
+        }
+    }
+    MIN_ECONOMIC_REFORM_DISTRIBUTE_FOOD = {
+        cost = 150
+        visible = {
+            has_completed_focus = MIN_FOCUS_HANDLE_CRISIS
+        }
+        available = {
+            has_completed_focus = MIN_FOCUS_HANDLE_CRISIS
+        }
+        days_re_enable = 180
+        days_remove = 7
+        remove_effect = {
+            add_days_mission_timeout = {
+                mission = MIN_ECONOMIC_REFORM_END
+                days = -30
+            }
+        }
+    }
+    MIN_ECONOMIC_REFORM_SLIVER_SUPPLY_WORKSHOP = {
+        cost = 25
+        visible = {
+            has_completed_focus = MIN_FOCUS_HANDLE_CRISIS
+        }
+        available = {
+            has_completed_focus = MIN_FOCUS_HANDLE_CRISIS
+        }
+        days_re_enable = 180
+        days_remove = 7
+        remove_effect = {
+            add_stability = -0.1
+            add_days_mission_timeout = {
+                mission = MIN_ECONOMIC_REFORM_END
+                days = -45
+            }
+        }
+    }
+    MIN_ECONOMIC_REFORM_REDUCE_MILITARY_PAY = {
+        cost = 25
+        visible = {
+            has_completed_focus = MIN_FOCUS_HANDLE_CRISIS
+        }
+        available = {
+            has_completed_focus = MIN_FOCUS_HANDLE_CRISIS
+        }
+        days_re_enable = 180
+        days_remove = 7
+        remove_effect = {
+            add_war_support = -0.1
+            add_days_mission_timeout = {
+                mission = MIN_ECONOMIC_REFORM_END
+                days = -60
+            }
+        }
+    }
+}
+MIN_NURGAN_WAR = {
+    MIN_NURGAN_WAR_BORDER_CONFLICT = {
+        days_mission_timeout = 14
+        visible = {
+            MIN = {
+                has_completed_focus = MIN_FOCUS_NEVER_COMPROMISE
+            }
+        }
+	fire_only_once = yes
+        activation = {
+            has_completed_focus = MIN_FOCUS_SABER_RATTLING
+        }
+        is_good = yes
+        timeout_effect = {
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = -100
+            }
+        }
+    }
+    MIN_NURGAN_WAR_REVOLUTION_START = { #叛乱开始
+        days_mission_timeout = 170
+        visible = {
+            MIN = {
+                has_completed_focus = MIN_FOCUS_NORTHERN_MANDATE_OF_HEAVEN
+            }
+        }
+        activation = {
+            MIN = {
+                has_completed_focus = MIN_FOCUS_NORTHERN_MANDATE_OF_HEAVEN
+            }
+        }
+        available = {
+            has_country_flag = MIN_NURGAN_WAR_START
+        }
+        is_good = no
+    }
+    MIN_NURGAN_WAR_MILITARY_PARADE = {
+        fire_only_once = yes
+        visible = {
+            has_completed_focus = MIN_FOCUS_NEVER_COMPROMISE
+        }
+        custom_cost_trigger = {
+            has_equipment = {
+                infantry_equipment > 100
+            }
+        }
+        custom_cost_text = decision_cost_ie_100
+        complete_effect = {
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = -100
+            }
+            custom_effect_tooltip = "MIN_FOCUS_SWORD_POINTS_NORTH_tip"
+            add_to_variable = {
+                MIN_NURGAN_WAR_READY = 0.2
+            }
+        }
+    }
+    MIN_NURGAN_WAR_DOMESTIC_PUBLICITY = {
+        fire_only_once = yes
+        visible = {
+            has_completed_focus = MIN_FOCUS_NEVER_COMPROMISE
+        }
+        cost = 5
+        complete_effect = {
+            custom_effect_tooltip = "MIN_FOCUS_SWORD_POINTS_NORTH_tip"
+            add_to_variable = {
+                MIN_NURGAN_WAR_READY = 0.05
+            }
+            add_war_support = 0.025
+        }
+    }
+    MIN_NURGAN_WAR_PUBLICITY_IS_POWERFUL = {
+        fire_only_once = yes
+        visible = {
+            has_completed_focus = MIN_FOCUS_NEVER_COMPROMISE
+        }
+        cost = 15
+        complete_effect = {
+            custom_effect_tooltip = "MIN_FOCUS_SWORD_POINTS_NORTH_tip"
+            add_to_variable = {
+                MIN_NURGAN_WAR_READY = 0.1
+            }
+            add_war_support = 0.05
+        }
+    }
+    MIN_NURGAN_WAR_PUBLICITY_VICTORY = {
+        fire_only_once = yes
+        visible = {
+            has_completed_focus = MIN_FOCUS_NEVER_COMPROMISE
+        }
+        cost = 50
+        complete_effect = {
+            custom_effect_tooltip = "MIN_FOCUS_SWORD_POINTS_NORTH_tip"
+            add_to_variable = {
+                MIN_NURGAN_WAR_READY = 0.15
+            }
+            add_war_support = 0.075
+        }
+    }
+}
+MIN_ECONOMIC_CRISIS = {
+    # ===== 政策决议（15 条，7 天执行 + 90 天冷却 + 第 3 次起加价） =====
+    MIN_ECONOMIC_CRISIS_alleviate_inflation = {
+        desc = MIN_ECONOMIC_CRISIS_alleviate_inflation_desc
+        icon = GFX_decision_generic_industry
+        days_remove = 7
+        days_re_enable = 90
+        cost = 50
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_alleviate_inflation_tt
+            add_to_variable = { MIN_inflation = -0.12 }
+            add_to_variable = { MIN_unemployment = 0.02 }
+            add_to_variable = { MIN_cash = -800 }
+            clamp_variable = { var = MIN_inflation min = 0 max = 5 }
+            clamp_variable = { var = MIN_unemployment min = 0 max = 5 }
+            clamp_variable = { var = MIN_cash min = 0 max = 999999 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_SMALL_PRINTING = {
+        desc = MIN_ECONOMIC_CRISIS_SMALL_PRINTING_desc
+        icon = GFX_decision_generic_factory
+        days_remove = 7
+        days_re_enable = 90
+        cost = 25
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_SMALL_PRINTING_tt
+            add_to_variable = { MIN_inflation = 0.03 }
+            add_to_variable = { MIN_cash = 2500 }
+            add_to_variable = { MIN_saving = -300 }
+            clamp_variable = { var = MIN_saving min = 0 max = 999999 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_SOCIAL_REEMPLOYMENT = {
+        desc = MIN_ECONOMIC_CRISIS_SOCIAL_REEMPLOYMENT_desc
+        icon = GFX_decision_generic_civil_support
+        days_remove = 7
+        days_re_enable = 90
+        cost = 50
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_SOCIAL_REEMPLOYMENT_tt
+            add_to_variable = { MIN_unemployment = -0.10 }
+            add_to_variable = { MIN_inflation = -0.02 }
+            add_to_variable = { MIN_cash = -1200 }
+            clamp_variable = { var = MIN_unemployment min = 0 max = 5 }
+            clamp_variable = { var = MIN_cash min = 0 max = 999999 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_MOON_INFLUENCE = {
+        desc = MIN_ECONOMIC_CRISIS_MOON_INFLUENCE_desc
+        icon = GFX_decision_generic_operation
+        cost = 10
+        days_remove = 35
+        fire_only_once = yes
+        available = { always = no }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_MOON_INFLUENCE_tt
+            add_to_variable = { MIN_moon_influence = 0.1 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_establish_currency_positioning = {
+        desc = MIN_ECONOMIC_CRISIS_establish_currency_positioning_desc
+        icon = GFX_decision_generic_construction
+        cost = 25
+        days_remove = 7
+        fire_only_once = yes
+        visible = { has_completed_focus = MIN_FOCUS_NEW_MONETARY_POLICY }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_establish_currency_positioning_tt
+            add_to_variable = { MIN_inflation = -0.05 }
+            add_to_variable = { MIN_saving = 1500 }
+            clamp_variable = { var = MIN_inflation min = 0 max = 5 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_social_welfare = {
+        desc = MIN_ECONOMIC_CRISIS_social_welfare_desc
+        icon = GFX_decision_generic_protection
+        cost = 10
+        days_remove = 7
+        days_re_enable = 90
+        visible = { has_completed_focus = MIN_FOCUS_RELIEVE_THE_POOR }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_social_welfare_tt
+            add_to_variable = { MIN_inflation = -0.02 }
+            add_to_variable = { MIN_unemployment = -0.04 }
+            add_to_variable = { MIN_cash = -500 }
+            add_to_variable = { MIN_saving = -300 }
+            add_stability = 0.05
+            clamp_variable = { var = MIN_unemployment min = 0 max = 5 }
+            clamp_variable = { var = MIN_cash min = 0 max = 999999 }
+            clamp_variable = { var = MIN_saving min = 0 max = 999999 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_Reemployment_Plan = {
+        desc = MIN_ECONOMIC_CRISIS_Reemployment_Plan_desc
+        icon = GFX_decision_generic_construction
+        cost = 25
+        days_remove = 7
+        days_re_enable = 90
+        visible = { has_completed_focus = MIN_FOCUS_REEMPLOYMENT_PROGRAM }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_Reemployment_Plan_tt
+            add_to_variable = { MIN_unemployment = -0.08 }
+            add_to_variable = { MIN_cash = -900 }
+            clamp_variable = { var = MIN_unemployment min = 0 max = 5 }
+            clamp_variable = { var = MIN_cash min = 0 max = 999999 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_military_aid_economy = {
+        desc = MIN_ECONOMIC_CRISIS_military_aid_economy_desc
+        icon = GFX_decision_generic_army_support
+        cost = 25
+        days_remove = 7
+        days_re_enable = 90
+        visible = { has_completed_focus = MIN_FOCUS_MILITARIZED_STATE }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_military_aid_economy_tt
+            add_to_variable = { MIN_cash = 1800 }
+            add_to_variable = { MIN_unemployment = -0.02 }
+            add_to_variable = { MIN_inflation = 0.02 }
+            clamp_variable = { var = MIN_unemployment min = 0 max = 5 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_purge_military_influence = {
+        desc = MIN_ECONOMIC_CRISIS_purge_military_influence_desc
+        icon = GFX_decision_oppression
+        cost = 25
+        days_remove = 7
+        fire_only_once = yes
+        visible = { has_completed_focus = MIN_FOCUS_MILITARIZED_STATE }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_purge_military_influence_tt
+            add_to_variable = { MIN_inflation = -0.03 }
+            add_to_variable = { MIN_cash = -500 }
+            add_to_variable = { MIN_saving = 900 }
+            add_to_variable = { MIN_militart_influence = -0.1 }
+            clamp_variable = { var = MIN_inflation min = 0 max = 5 }
+            clamp_variable = { var = MIN_cash min = 0 max = 999999 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_seize_social_wealth = {
+        desc = MIN_ECONOMIC_CRISIS_seize_social_wealth_desc
+        icon = GFX_decision_generic_political_discourse
+        cost = 25
+        days_remove = 7
+        days_re_enable = 90
+        visible = { has_completed_focus = MIN_FOCUS_ENRICH_THE_NATION }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_seize_social_wealth_tt
+            add_to_variable = { MIN_cash = 3000 }
+            add_to_variable = { MIN_saving = -400 }
+            add_to_variable = { MIN_inflation = 0.03 }
+            add_to_variable = { MIN_unemployment = 0.03 }
+            add_days_mission_timeout = {
+                mission = MIN_ECONOMIC_CRISIS_save_the_situation
+                days = -15
+            }
+            clamp_variable = { var = MIN_saving min = 0 max = 999999 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_social_military_program = {
+        desc = MIN_ECONOMIC_CRISIS_social_military_program_desc
+        icon = GFX_decision_generic_military
+        cost = 25
+        days_remove = 7
+        days_re_enable = 90
+        visible = { has_completed_focus = MIN_FOCUS_UNEMPLOYED_ARMY }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_social_military_program_tt
+            add_to_variable = { MIN_unemployment = -0.06 }
+            add_to_variable = { MIN_inflation = 0.02 }
+            add_to_variable = { MIN_cash = -700 }
+            clamp_variable = { var = MIN_unemployment min = 0 max = 5 }
+            clamp_variable = { var = MIN_cash min = 0 max = 999999 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_exploit_colonies = {
+        desc = MIN_ECONOMIC_CRISIS_exploit_colonies_desc
+        icon = GFX_decision_generic_nationalism
+        cost = 25
+        days_remove = 7
+        days_re_enable = 90
+        visible = { has_completed_focus = MIN_FOCUS_SQUEEZE_THEM_DRY }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_exploit_colonies_tt
+            add_to_variable = { MIN_cash = 2000 }
+            add_to_variable = { MIN_saving = 500 }
+            add_to_variable = { MIN_inflation = 0.02 }
+            add_to_variable = { MIN_unemployment = 0.02 }
+            add_days_mission_timeout = {
+                mission = MIN_ECONOMIC_CRISIS_save_the_situation
+                days = -15
+            }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_shared_prosperity = {
+        desc = MIN_ECONOMIC_CRISIS_shared_prosperity_desc
+        icon = GFX_decision_generic_form_nation
+        cost = 25
+        days_remove = 7
+        days_re_enable = 90
+        visible = { has_completed_focus = MIN_FOCUS_OPEN_SPECIAL_ECONOMIC_ZONES }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_shared_prosperity_tt
+            add_to_variable = { MIN_saving = 1800 }
+            add_to_variable = { MIN_unemployment = -0.04 }
+            add_to_variable = { MIN_inflation = -0.03 }
+            add_to_variable = { MIN_cash = -600 }
+            clamp_variable = { var = MIN_unemployment min = 0 max = 5 }
+            clamp_variable = { var = MIN_cash min = 0 max = 999999 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_request_aid_for_the_poor = {
+        desc = MIN_ECONOMIC_CRISIS_request_aid_for_the_poor_desc
+        icon = GFX_decision_generic_speech
+        cost = 25
+        days_remove = 7
+        days_re_enable = 90
+        visible = { has_completed_focus = MIN_FOCUS_CONTACT_THE_MOON }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_request_aid_for_the_poor_tt
+            add_to_variable = { MIN_unemployment = -0.05 }
+            add_to_variable = { MIN_cash = -400 }
+            add_to_variable = { MIN_saving = -800 }
+            clamp_variable = { var = MIN_unemployment min = 0 max = 5 }
+            clamp_variable = { var = MIN_cash min = 0 max = 999999 }
+            clamp_variable = { var = MIN_saving min = 0 max = 999999 }
+        }
+    }
+    MIN_ECONOMIC_CRISIS_request_funding = {
+        desc = MIN_ECONOMIC_CRISIS_request_funding_desc
+        icon = GFX_decision_generic_fundraising
+        cost = 25
+        days_remove = 7
+        days_re_enable = 90
+        visible = { has_completed_focus = MIN_FOCUS_CONTACT_THE_MOON }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECONOMIC_CRISIS_request_funding_tt
+            add_to_variable = { MIN_cash = 2200 }
+            add_to_variable = { MIN_saving = -600 }
+            add_to_variable = { MIN_inflation = 0.03 }
+            clamp_variable = { var = MIN_saving min = 0 max = 999999 }
+        }
+    }
+
+    # ===== 任务决议：挽救局势（700 天上限，掠夺类政策会缩短） =====
+    MIN_ECONOMIC_CRISIS_save_the_situation = {
+        desc = MIN_ECONOMIC_CRISIS_save_the_situation_desc
+        icon = GFX_decision_generic_political
+        is_good = no
+        days_mission_timeout = 700
+        fire_only_once = yes
+        available = { has_country_flag = MIN_ECON_RECOVERED }
+        activation = { has_completed_focus = MIN_FOCUS_A_PILE_OF_CHIANG }
+        visible = { has_completed_focus = MIN_FOCUS_A_PILE_OF_CHIANG }
+        timeout_effect = {
+            if = {
+                limit = { NOT = { has_country_flag = MIN_ECON_RECOVERED } }
+                country_event = { id = MING.E.A.20 }
+            }
+        }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECON_MISSION_TT
+        }
+    }
+
+    # ===== 胜利检测：四项指标达标即可宣告复苏 =====
+    MIN_ECONOMIC_CRISIS_declare_recovery = {
+        desc = MIN_ECONOMIC_CRISIS_declare_recovery_desc
+        icon = GFX_decision_generic_fundraising
+        is_good = yes
+        cost = 0
+        days_remove = 0
+        days_re_enable = 1
+        fire_only_once = yes
+        visible = { has_completed_focus = MIN_FOCUS_A_PILE_OF_CHIANG }
+        available = {
+            NOT = { has_global_flag = MIN_ECON_FINISHED }
+            custom_trigger_tooltip = {
+                tooltip = MIN_ECON_COND_inflation
+                check_variable = { MIN_inflation < 0.36 }
+            }
+            custom_trigger_tooltip = {
+                tooltip = MIN_ECON_COND_unemployment
+                check_variable = { MIN_unemployment < 0.36 }
+            }
+            custom_trigger_tooltip = {
+                tooltip = MIN_ECON_COND_cash
+                check_variable = { MIN_cash > 37999 }
+            }
+            custom_trigger_tooltip = {
+                tooltip = MIN_ECON_COND_saving
+                check_variable = { MIN_saving > 13999 }
+            }
+            custom_trigger_tooltip = {
+                tooltip = MIN_ECON_COND_focus
+                check_variable = { MIN_ECON_focus_done > 7 }
+            }
+        }
+        complete_effect = {
+            custom_effect_tooltip = MIN_ECON_WIN_TT
+            set_country_flag = MIN_ECON_RECOVERED
+            country_event = { id = MING.E.A.19 }
+        }
+    }
+}
+
+MIN_STARCHART = {
+    MIN_ECONOMIC_CRISIS_open_starchart = {
+        icon = GFX_decision_generic_operation
+        cost = 0
+        days_remove = 0
+        days_re_enable = 1
+        fire_only_once = no
+        is_good = yes
+        available = { always = yes }
+        visible = { always = yes }
+        complete_effect = {
+            set_variable = { solar_open = 1 }
+            set_variable = { solar_sel = 0 }
+            set_variable = { solar_zoom = 1 }
+        }
+    }
+}

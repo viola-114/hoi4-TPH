@@ -1,0 +1,78 @@
+division_template = {
+	name = "殷地安人民解放军"
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 0 y = 2 }
+		irregular_infantry = { x = 1 y = 0 }
+		irregular_infantry = { x = 1 y = 1 }
+		irregular_infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "殷地革命游击队"
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 0 y = 2 }
+	}
+}
+
+# ========== 2. 初始部队部署 ==========
+units = {
+	# --- 正规军序列 ---
+	division = {
+		name = "第一革命"
+		location = 12461  
+		division_template = "殷地安人民解放军"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "第二革命"
+		location = 3834 
+		division_template = "殷地安人民解放军"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "第三革命"
+		location = 3834 
+		division_template = "殷地安人民解放军"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.8
+	}
+	
+	# --- 游击队序列 ---
+	division = {
+		name = "第一游击"
+		location = 7517 
+		division_template = "殷地革命游击队"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "第二游击"
+		location = 13215 
+		division_template = "殷地革命游击队"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "第三游击"
+		location = 13215 
+		division_template = "殷地革命游击队"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "第四游击"
+		location = 13215 
+		division_template = "殷地革命游击队"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.5
+	}
+}

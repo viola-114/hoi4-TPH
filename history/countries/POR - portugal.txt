@@ -1,0 +1,8 @@
+capital = 112
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+oob = "POR_1636"
+set_oob = ZHAZHASHI_1145

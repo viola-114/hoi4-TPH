@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_NAR_nawaais
+		texturefile = "gfx/leaders/NAR/portrait_NAR_nawaais.png"
+	}
+}

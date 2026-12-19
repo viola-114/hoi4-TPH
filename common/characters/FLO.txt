@@ -1,0 +1,14 @@
+characters = {
+	FLO_common = {
+		name = FLO_common
+		portraits = { 
+		    civilian = { 
+			    large = "GFX_common" 
+			}
+		}
+		country_leader = {
+			ideology = anarchist_communism
+            id = -1
+		}
+	}
+}

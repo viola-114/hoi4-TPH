@@ -1,0 +1,15 @@
+characters = {
+	LUS_bulagan = {
+		name = LUS_bulagan
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_POR_bulagan"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			id = -1
+		}
+	}
+}

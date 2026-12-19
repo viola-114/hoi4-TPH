@@ -1,0 +1,34 @@
+
+state={
+	id=340
+	name="STATE_340"
+	manpower = 1077853
+	resources={
+		chromium=39 # was: 54
+	}
+
+	state_category = town
+
+	history={
+		owner =  MMF
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			dockyard = 1
+		}
+		
+		victory_points = {
+			9799 5
+		}
+		
+	
+		controller=MMF
+		add_core_of=TUR
+	}
+
+	provinces={
+		16207 16209
+	}
+
+	local_supplies=0.0 
+}

@@ -1,0 +1,26 @@
+
+state={
+	id=390
+	name="STATE_390"
+	manpower = 692849
+	state_category = rural
+
+	history={
+		owner =  INY
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of =  INY
+
+		victory_points =  {
+			1747 1 
+		}
+	}
+
+	provinces={
+		3750 4839 1767 4820 6722 10587 12566 4794 1875 1747 7745 4749 7840 3613
+	}
+
+	local_supplies=0.0 
+}

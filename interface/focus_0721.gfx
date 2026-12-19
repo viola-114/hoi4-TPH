@@ -1,0 +1,6 @@
+spriteTypes = {	
+	SpriteType = {
+		name = "GFX_focus_MYGO"
+		texturefile = "gfx/interface/goals/anon_wtfuck.png"
+	}		
+}

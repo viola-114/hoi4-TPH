@@ -1,0 +1,5 @@
+dangpai = {
+	no_dangpai = {
+		allowed = { original_tag = PRY }
+	}
+}

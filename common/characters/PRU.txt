@@ -1,0 +1,15 @@
+characters = {
+	PRU_jinjia = {
+		name = PRU_jinjia
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRU/portrait_PRU_jinjia.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			id = -1
+		}
+	}
+}

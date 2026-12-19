@@ -1,0 +1,10 @@
+NRM_decz_A = {   #内战/革命
+	visible = {
+		always = no
+	}
+	icon = GFX_decision_generic_political_rally
+	allowed = {
+		always = no
+	}
+	priority = 91
+}

@@ -1,0 +1,238 @@
+focus_tree = {
+	id = PRY
+	country = {
+		factor = 0
+		modifier = {
+			add = 10000
+			tag = PRY
+		}
+	}
+	default = no
+	focus = {
+		id = PRY_fire_1
+		x = 10
+		y = 1
+		cost = 1
+		icon = GFX_focus_JAP_raise_the_red_flag_high
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			add_ideas = YIN_people_liberation_army
+		}
+	}
+	focus = {
+		id = PRY_fire_2
+		x = 9
+		y = 2
+		cost = 2
+		icon = GFX_focus_NORDIC_com_selector_army
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = PRY_fire_1
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_army_experience = 15
+			swap_ideas = {
+				remove_idea = YIN_people_liberation_army
+				add_idea = YIN_people_liberation_army_2
+			}
+			country_event = {
+				id = PRY_FIRE.2
+			}
+		}
+	}
+	focus = {
+		id = PRY_fire_3
+		x = 11
+		y = 2
+		cost = 2
+		icon = GFX_focus_PRC_army_command
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = PRY_fire_1
+		}
+		completion_reward = {
+			add_political_power = 60
+		}
+	}
+	focus = {
+		id = PRY_fire_4
+		x = 8
+		y = 3
+		cost = 3
+		icon = GFX_focus_PRC_revolutionary_war_of_the_masses
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = PRY_fire_2
+		}
+		completion_reward = {
+			country_event = {
+				id = PRY_FIRE.3
+			}
+			add_stability = 0.1
+			add_army_experience = 15
+		}
+	}
+	focus = {
+		id = PRY_fire_5
+		x = 9
+		y = 4
+		cost = 4
+		icon = GFX_focus_generic_spur_communist_revolutions
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = PRY_fire_2
+		}
+		prerequisite = {
+			focus = PRY_fire_6
+		}
+		prerequisite = {
+			focus = PRY_fire_4
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = YIN_people_liberation_army_2
+				add_idea = YIN_people_liberation_army_3
+			}
+		}
+	}
+	focus = {
+		id = PRY_fire_6
+		x = 10
+		y = 3
+		cost = 3
+		icon = GFX_focus_generic_communist_industry
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = PRY_fire_3
+		}
+		completion_reward = {
+			add_ideas = YIN_shame_on_laziness
+			country_event = {
+				id = PRY_FIRE.4
+			}
+		}
+	}
+	focus = {
+		id = PRY_fire_7
+		x = 12
+		y = 3
+		cost = 3
+		icon = GFX_focus_JAP_upgrade_the_oriental_development_company
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = PRY_fire_3
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+			add_war_support = 0.05
+			country_event = {
+				id = PRY_FIRE.5
+			}
+		}
+	}
+	focus = {
+		id = PRY_fire_8
+		x = 14
+		y = 3
+		cost = 2
+		icon = GFX_focus_ETH_empower_the_ras
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = PRY_fire_3
+		}
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = PRY_fire_9
+		x = 12
+		y = 4
+		cost = 2
+		icon = GFX_focus_RAJ_seven_shackles
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = PRY_fire_7
+		}
+		completion_reward = {
+			country_event = {
+				id = PRY_FIRE.6
+			}
+		}
+	}
+	focus = {
+		id = PRY_fire_10
+		x = 14
+		y = 4
+		cost = 2
+		icon = GFX_focus_PRC_three_rules_of_discipline
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		prerequisite = {
+			focus = PRY_fire_8
+		}
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = PRY_fire_11
+		x = 10
+		y = 5
+		cost = 3
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_BEL_government_resigns
+		prerequisite = {
+			focus = PRY_fire_5
+		}
+		prerequisite = {
+			focus = PRY_fire_9
+		}
+		completion_reward = { country_event = { id = PRY_FIRE.10 } }
+	}
+	focus = {
+		id = PRY_fire_12
+		x = 13
+		y = 5
+		cost = 3
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_YUG_pan_slavic_congress
+		prerequisite = {
+			focus = PRY_fire_9
+		}
+		prerequisite = {
+			focus = PRY_fire_10
+		}
+		completion_reward = { country_event = { id = yinzhou.e.8 } }
+	}
+	focus = {
+		id = PRY_fire_13
+		x = 11
+		y = 6
+		cost = 1
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_generic_diverse_army
+		prerequisite = {
+			focus = PRY_fire_11
+		}
+		prerequisite = {
+			focus = PRY_fire_12
+		}
+		completion_reward = { PRY = { add_stability = 0.25 } }
+	}
+}

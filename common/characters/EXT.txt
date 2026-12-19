@@ -1,0 +1,15 @@
+characters = {
+	EXT_suotuo = {
+		name = EXT_suotuo
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EXT/portrait_EXT_suotuo.png"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			id = -1
+		}
+	}
+}

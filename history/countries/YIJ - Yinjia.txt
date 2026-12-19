@@ -1,0 +1,16 @@
+capital = 305
+set_research_slots = 3
+set_stability = 0.56
+set_war_support = 1
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 0
+	fascism = 0
+	communism = 0
+	neutrality = 100
+}
+recruit_character = PRU_jinjia
+set_oob = ZHAZHASHI_1145

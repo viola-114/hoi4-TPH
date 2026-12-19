@@ -1,0 +1,17 @@
+focus_tree = {
+	id = MAN_focustree_A
+	reset_on_civilwar = no
+	default = no
+	country = {
+		factor = 0
+		modifier = {
+			add = 91
+			tag = MAN
+		}
+	}
+	continuous_focus_position = {
+		x = 1200
+		y = 9178
+	}
+	
+}

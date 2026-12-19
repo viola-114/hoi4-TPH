@@ -1,0 +1,64 @@
+state = {
+	id = 51
+	name = "STATE_51"
+	manpower = 6144743
+	resources = {
+		steel = 35  #was 18 #was 30 was: 54
+		coal = 60 # initial distribution / 660 total
+	}
+
+	state_category = megalopolis #was metropolis, 2 slots diff
+	
+	history = {
+
+		owner =  BGD
+
+
+		victory_points = {
+			587 5 # Köln
+		}
+
+		#victory_points = {
+		#	3444 5 # Düsseldorf
+		#}
+
+		#victory_points = {
+		#	3547 1 # Bonn
+		#}
+
+		buildings = {
+			infrastructure = 4
+			arms_factory = 3
+			industrial_complex = 4 #WUR  2
+			air_base = 3
+			3488 = { dam = 1 }
+		}
+
+		add_core_of = RHI
+		1939.1.1 = {
+			buildings = {
+				air_base = 6
+				radar_station = 1
+				#Westwall Forts
+				9522 = {
+					bunker = 2
+				}
+				3547 = {
+					bunker = 2
+				}
+			}
+		}
+	
+		
+	
+		1936.3.7 = {
+			set_demilitarized_zone = no
+		}
+	}
+
+	provinces = {
+		587 3547 9522 15821 15833 15834 18130 18140 18144 3488 
+	}
+	
+	local_supplies = 0.0 
+}

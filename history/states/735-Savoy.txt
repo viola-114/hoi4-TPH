@@ -1,0 +1,71 @@
+state = {
+	id = 735
+	name = "STATE_735"
+
+	state_category = town
+
+	manpower = 907500
+
+	history = {
+
+		owner =  SVY
+		add_core_of =  SVY
+		add_core_of =  SVY
+		add_claim_by =  SVY
+
+		victory_points = {
+			778 1 # Annecy
+		}
+		victory_points = {
+			6788 10 
+		}
+		victory_points = {
+			6780 5 
+		}
+
+		
+
+		buildings = {
+			infrastructure = 2
+
+	
+
+			# Tignes Dam
+			#9745 = { dam = 1 }
+
+		
+			6788 = {
+
+				naval_base = 8
+
+			}
+			9909 = {
+			
+				naval_base = 2
+			
+			}
+		}
+
+	
+		victory_points = {
+			9909 5 # Nice
+		}
+		1939.1.1 = {
+			buildings = {
+			6788 = {
+
+				naval_facility = 1 # Genoa Facilities
+
+			}
+			}
+		}
+	}
+
+	provinces = {
+		611 770 778 6780 6788 9603 9738 9745 11573 11721 11723 11730 11891 13586 13587 14476 14636 14637 14638 15619 17990 17991 17992 17993 14639 9909 6609 17994
+	}
+	
+	buildings_max_level_factor = 1.000
+
+	local_supplies = 0.0 
+}

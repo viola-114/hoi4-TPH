@@ -1,0 +1,15 @@
+characters = {
+	QUE_taka = {
+		name = QUE_taka
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QUE/portrait_QUE_taka.png"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			id = -1
+		}
+	}
+}

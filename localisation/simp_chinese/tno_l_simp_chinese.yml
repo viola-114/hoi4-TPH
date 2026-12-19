@@ -1,0 +1,460 @@
+﻿l_simp_chinese:
+#Misc
+ antarctica: "南极洲" #Continent
+ antarctica_adj: "南极的"
+ VICTORY_POINTS_17744: " " #blank name
+ wasteland_focus: "荒原聚焦树"
+ ZZZ_isnt_ai: "[ZZZ.GetNameDef] 是玩家"
+ antarctica_game_rule_folder: "南极洲"
+ antarctica_content: "南极洲状态"
+ RULE_GROUP_ANTARCTICA: "南极洲"
+ DISABLE_ANTARCTIC_CONTENT_GAMERULE_NO: "禁用南极内容"
+ DISABLE_ANTARCTIC_CONTENT_GAMERULE_NO_desc: "所有国家的南极内容将被禁用，冰冻荒原将保持原状。\n\n你仍然可以对§H南极洲§!宣战。"
+ DISABLE_ANTARCTIC_CONTENT_GAMERULE_YES: "启用南极内容"
+ DISABLE_ANTARCTIC_CONTENT_GAMERULE_YES_desc: "南极内容将被启用，所有国家在满足条件后均可自由访问。"
+ DISABLE_ANTARCTIC_CONTENT_GAMERULE_LIMITED: "有限南极内容"
+ DISABLE_ANTARCTIC_CONTENT_GAMERULE_LIMITED_desc: "只有拥有历史性主张和远征的国家可以与§H南极洲§!互动。\n包括：\n\n@ARG 阿根廷\n@AST 澳大利亚\n@CHL 智利\n@FRA 法国\n@GER 德意志国\n@NZL 新西兰\n@NOR 挪威\n@ENG 联合王国（尚未实装）\n@USA 美国"
+ #RULE_OPTION_ZZZ_FRAGMENTED: "Partitioned"
+ #RULE_OPTION_ZZZ_FRAGMENTED_desc: "Historical Antarctic claims will be transferred to their respective country as per the Antarctic Treaty System upon game-start.\n\n§RDisables creation of any Antarctic Bases.§!"
+ neuschwabenland: "新施瓦本"
+ neuschwabenland_DEF: "$neuschwabenland$"
+ neuschwabenland_ADJ: "新施瓦本的"
+ NORTHWEST_PASSAGE: "西北航道"
+ NORTHERN_SEA_ROUTE: "北方海路"
+ #Caspian sea
+ VOLGADON_CANAL: "伏尔加-顿河运河"
+ Volga_don_blocked_tt_NOT: "§R伏尔加-顿河运河未建成或被阻塞§!"
+ build_volga_don_canal: "建造伏尔加-顿河运河"
+ build_volga_don_canal_desc: "我们在里海内有限的舰队长期与主力隔离，通过修建一条连接黑海的运河，我们终于可以自由调动海军进出该海域。"
+ VOLGA_DON_BUILT_tt: "§G伏尔加-顿河运河将允许船只通行。§!"
+
+#States
+ EAST_ANTARCTICA: "东南极洲"
+ NORTH_GRAHAM_LAND: "北格雷厄姆地" #was Antarctic Peninsula
+  CHL_NORTH_GRAHAM_LAND: "北奥希金斯领地"
+  ARG_NORTH_GRAHAM_LAND: "北圣马丁领地"
+ ALEXANDER_ISLAND: "亚历山大岛"
+ ADELIE_LAND: "阿黛利地"
+ FRA_ADELIE_LAND: "阿黛利地"
+ VICTORIA_LAND: "奥茨地" #was Victoria Land
+ GEORGE_VI_SOUND: "乔治六世海峡"
+ EAST_ELLSWORTH_LAND: "东埃尔斯沃思地"
+ WEST_ELLSWORTH_LAND: "西埃尔斯沃思地"
+ MARIE_BYRD_LAND: "埃茨海岸" #was Marie Byrd Land
+ ROSS_DEPENDENCY: "西罗斯属地" #was Ross Dependency
+ PRINCESS_ASTRID_COAST: "阿斯特丽德公主海岸" #was Queen Maud Land
+  GER_PRINCESS_ASTRID_COAST: "东新施瓦本"
+ WILKES_LAND: "威尔克斯地"
+ PRINCESS_ELIZABETH_LAND: "伊丽莎白公主地"
+ WEST_ANTARCTICA: "玛丽·伯德地" #was West Antarctica
+ RONNE_ICE_SHELF: "龙尼冰架"
+ COATS_LAND: "科茨地"
+ BRUNT_ICE_SHELF: "布伦特冰架"
+ PRINCESS_MARTHA_COAST: "玛莎公主海岸"
+  GER_PRINCESS_MARTHA_COAST: "西新施瓦本"
+ AMSTERDAM_ISLAND: "圣保罗和阿姆斯特丹群岛"
+  FRA_AMSTERDAM_ISLAND: "圣保罗和阿姆斯特丹岛"
+ HEARD_ISLAND: "赫德岛"
+ SVALBARD: "斯瓦尔巴"
+  GER_SVALBARD: "斯匹次卑尔根"
+  ENG_SVALBARD: "斯匹次卑尔根"
+ BOUVET_ISLAND: "布韦岛"
+ TRISTAN_DA_CUNHA: "特里斯坦-达库尼亚"
+ WALLIS_AND_FUTUNA: "瓦利斯和富图纳"
+ MARQUESAS_ISLANDS: "马克萨斯群岛"
+ CLIPPERTON_ISLAND: "克利珀顿岛"
+ COOK_ISLANDS: "库克群岛"
+ PETER_I_ISLAND: "彼得一世岛"
+ PALMER_LAND: "帕默地"
+ RIISER_LARSEN_ICE_SHELF: "里瑟-拉森冰架"
+ FIMBUL_ICE_SHELF: "芬布尔冰架"
+ PRINCESS_RAGNHILD_COAST: "拉格希尔德公主海岸"
+ PRINCE_HARALD_COAST: "哈拉尔王子-奥拉夫海岸"
+ ENDERBY_LAND: "恩德比地"
+ EAST_ROSS_DEPENDENCY: "东罗斯属地"
+ BERKNER_ICE_SHELF: "伯克纳冰架"
+ LAKE_UNTERSEE: "洪堡山脉"
+ SOUTH_ORKNEY_ISLANDS: "南奥克尼群岛"
+ SOUTH_SHETLAND_ISLANDS: "南设得兰群岛"
+  ARG_SOUTH_SHETLAND_ISLANDS: "南设得兰群岛"
+  CHL_SOUTH_SHETLAND_ISLANDS: "南设得兰群岛"
+ SOUTH_GRAHAM_LAND: "南格雷厄姆地"
+  CHL_SOUTH_GRAHAM_LAND: "南奥希金斯领地"
+  ARG_SOUTH_GRAHAM_LAND: "南圣马丁领地"
+ TRINITY_PENINSULA: "特里尼蒂半岛"
+  ARG_TRINITY_PENINSULA: "特里尼蒂半岛"
+  CHL_TRINITY_PENINSULA: "路易斯·菲利佩半岛"
+ LARSEN_ICE_SHELF: "拉森冰架"
+ BLACK_COAST: "布莱克海岸"
+ QUEEN_ELIZABETH_LAND: "伊丽莎白女王地"
+ NORTH_TRINITY_COAST: "北特里尼蒂海岸"
+  CHL_NORTH_TRINITY_COAST: "科瓦东加锚地"
+ ADELAIDE_ISLAND: "阿德莱德岛"
+ MAC_ROBERTSON_LAND: "麦克·罗伯逊地"
+ QUEEN_MARY_LAND: "玛丽女王地"
+ SAUNDERS_COAST: "桑德斯海岸"
+ BAKUTIS_COAST: "巴库蒂斯海岸"
+ ROSS_ISLAND: "罗斯岛"
+
+#Strategic Regions
+ SCOTIA_SEA: "斯科舍海"
+ ROSS_SEA: "罗斯海"
+ AMUNDSEN_SEA: "阿蒙森海"
+ WEDDEL_SEA: "威德尔海"
+ URVILLE_SEA: "迪尔维尔海"
+ DAVIS_SEA: "戴维斯海"
+ HAAKON_VII_SEA: "哈康七世海"
+ KARA_SEA: "喀拉海"
+ BEAUFORT_SEA: "波弗特海"
+ EAST_SIBERIAN_SEA: "东西伯利亚海"
+ NORTHWEST_PASSAGES: "西北航道"
+ ANTARCTIC_PENINSULA: "南极半岛"
+ QUEEN_MAUD_LAND: "毛德皇后地"
+
+#Victory Points #Important to put 'BASE_' at the start of the loc key to make sure provinces aren't renamed immediately.
+ #Neuschwabenland
+ BASE_VICTORY_POINTS_17695: "希尔马赫站"
+ BASE_VICTORY_POINTS_17742: "施佩伯爵海军上将港"
+ BASE_VICTORY_POINTS_17792: "阿米尼乌斯站" #unused
+ BASE_VICTORY_POINTS_17794: "沃尔夫" #unused
+ BASE_VICTORY_POINTS_17804: "元首站" #unused
+ BASE_VICTORY_POINTS_17807: "DGfP VI" #unused
+ BASE_VICTORY_POINTS_17810: "格奥尔格·冯·诺伊迈尔补给站"
+ BASE_VICTORY_POINTS_17772: "新贝希特斯加登" #Could be renamed to Base 211
+
+ #Argentina
+ BASE_VICTORY_POINTS_17591: "梅尔基奥尔基地" #unused
+ BASE_VICTORY_POINTS_17594: "奥尔卡达斯基地"
+ BASE_VICTORY_POINTS_17639: "卡马拉基地" #unused
+ BASE_VICTORY_POINTS_17677: "德塞普申基地" #unused
+ BASE_VICTORY_POINTS_17715: "埃斯佩兰萨基地"
+ BASE_VICTORY_POINTS_17732: "卡利尼基地" #unused
+ BASE_VICTORY_POINTS_17796: "布朗站" #unused
+ BASE_VICTORY_POINTS_17797: "盖特威峰加油补给站" #unused
+ BASE_VICTORY_POINTS_17809: "普里马韦拉基地"
+ BASE_VICTORY_POINTS_17811: "圣马丁基地"
+ #Chile
+ BASE_VICTORY_POINTS_17666: "阿图罗·普拉特基地"
+ BASE_VICTORY_POINTS_17667: "贝尔纳多·奥希金斯基地"
+ BASE_VICTORY_POINTS_17787: "卡雷拉基地"
+ BASE_VICTORY_POINTS_17805: "阿图罗·亚历山德里总统海军基地"
+ BASE_VICTORY_POINTS_17813: "特尼恩特·卡瓦哈尔基地"
+
+ #France
+ BASE_VICTORY_POINTS_17612: "马丁港"
+
+ #Norway
+ BASE_VICTORY_POINTS_17785: "里瑟-拉森站" #Fictional
+ BASE_VICTORY_POINTS_17799: "克里斯滕森站" #Fictional
+
+ #Australia
+ BASE_VICTORY_POINTS_17808: "莫森站"
+ BASE_VICTORY_POINTS_17786: "戴维斯站"
+ BASE_VICTORY_POINTS_17790: "威尔克斯站"
+ BASE_VICTORY_POINTS_17814: "恩德比站" #Fictional
+
+ #New Zealand
+ NZL_BASE_VICTORY_POINTS_17802: "斯科特基地"
+ BASE_VICTORY_POINTS_17706: "哈利特站"
+
+ #USA
+ USA_BASE_VICTORY_POINTS_17802: "麦克默多站"
+ BASE_VICTORY_POINTS_17791: "小美洲三号"
+ USA_BASE_VICTORY_POINTS_17811: "东基地"
+
+ #UK
+
+#Antarctica Country
+ ZZZ_Antarctic_Anarchy: "南极荒原"
+ ZZZ_Antarctic_Anarchy_desc: "南极洲少有生命，大多聚集在海岸边，那里的海洋至少能给他们凄凉的生活带来些许慰藉。越是接近这片冰冻大陆的黑暗中心，地形就越是荒凉。锋利的雪脊、深不见底的冰裂缝和雪盲症，都在挑战生命的存续。只有新来的人类才会愚蠢到闯入这样的地方。"
+ ZZZ_hidden: "$ZZZ_Antarctic_Anarchy$"
+ ZZZ_no_authority: "无管辖权"
+ ZZZ: ""
+ ZZZ_DEF: "$antarctica$"
+ ZZZ_ADJ: "$antarctica_adj$"
+
+#Ideas
+ ARG_south_orkney_war: "南奥克尼战争"
+ ENG_south_orkney_war: "$ARG_south_orkney_war$"
+ GER_calculated_retreat_hidden: "有计划的撤退（§H隐藏§!）"
+
+#Decisions
+ #Generic Decisions
+ antarctica_decisions: "南极远征"
+ antarctic_decision_flavor: "南极洲是一片寒冷而不毛之地。直至20世纪，这个世界最南端的大陆在很大程度上仍不为人知。这片土地被世界各大势力分割和声索，但这些声索在外交上分量很轻，因为各国更关注地球上更适宜居住的地区。"
+ #antarctica_decisions_desc: "$antarctic_decision_flavor$\n\nAt §R50%§! $ANTARCTIC_TENSION_HEADER$ we will be able to create §HBases§!.\nAt §R90%§! $ANTARCTIC_TENSION_HEADER$ we will be able to claim §HGlaciers§! and §HIce Shelves§! allowing us to connect our §HBases§! together.\nIncreasing our §Gactivity§! on the continent will increase $ANTARCTIC_TENSION_HEADER$.\n\nCurrent $ANTARCTIC_TENSION_HEADER$: [?ANTARCTIC_TENSION_VAR|%|0|-]"
+ antarctic_development: "南极基地开发"
+ antarctica_decisions_desc: "$antarctic_decision_flavor$"
+ GENERIC_form_antarctica_department: "正式设立南极部门"
+ GENERIC_form_antarctica_department_desc: "在南极洲建立立足点可能为我们带来重大的科学和军事优势。"
+ #Generic Development Decisions
+ military_exercises_in_antarctic_base: "在[FROM.GetName]进行军事演习"
+ expand_antarctic_base: "扩建[FROM.GetCapitalVictoryPointName]"
+ antarctic_science_station: "在[FROM.GetCapitalVictoryPointName]建造研究实验室"
+ #GER Decisions
+ GER_GENERIC_form_antarctica_department: "设立德国南极区"
+ GER_send_ritscher_to_antarctica: "组织第三次德国南极远征"
+ GER_establish_gran_spee_station: "建立$BASE_VICTORY_POINTS_17742$"
+ GER_establish_neumayer_station: "建立$BASE_VICTORY_POINTS_17810$"
+ GER_establish_untersee_base: "建立$BASE_VICTORY_POINTS_17772$"
+ GER_establish_schirmacher_station: "建立$BASE_VICTORY_POINTS_17695$"
+ GER_install_thermal_plants_in_base_211: "在$BASE_VICTORY_POINTS_17772$安装地热发电厂"
+ GER_transfer_military_assets_to_base_211: "将军事资产调往$BASE_VICTORY_POINTS_17772$"
+ GER_annex_queen_maud_land: "占领毛德皇后地"
+ #ARG Decisions
+ ARG_GENERIC_form_antarctica_department: "设立阿根廷南极区"
+ ARG_expand_orcadas_base: "扩建$BASE_VICTORY_POINTS_17594$"
+ ARG_expand_orcadas_base_desc: "既然我们已经控制了南奥克尼群岛，就可以开始大幅扩建$BASE_VICTORY_POINTS_17594$。\n建造兵营和一个小型港口是一个好的开端。"
+ ARG_militarize_south_orkney_islands: "在南奥克尼群岛实行军事化"
+ south_orkney_war_mission: "南奥克尼战争"
+ ARG_establish_esperanza_base: "建立$BASE_VICTORY_POINTS_17715$"
+ ARG_establish_san_martin_base: "建立$BASE_VICTORY_POINTS_17811$"
+ ARG_establish_primavera_base: "建立$BASE_VICTORY_POINTS_17809$"
+ #CHL Decisions
+ CHL_GENERIC_form_antarctica_department: "颁布第1541号法令"
+ CHL_chilean_antarctic_expedition: "组织[CHL.GetAdjective]南极远征"
+ CHL_establish_o_higgins_station: "建立$BASE_VICTORY_POINTS_17667$"
+ CHL_establish_prat_station: "建立$BASE_VICTORY_POINTS_17666$"
+ CHL_establish_carvajal_station: "建立$BASE_VICTORY_POINTS_17813$"
+ CHL_establish_carrera_station: "建立$BASE_VICTORY_POINTS_17787$"
+ CHL_establish_allesandri_station: "建立$BASE_VICTORY_POINTS_17805$"
+ #FRA Decisions
+ FRA_GENERIC_form_antarctica_department: "设立法属南部和南极领地"
+ FRA_survey_adelie_land: "勘测$FRA_ADELIE_LAND$"
+ FRA_establish_port_martin: "建立$BASE_VICTORY_POINTS_17612$"
+ #NOR Decisions
+ NOR_GENERIC_form_antarctica_department: "将毛德皇后地置于挪威主权之下"
+ NOR_send_whaling_ships_to_antarctica: "派遣捕鲸船前往南极洲"
+ NOR_establish_riiser_larsen_station: "建立$BASE_VICTORY_POINTS_17785$"
+ NOR_establish_christiensen_station: "建立$BASE_VICTORY_POINTS_17799$"
+ #AST Decisions
+ #AST_GENERIC_form_antarctica_department:
+ AST_continue_the_antarctic_research_expedition: "继续南极研究远征"
+ AST_establish_mawson_station: "建立$BASE_VICTORY_POINTS_17808$"
+ AST_establish_davis_station: "建立$BASE_VICTORY_POINTS_17786$"
+ AST_establish_wilkes_station: "建立$BASE_VICTORY_POINTS_17790$"
+ AST_establish_enderby_station: "建立$BASE_VICTORY_POINTS_17814$"
+ #NZL Decisions
+ NZL_GENERIC_form_antarctica_department: "组建南极新西兰"
+ NZL_geological_survey_antarctic_expedition: "组织地质调查南极远征"
+ NZL_establish_scott_base: "建立$NZL_BASE_VICTORY_POINTS_17802$"
+ NZL_establish_hallett_station: "建立$BASE_VICTORY_POINTS_17706$"
+ #USA Decisions
+ USA_GENERIC_form_antarctica_department: "设立USARP"
+ USA_establish_little_america: "建立$BASE_VICTORY_POINTS_17791$"
+ USA_establish_east_base: "建立$USA_BASE_VICTORY_POINTS_17811$"
+ #ENG Decisions
+ #Generic Decisions
+ GENERIC_consolidate_antarctic_claims: "整合南极主张"
+ GENERIC_claim_ice_shelf: "占领[FROM.GetName]"
+
+#Tooltips
+ antarctica_department_tt: "允许我们向§H南极洲§!派遣§H远征队§!"
+ can_claim_antarctica_tt: "可以声索§H南极洲§!"
+ GENERIC_antarctic_expedition_tt: "我们将考察在§H南极洲§!建立基地的可行性。"
+ stopped_antarctic_research: "我们将§R不再§!能够考察在南极洲建立基地的可行性。"
+ create_antarctic_base: "创建一座§H南极站§!，名为§H$BASE$§!，拥有§H$VALUE$§! £victory_points£ §H胜利点数§!。"
+ ANTARCTIC_TENSION_HEADER: "§H南极紧张度§!"
+ add_0_05_to_antarctic_tension_tt: "$ANTARCTIC_TENSION_HEADER$增加§R5%§!"
+ add_0_025_to_antarctic_tension_tt: "$ANTARCTIC_TENSION_HEADER$增加§R2.5%§!"
+ add_0_1_to_antarctic_tension_tt: "$ANTARCTIC_TENSION_HEADER$增加§R10%§!"
+ antarctic_exercises: "在§H南极洲§!演习"
+ will_flee_to_antarctica_tt: "§R一旦投降，高级官员和我们的一部分军队将能逃往南极洲。§!"
+ hold_south_orkney_for_35_days_tt: "如果宣战，§H[ENG.GetNameWithFlag]§!将有§H90§!天时间占领§H南奥克尼群岛§!。\n否则将签署白和平，群岛归我们所有。\n\n$dont_escalate_war_arg_eng_tt$"
+ ENG_hold_south_orkney_for_35_days_tt: "我们将有§H90§!天时间从§H[ARG.GetNameWithFlag]§!手中夺取§H南奥克尼群岛§!。\n否则将签署白和平，群岛归他们所有。\n\n$dont_escalate_war_arg_eng_tt$"
+ ARG_eng_may_respond_harsly_tt: "§R[ENG.GetName]可能对这一行动做出严厉反应。\n如果他们已分身乏术，则更可能接受。§!"
+ ENG_if_we_make_antarctic_department_can_take_back_south_orkney_tt: "如果我们设立自己的§H南极部门§!，就能夺回§H南奥克尼群岛§!"
+ dont_escalate_war_arg_eng_tt: "§R将战争扩大到南奥克尼群岛以外将产生严重后果。§!"
+ south_orkney_war_timeout_effect_tt: "如果时限结束时联合王国控制南奥克尼群岛，群岛将被联合王国永久占领。否则，群岛将无限期归阿根廷所有。"
+ is_establishing_antarctic_base: "已在§H南极洲§!建立基地"
+ GENERIC_consolidate_antarctic_claims_tt: "任何我们拥有多数影响力的§H南极§!州将被转交给我们。\n§R此决议一旦执行，将无法再声索任何南极州。§!\n当前可转移的州包括："
+ abandon_antarctic_base: "拆除§H$BASE$§!。"
+ USA_deconstruct_east_base_arg_presence: "由于§H[ARG.GetAdjective]§!的存在，§H$USA_BASE_VICTORY_POINTS_17811$§!的所在地将逐渐落入§H[ARG.GetNameDef]§!的势力范围。§!§!"
+ is_antarctic_base_tt: "是§H南极站§!"
+ CHL_cant_construct_o_higgins_base_tt: "§R我们将无法在$NORTH_TRINITY_COAST$建造任何南极基地§!"
+ GER_can_flee_to_antarctica: "准备逃往§H新施瓦本§!"
+ fuhrer_key: "元首核心圈中的许多人"
+ kaiser_key: "皇帝内阁中的许多人"
+ military_key: "总参谋部中的许多人"
+ chancellor_key: "国会和联邦参议院中的许多人"
+ communist_key: "政治局中的许多人"
+
+ decision_cost_CP_10: "£command_power  §Y10§!" #really paradox?
+ decision_cost_CP_10_blocked: "£command_power  §R10§!"
+ decision_cost_CP_10_tooltip: "执行决议需要花费 £command_power  §Y10§!"
+
+ decision_cost_CP_5: "£command_power  §Y5§!"
+ decision_cost_CP_5_blocked: "£command_power  §R5§!"
+ decision_cost_CP_5_tooltip: "执行决议需要花费 £command_power  §Y5§!"
+
+ decision_cost_MP_300_CP_15: "£manpower_texticon  §Y300§! £command_power §Y15§!"
+ decision_cost_MP_300_CP_15_blocked: "£manpower_texticon  §R300§! £command_power §R15§!"
+ decision_cost_MP_300_CP_15_tooltip: "执行决议需要花费 £manpower_texticon  §Y300§! 和 £command_power §Y15§!"
+
+ decision_cost_MP_500_CP_25: "£manpower_texticon  §Y500§! £command_power §Y25§!"
+ decision_cost_MP_500_CP_25_blocked: "£manpower_texticon  §R500§! £command_power §R25§!"
+ decision_cost_MP_500_CP_25_tooltip: "执行决议需要花费 £manpower_texticon  §Y500§! 和 £command_power §Y25§!"
+
+#Events
+
+ #News
+ tno_news.1.t: "[ARG.GetName] 赢得南奥克尼战争"
+ tno_news.1.desc: "今晨，[ENG.GetNameDef]和[ARG.GetNameDef]的代表齐聚蒙得维的亚，商讨南奥克尼战争的解决方案。此次和平会议决定，[ENG.GetNameDef]应允许[ARG.GetNameDef]在南奥克尼群岛永久驻军。\n\n由于[ENG.GetNameDef]在未能夺取群岛后，其在南大西洋的地位日益不稳，[ENG.GetLeader]政府别无选择，只能签署协议。"
+ tno_news.1.a: "这是一场灾难！" #eng
+ tno_news.1.b: "[ROOT.GetNameDef]的又一次胜利。" #arg
+ tno_news.1.c: "一个有趣的事态发展。"
+
+ tno_news.2.t: "[ENG.GetName] 赢得南奥克尼战争"
+ tno_news.2.desc: "今晨，[ENG.GetNameDef]和[ARG.GetNameDef]的代表齐聚里约热内卢，商讨结束南奥克尼战争。此次和平会议决定，[ARG.GetNameDef]应永久撤出赤道以南60°的所有军事力量，并停止所有与南极有关的活动。\n\n由于[ARG.GetNameDef]在南奥克尼的主力已投降，[ARG.GetLeader]别无选择，只能签署协议。"
+ tno_news.2.a: "[ROOT.GetNameDef]的又一次胜利。" #eng
+ tno_news.2.b: "这是一场灾难！" #arg
+ tno_news.2.c: "一个有趣的事态发展。"
+
+ tno_news.3.t: "南奥克尼战争"
+ tno_news.3.desc: "尽管许多人希望南美洲能实现长久和平，但最近[ARG.GetNameDef]因南大西洋争端而军事化南奥克尼群岛的事态已演变为全面战争。\n\n由于[ARG.GetNameDef]和[ENG.GetNameDef]互相指责对方挑起战争，[ENG.GetAdjective]部队据信正在准备对群岛实施两栖登陆，而[ARG.GetAdjective]军方已确认正在加强群岛防御。"
+ tno_news.3.a: "我们将碾碎他们。" #eng
+ tno_news.3.b: "愚蠢。" #arg
+ tno_news.3.c: "确实是个有趣的时代。"
+
+#Generic
+ antarctica.2.t: "[FROM.FROM.GetCapitalVictoryPointName]的研究设施"
+ antarctica.2.desc: "我们将在[FROM.FROM.GetCapitalVictoryPointName]建造什么类型的设施？"
+ antarctica.2.a: "建造陆地设施，适合在严冬条件下进行测试。"
+ antarctica.2.b: "有人说是海军？"
+ antarctica.2.c: "空气动力学设施将是我们基地的绝佳补充。"
+ antarctica.2.d: "这里没人能找到我们的核机密！"
+
+
+#GER
+ GER_antarctica.1.t: "[GetYear]年的德国南极远征"
+ GER_antarctica.1.desc: "施瓦本号的主要目标是经济性质的，特别是建立捕鲸站和获取渔场，以减少帝国对工业油脂、油料和食用脂肪进口的依赖。准备工作在严格保密下进行，因为该企业还负责评估未来在20°西至20°东之间的南极领土进行占领的可行性。"
+ GER_antarctica.1.a: "这听起来是个绝妙的主意！"
+ GER_antarctica.1.b: "我们无法抽调资源。"
+
+ GER_antarctica.100.t: "撤退到新施瓦本？"
+ GER_antarctica.100.desc: "随着敌军继续向德国腹地推进，失败日益逼近，一项将军事资产和人员撤离到新施瓦本的提议浮出水面。\n该计划得到了政府和军方高层官员的支持。[TNO_leader_title_neuschwabenland_event]也表示了支持。我们要执行吗？"
+ GER_antarctica.100.a: "立即开始准备。"
+ GER_antarctica.100.b: "荒谬！"
+
+ #Rename Humboldt Mountains base event
+ GER_antarctica.101.t: "命名新贝希特斯加登"
+ GER_antarctica.101.desc: "待办"
+ GER_antarctica.101.a: "是的，就叫211基地！"
+ GER_antarctica.101.b: "不，新贝希特斯加登更合适。"
+
+#ARG
+ #Begin of event chain. Event for Argentina when they take the 'Militarize the South Orkney Islands' decision.
+ ARG_antarctica.1.t: "南奥克尼群岛军事化"
+ ARG_antarctica.1.desc: "阿根廷已向国际社会通报了在南奥克尼群岛建立永久基地的决定。该站此前一直依赖农业部，直到有机会解除文职管理，代之以阿根廷海军人员。\n人员调动可以进一步增加阿根廷在南极的存在。\n我们该这样做吗？"
+ ARG_antarctica.1.a: "解除文职管理。"
+ ARG_antarctica.1.b: "再考虑一下……"
+
+ #Event for Argentina when United Kingdom doesn't do anything.
+ ARG_antarctica.2.t: "[ENG.GetName]不干涉南奥克尼"
+ ARG_antarctica.2.desc: "正如我们所料，[ENG.GetNameDef]决定不干涉我们对南奥克尼群岛的军事化。"
+ ARG_antarctica.2.a: "一切尽在计划中。"
+
+ #Event for Argentina when United Kingdom responds harshly
+ ARG_antarctica.3.t: "[ENG.GetName]就南奥克尼问题向我们抗议"
+ ARG_antarctica.3.desc: "[ENG.GetLeader]对我们的行动作出回应，拒绝让步，并威胁如果侵犯其对南奥克尼的主权将发动战争。战争可能一触即发。"
+ ARG_antarctica.3.a: "我们会让他们见识见识！"
+ ARG_antarctica.3.b: "我们无能为力，退缩吧。"
+
+ #Event for United Kingdom when Argentina militarizes south orkney
+ ARG_antarctica.4.t: "[ARG.GetName]军事化南奥克尼群岛"
+ ARG_antarctica.4.desc: "待办"
+ ARG_antarctica.4.a: "要求他们立即停止。"
+ ARG_antarctica.4.b: "我们现在没空处理这个。"
+
+ # Event for United Kingdom when Argentina refuses to leave South Orkney
+ ARG_antarctica.5.t: "[ARG.GetName]拒绝离开南奥克尼群岛"
+ ARG_antarctica.5.desc: "待办"
+ ARG_antarctica.5.a: "我们将夺回南奥克尼。"
+ ARG_antarctica.5.b: "战争不可避免，退缩吧。"
+
+ #End of event chain. Event for United Kingdom when Argentina backs down after militarizing south orkney
+ ARG_antarctica.6.t: "[ARG.GetName]退缩"
+ ARG_antarctica.6.desc: "待办"
+ ARG_antarctica.6.a: "很好，保持群岛非军事化。" #Transfers the islands to Antarctic Anarchy
+ ARG_antarctica.6.b: "在岛上驻扎一支守军，以防万一。" #Makes the islands British
+
+ #End of event chain. Event for Argentina when United Kingdom doesn't want war but protested.
+ ARG_antarctica.7.t: "[ENG.GetName]放弃南奥克尼群岛"
+ ARG_antarctica.7.desc: "面对两国间战争的爆发，[ENG.GetLeader]已同意“暂时”允许阿根廷在群岛驻军。"
+ ARG_antarctica.7.a: "好消息！"
+
+ #Event for USA if Argentina takes the 'Demand East Base' decision.
+ ARG_antarctica.8.t: "[ARG.GetName]要求从[1056.GetCapitalVictoryPointName]撤出"
+ ARG_antarctica.8.desc: "[ARG.GetNonIdeologyName]总统向我们发出最后通牒，称我们在帕尔默半岛的站点侵犯了其领土完整。信中进一步指出，如果我们不开始从[1056.GetCapitalVictoryPointName]撤出，他们将强行夺取该地点。我们该如何回应？"
+ ARG_antarctica.8.a: "我们不能冒险疏远[ARG.GetNonIdeologyName]。"
+ ARG_antarctica.8.b: "他们以为他们是谁？"
+
+ #Event for Argentina if USA withdraws from East Base
+ ARG_antarctica.9.t: "[USA.GetNameDefCap]放弃东基地！"
+ ARG_antarctica.9.desc: "为了避免战争，[USA.GetLeader]总统已同意我们的最后通牒，目前正在撤离[1056.GetCapitalVictoryPointName]。"
+ ARG_antarctica.9.a: "一场伟大的胜利！" #Add 5 war support
+
+ #Event for Argentina if USA refuses to leave East Base
+ ARG_antarctica.10.t: "[USA.GetNameDefCap]拒绝离开东基地！"
+ ARG_antarctica.10.desc: "[USA.GetNameDef]没有认真对待我们的最后通牒，谴责了我们的行动，并准备在敌对行动爆发时保卫东基地。"
+ ARG_antarctica.10.a: "[USA.GetAdjective]人真是愚蠢。" #starts border war Argentina should have troops against the border already. USA will gain one poorly equipped 6 width division to defend.
+ ARG_antarctica.10.b: "也许战争并不符合[ARG.GetNameDef]的利益。" #lose 50 pp
+
+ #Event for USA if they lose East Base to Argentina #USA Defeat
+ ARG_antarctica.11.t: "东基地陷落"
+ ARG_antarctica.11.desc: "东基地已落入[ARG.GetAdjective]部队之手！我们现在该怎么办？"
+ ARG_antarctica.11.a: "我们还有别的选择吗？" #Nothing happens
+ ARG_antarctica.11.b: "这还不是终点。" #Gain Conquer (Focus) against Argentina and lose 10 war support
+
+ #Event for Argentina if they take East Base #ARG Victory
+ ARG_antarctica.12.t: "[ARG.GetName]攻占东基地！"
+ ARG_antarctica.12.desc: "在[ARG.GetAdjective]与[USA.GetAdjective]士兵于$SOUTH_GRAHAM_LAND$发生冲突后，据报道[ARG.GetNameDef]已成功占领东基地。"
+ ARG_antarctica.12.a: "一场伟大的胜利！" #Argentina
+
+ #Shared event for American victory #USA Victory #ARG Defeat #Stalemate
+ ARG_antarctica.13.t: "[ARG.GetAdjective]战败！"
+ ARG_antarctica.13.desc: "在[ARG.GetAdjective]与[USA.GetAdjective]士兵于$SOUTH_GRAHAM_LAND$发生冲突后，[USA.GetAdjective]部队成功击退了[ARG.GetAdjective]军队。"
+ ARG_antarctica.13.a: "一次教科书式的行动！" #United States
+ ARG_antarctica.13.b: "不幸。" #Argentina
+
+ #Event for Chile when Argentina constructs Esperanza Base
+ ARG_antarctica.15.t: "[ARG.GetName]在特里尼蒂半岛建立基地"
+ ARG_antarctica.15.desc: "[ARG.GetNameDef]通过在特里尼蒂半岛秘密建立基地，粗暴地打破了南极现状！我们该如何回应？"
+ ARG_antarctica.15.a: "我们将挑战他们的声索。" #Allows creation of Antarctic bases. No need for a department or expedition.
+ ARG_antarctica.15.b: "与我们无关。" #Argentina will take North Trinity Coast and chile will not be able to construct Base Riquelme O'Higgins
+
+#CHL
+ CHL_antarctica.1.t: "[CHL.GetAdjective]南极远征"
+ CHL_antarctica.1.desc: "待办"
+ CHL_antarctica.1.a: "我们应该开始建设一个站。"
+ CHL_antarctica.1.b: "这不值得浪费时间。"
+ CHL_antarctica.1.c: "留意[ARG.GetAdjective]或[ENG.GetAdjective]的存在。"
+#FRA
+ FRA_antarctica.1.t: "勘测$FRA_ADELIE_LAND$"
+ FRA_antarctica.1.desc: "我们对$FRA_ADELIE_LAND$的远征已取得成功，建立基地的机会已经出现。"
+ FRA_antarctica.1.a: "这是个绝妙的主意！"
+ FRA_antarctica.1.b: "我们不需要这个。"
+#NOR
+ NOR_antarctica.1.t: "捕鲸船抵达南极洲"
+ NOR_antarctica.1.desc: "我们对$QUEEN_MAUD_LAND$的远征已取得成功，建立捕鲸站或基地的机会已经出现。"
+ NOR_antarctica.1.a: "这是个绝妙的主意！"
+ NOR_antarctica.1.b: "我们不需要这个。"
+#AST
+ AST_antarctica.1.t: "莫森的第三次南极远征"
+ AST_antarctica.1.desc: "待办"
+ AST_antarctica.1.a: "我们将采纳埃瓦特的提案。"
+ AST_antarctica.1.b: "我们目前没有兴趣建立永久基地。"
+#NZL
+ 
+#USA
+ USA_antarctica.1.t: "伯德的第三次南极远征"
+ USA_antarctica.1.desc: "共有125人分乘两艘船从美国出发，参加美国南极勤务远征。大多数人员来自军方、政府机构和科研机构。\n远征的目标由[USA.GetLeader]总统的指令概述。\n总统希望建立两个基地：东基地，位于夏科岛附近或玛格丽特湾；西基地，位于爱德华七世地附近，如果不可能则考察鲸鱼湾的选址，并划定72°W至148°W之间的大陆海岸线。"
+ USA_antarctica.1.a: "考虑建立基地。"
+ USA_antarctica.1.b: "这些地点都不合适。终止计划。"
+#ENG
+ 
+#Generic
+ antarctica.1.t: "南极远征队归来"
+ antarctica.1.desc: "我们最近前往南极的远征队带着令人鼓舞的结果回来了。他们已经勘测了我们感兴趣的大部分地区，并选择了可能的永久站址。\n现在，我们是否要在南极洲建立基地？"
+ antarctica.1.a: "我们会考虑的。"
+ antarctica.1.b: "再想想……"

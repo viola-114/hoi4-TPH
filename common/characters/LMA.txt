@@ -1,0 +1,15 @@
+characters = {
+	LMA_chenjing = {
+		name = LMA_chenjing
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LMA/portrait_LMA_chenjing.png"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			id = -1
+		}
+	}
+}

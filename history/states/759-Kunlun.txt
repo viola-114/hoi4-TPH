@@ -1,0 +1,50 @@
+state={
+	id=759
+	name="STATE_759"
+	provinces={
+		2074 5736 19391 19409 19421 19429 
+	}
+	manpower=70000
+	buildings_max_level_factor=1.000
+	state_category = wasteland
+	history={
+
+		owner =  MIN
+		add_core_of =  SIK
+		add_core_of =  SIK
+		add_core_of =  SIK
+
+		victory_points = {
+			2074 1 # Ruoqiang 
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+
+		add_core_of = MIN
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				SIK  = { transfer_state = PREV }
+				add_core_of =  SIK
+			}
+		}
+
+		1938.10.25 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				remove_core_of =  SIK
+			}	
+			owner =  SIK
+			controller =  SIK		
+		}
+
+	}
+
+	local_supplies=0.0 
+}

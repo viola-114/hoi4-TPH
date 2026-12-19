@@ -1,0 +1,14 @@
+capital = 100
+
+# 无政府：没有有效政府
+set_research_slots = 0
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 100
+}
+set_oob = ZHAZHASHI_1145

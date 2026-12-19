@@ -1,0 +1,2 @@
+capital = 1058
+set_oob = ZHAZHASHI_1145

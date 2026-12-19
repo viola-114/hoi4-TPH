@@ -1,0 +1,49 @@
+# YIN history overrides · emitted by 何梓彤漂亮漂亮love export
+# Filename idiom `YIN - z<modname>.txt` · loads after vanilla `YIN - <Name>.txt`(z > U/G/F/etc 字母序覆盖)
+
+capital = 378
+# 基础科技：解锁 OOB 里用到的支援装备与火炮装备（缺了会报 "no equipment variant"）
+set_technology = {
+	gw_artillery = 1
+	tech_support = 1
+}
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_popularities = {
+	communism = 0
+	democratic = 25
+	fascism = 7
+	neutrality = 68
+}
+
+# raw_script (user-defined long tail)
+# YIN history overrides · emitted by 何梓彤漂亮漂亮love export
+# Filename idiom `YIN - z<modname>.txt` · loads after vanilla `YIN - <Name>.txt`(z > U/G/F/etc 字母序覆盖)
+
+recruit_character = YIN_zhengheyuan
+oob = "YIN_spawn" 
+add_ideas = {
+			YIN_no_rice_to_eat
+			YIN_fuck
+				}
+add_ideas = { autarkic_economy }
+add_ideas = { scraping_the_barrel }
+add_ideas = { undisturbed_isolation }
+# 初始科研槽
+set_research_slots = 2
+
+# 开局已完成科技
+set_technology = {
+    yin_doctrine_tribal_guerrilla = 1
+    yin_int_jungle_watchtowers = 1
+    yin_log_herbal_medicine = 1
+    yin_ind_scavenge_parts = 1
+}
+
+
+set_stability = 0.13
+set_war_support = 0.05
+set_oob = ZHAZHASHI_1145

@@ -1,0 +1,20 @@
+add_namespace = yin_se
+
+country_event = {
+	id = yin_se.1
+	title = yin_se.1.t
+	desc = yin_se.1.d
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	immediate = {
+		set_variable = { global.YIN_se_display = 0001 }
+		play_song = "wow_starsstripes"
+	}
+
+	option = {
+		name = yin_se.1.a
+		ai_chance = { base = 1 }
+	}
+}

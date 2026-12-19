@@ -1,0 +1,215 @@
+# ============================================================
+# 无政府外交面板 - GUI定义
+# 文件名: interface/anarchy_diplomacy_panel.gui
+#
+# 使用方法:
+# 1. 从游戏原版复制 interface/diplomacy_view.gui 到你的mod
+# 2. 在 diplomacy_view_window 容器内部，添加下面的 anarchy_panel
+# 3. 找到原版的各个外交按钮和面板，添加 visible 条件
+# ============================================================
+
+# === 无政府面板完整定义 ===
+# 把下面整个 containerWindowType 复制到 diplomacy_view_window 内部
+
+containerWindowType = {
+    name = "anarchy_panel"
+    position = { x = 0 y = 0 }
+    size = { width = 480 height = 580 }
+    
+    # 关键：只有选中无政府国家时才显示
+    visible = anarchy_panel_visible
+    
+    # 面板背景
+    iconType = {
+        name = "anarchy_bg"
+        spriteType = "GFX_anarchy_panel_bg"
+    }
+    
+    # --- 顶部：国家旗帜区域（替换为荒漠风景图） ---
+    iconType = {
+        name = "anarchy_flag_area_bg"
+        position = { x = 10 y = 10 }
+        size = { width = 460 height = 180 }
+        spriteType = "GFX_anarchy_wasteland_bg"  # 荒漠背景图
+    }
+    
+    # --- 右上角："无政府"标题 ---
+    block = {
+        name = "anarchy_title_block"
+        position = { x = 280 y = 20 }
+        layout = {
+            type = "absolute"
+            horizontal = "right"
+            vertical = "top"
+        }
+        
+        # 标题底框
+        iconType = {
+            name = "anarchy_title_bg"
+            spriteType = "GFX_anarchy_title_bg"
+        }
+        
+        # 标题文字
+        ctext = {
+            name = "anarchy_title_text"
+            position = { x = 10 y = 8 }
+            font = "hoi_title_small"
+            text = "无政府"
+            color = { 255 255 255 }
+        }
+    }
+    
+    # --- 国家精神区域 ---
+    block = {
+        name = "anarchy_ideas_section"
+        position = { x = 10 y = 200 }
+        size = { width = 460 height = 120 }
+        
+        # 区域标题
+        ctext = {
+            name = "anarchy_ideas_label"
+            position = { x = 0 y = 0 }
+            font = "hoy_header_small"
+            text = "国家精神"
+            color = { 180 180 180 }
+        }
+        
+        # 无政府大图标（红色圆圈A）
+        iconType = {
+            name = "anarchy_idea_icon"
+            position = { x = 10 y = 25 }
+            size = { width = 64 height = 64 }
+            spriteType = "GFX_anarchy_big_symbol"
+        }
+    }
+    
+    # --- 经济区域 ---
+    block = {
+        name = "anarchy_econ_section"
+        position = { x = 10 y = 330 }
+        size = { width = 220 height = 150 }
+        
+        # 区域标题
+        ctext = {
+            name = "anarchy_econ_label"
+            position = { x = 0 y = 0 }
+            font = "hoy_header_small"
+            text = "经济"
+            color = { 180 180 180 }
+        }
+        
+        # NTA 经济图标
+        iconType = {
+            name = "anarchy_econ_icon"
+            position = { x = 10 y = 25 }
+            size = { width = 48 height = 48 }
+            spriteType = "GFX_anarchy_econ_icon"
+        }
+        
+        # 第二个小图标
+        iconType = {
+            name = "anarchy_econ_icon2"
+            position = { x = 70 y = 25 }
+            size = { width = 48 height = 48 }
+            spriteType = "GFX_anarchy_econ_icon"
+        }
+    }
+    
+    # --- 读取区域（右侧） ---
+    block = {
+        name = "anarchy_read_section"
+        position = { x = 240 y = 330 }
+        size = { width = 230 height = 150 }
+        
+        ctext = {
+            name = "anarchy_read_label"
+            position = { x = 0 y = 0 }
+            font = "hoy_header_small"
+            text = ">读取"
+            color = { 100 255 100 }
+        }
+    }
+    
+    # --- 底部提示框 ---
+    containerWindowType = {
+        name = "anarchy_tooltip_box"
+        position = { x = 120 y = 360 }
+        size = { width = 330 height = 80 }
+        
+        iconType = {
+            name = "anarchy_tooltip_bg"
+            spriteType = "GFX_anarchy_tooltip_bg"
+        }
+        
+        ctext = {
+            name = "anarchy_tooltip_text"
+            position = { x = 10 y = 15 }
+            size = { width = 310 height = 50 }
+            font = "hoi_text_small"
+            text = "这是一片无政府地区，我们不能与之互动。"
+            color = { 220 220 220 }
+        }
+    }
+    
+    # --- 底部按钮：打开后勤菜单 ---
+    buttonType = {
+        name = "anarchy_logistics_button"
+        position = { x = 140 y = 540 }
+        size = { width = 200 height = 25 }
+        
+        buttonIcon = "GFX_button_generic"
+        
+        ctext = {
+            name = "anarchy_logistics_text"
+            position = { x = 10 y = 5 }
+            font = "hoi_text_small"
+            text = "打开后勤菜单"
+            color = { 200 200 200 }
+        }
+        
+        # 点击效果 - 这里可以绑定scripted effect
+        # effect = "anarchy_open_logistics"
+    }
+}
+
+
+# ============================================================
+# 需要修改的原版元素清单：
+# ============================================================
+# 在原版 diplomacy_view.gui 中，找到以下元素，
+# 给每个加上 visible = normal_diplomacy_visible
+# （这样无政府时这些元素都会隐藏）
+
+# 1. 国家名称标签 (country_name / nation_name)
+# 2. 国旗 (flag / country_flag)
+# 3. 国家精神列表面板 (ideas_panel / country_ideas)
+# 4. 政治面板 (politics_panel)
+# 5. 外交面板 (diplomacy_panel) 
+# 6. 贸易面板 (trade_panel)
+# 7. 军事面板 (military_panel)
+# 8. 所有外交按钮：
+#    - declare_war_button
+#    - offer_guarantee_button
+#    - send_volunteer_button
+#    - make_faction_button
+#    - invite_to_faction_button
+#    - puppet_button
+#    - release_puppet_button
+#    - lend_lease_button
+#    - trade_buttons (所有贸易相关)
+# 9. 关系状态栏 (relations_bar)
+# 10. 阵营面板 (faction_panel)
+
+# 示例：修改原版按钮的样子
+# 原版：
+# buttonType = {
+#     name = "declare_war_button"
+#     ...
+# }
+# 
+# 修改后：
+# buttonType = {
+#     name = "declare_war_button"
+#     visible = normal_diplomacy_visible   # <-- 加这一行
+#     ...
+# }

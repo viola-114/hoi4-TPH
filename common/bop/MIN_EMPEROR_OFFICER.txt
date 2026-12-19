@@ -1,0 +1,131 @@
+MIN_EMPEROR_OFFICER = {
+	initial_value = -0.25
+	left_side = MIN_BOP_OFFICER
+	right_side = MIN_BOP_EMPEROR
+	range = {
+		id = MIN_BOP_BALANCE
+		min = -0.05
+		max = 0.05
+		modifier = {
+			stability_factor = 0.05
+		}
+	}
+	side = { #文官集团
+		id = MIN_BOP_OFFICER
+		icon = "GFX_bop_SWI_centralization_council_side"
+		range = {
+			id = MIN_BOP_OF_A
+			min = -0.2
+			max = -0.05
+			modifier = {
+				consumer_goods_factor = 0.05
+				political_power_factor = -0.1
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+			}
+		}
+		range = {
+			id = MIN_BOP_OF_B
+			min = -0.4
+			max = -0.2
+			modifier = {
+				consumer_goods_factor = 0.1
+				political_power_factor = -0.05
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		range = {
+			id = MIN_BOP_OF_C
+			min = -0.6
+			max = -0.4
+			modifier = {
+				consumer_goods_factor = 0.2
+				political_power_factor = -0.1
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+			}
+		}
+		range = {
+			id = MIN_BOP_OF_D
+			min = -0.95
+			max = -0.6
+			modifier = {
+				consumer_goods_factor = 0.25
+				political_power_factor = -0.2
+				industrial_capacity_factory = 0.2
+				industrial_capacity_dockyard = 0.2
+			}
+		}
+		range = {
+			id = MIN_BOP_OF_E
+			min = -1
+			max = -0.95
+			modifier = {
+				consumer_goods_factor = 0.4
+				political_power_factor = -0.3
+				industrial_capacity_factory = 0.2
+				industrial_capacity_dockyard = 0.2
+			}
+		}
+	}
+	side = { #皇权
+		id = MIN_BOP_EMPEROR
+		icon = GFX_idea_MIN_offical_power
+		range = {
+			id = MIN_BOP_EMP_A
+			min = 0.05
+			max = 0.2
+			modifier = {
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				political_power_factor = -0.1
+				land_mastery_gain_factor = -0.05
+			}
+		}
+		range = {
+			id = MIN_BOP_EMP_B
+			min = 0.2
+			max = 0.4
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				political_power_factor = 0.05
+				land_mastery_gain_factor = 0.05
+			}
+		}
+		range = {
+			id = MIN_BOP_EMP_C
+			min = 0.4
+			max = 0.6
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				political_power_factor = 0.1
+				land_mastery_gain_factor = 0.1
+			}
+		}
+		range = {
+			id = MIN_BOP_EMP_D
+			min = 0.6
+			max = 0.95
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				political_power_factor = 0.15
+				land_mastery_gain_factor = 0.15
+			}
+		}
+		range = {
+			id = MIN_BOP_EMP_E
+			min = 0.95
+			max = 1
+			modifier = {
+				army_attack_factor = 0.2
+				army_defence_factor = 0.2
+				political_power_factor = 0.2
+				land_mastery_gain_factor = 0.2
+			}
+		}
+	}
+}

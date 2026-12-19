@@ -1,0 +1,27 @@
+
+state = {
+	id = 580
+	name = "STATE_580" # Tobolsk
+	manpower = 88126
+	
+	state_category = pastoral
+
+	history = {
+		victory_points = {
+			1659 1
+		}
+		owner =  WSI
+		buildings = {
+			infrastructure = 1
+
+		}
+		add_core_of =  WSI
+		add_core_of =  WSI
+	}
+
+	provinces = {
+		1744 4710 4715 4746 4774 4846 7768 7796 7867 7895 10592 10620 12602 12630 12700 14338 14388 
+	}
+
+	local_supplies = 3.0 
+}

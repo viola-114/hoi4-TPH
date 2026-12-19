@@ -1,0 +1,28 @@
+state = {
+	id = 679
+	name = "STATE_679"
+	manpower = 511000
+
+	history = {
+
+		owner =  HED
+
+		victory_points = {
+			12758 2 
+		}
+		
+		buildings = {
+			infrastructure = 2
+		}
+
+		add_core_of = HED
+	}
+
+	provinces = {
+		2033 7934 12758 13453 13462 13463 18563 10835 13466 13461 13450 4981 18554 
+	}
+	
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

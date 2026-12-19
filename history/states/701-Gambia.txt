@@ -1,0 +1,36 @@
+state={
+	id=701
+	name="STATE_701"
+
+	history={
+		owner =  ZLF
+		victory_points = {
+			4989 1 
+		}
+		buildings = {
+			infrastructure = 2
+			4989 = {
+				naval_base = 1
+
+			}
+
+			4948 = {
+				naval_base = 3
+			}
+		}
+
+		victory_points = {
+			4948 5 
+		}
+		add_core_of = ZLF
+	}
+
+	provinces={
+		4989 7299 13213 18688 7972 14174 12834 4948 14211 
+	}
+	manpower=199520
+	buildings_max_level_factor=1.000
+	state_category=enclave
+
+	local_supplies=0.0 
+}

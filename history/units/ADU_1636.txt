@@ -1,0 +1,53 @@
+division_template = {
+	name = "安达卢西亚大方阵"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "安达卢西亚重骑兵"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 1 y = 0 }
+	}
+}
+
+units = {
+	# --- 13 个步兵大方阵 ---
+	division = { name = "塞维利亚第1大方阵" location = 1048 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "塞维利亚第2大方阵" location = 1048 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "塞维利亚第3大方阵" location = 1048 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "塞维利亚第4大方阵" location = 1178 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	
+	division = { name = "格拉纳达第1大方阵" location = 747 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "格拉纳达第2大方阵" location = 747 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "格拉纳达第3大方阵" location = 1090 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	
+	division = { name = "科尔多瓦第1方阵" location = 875 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "科尔多瓦第2方阵" location = 875 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	
+	division = { name = "马拉加第1方阵" location = 1176 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "马拉加第2方阵" location = 1176 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	
+	division = { name = "阿尔梅里亚方阵" location = 1192 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "加的斯方阵" location = 3940 division_template = "安达卢西亚大方阵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+
+	# --- 4 个重骑兵团 ---
+	division = { name = "塞维利亚重骑兵第1团" location = 1048 division_template = "安达卢西亚重骑兵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "塞维利亚重骑兵第2团" location = 1178 division_template = "安达卢西亚重骑兵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "格拉纳达重骑兵第1团" location = 747 division_template = "安达卢西亚重骑兵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+	division = { name = "科尔多瓦重骑兵团" location = 875 division_template = "安达卢西亚重骑兵" start_experience_factor = 0.1 start_equipment_factor = 0.4 }
+}

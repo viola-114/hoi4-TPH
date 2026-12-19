@@ -1,0 +1,25 @@
+# YNT history overrides · emitted by 殷洲内容 export
+# Filename idiom `YNT - z<modname>.txt` · loads after vanilla `YNT - <Name>.txt`(z > U/G/F/etc 字母序覆盖)
+# Round-trip · ruling_party synthesized from CountryModel.ideology
+
+set_politics = {
+	ruling_party = communism
+	last_election = "1636.1.1"
+	election_frequency = 48
+}
+
+set_stability = 1
+set_war_support = 0
+set_research_slots = 0
+set_popularities = {
+	democratic = 0
+	fascism = 0
+	communism = 100
+	neutrality = 0
+}
+recruit_character = YNT_common
+promote_character = YNT_common
+add_ideas = { undisturbed_isolation }
+add_ideas = { autarkic_economy }
+add_ideas = { disarmed_nation }
+set_oob = ZHAZHASHI_1145

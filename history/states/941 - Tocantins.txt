@@ -1,0 +1,34 @@
+
+state = {
+	id = 941
+	name = "STATE_941"
+	manpower = 1662200
+	
+	state_category = rural
+
+	history = {
+
+		owner =  ELD
+		
+
+		buildings = {
+			infrastructure = 0
+		}
+
+		victory_points = {
+			5151 1 
+		}
+
+		controller=ELD
+		add_core_of=ELD
+	}
+
+	provinces = {
+		2168 5151 13281 13282 17470 17475 17478 
+		8129 10956 17466
+		17456 17464 17474
+	}
+
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0 
+}

@@ -1,0 +1,37 @@
+state = {
+
+	id = 1029
+	name = "STATE_1029"
+	manpower = 1328410
+	
+	state_category = rural
+
+	resources = {
+		tungsten = 10 #This number is made up and needs further research into. These resources should also be moved to correspond to the current Sangdong province in S Korea when split up
+	}
+
+	history = {
+
+		owner =  KOR
+		add_core_of =  KOR
+
+		buildings = {
+			infrastructure = 2
+			898 = {
+				naval_base = 1
+			}
+		}
+
+
+		victory_points = {
+			898 1 # Seishin
+		}
+		add_core_of = NRM
+	}
+
+	provinces = {
+		6944 898 3860 3803 6822 959 6922 
+	}
+
+	local_supplies = 0.0 
+}

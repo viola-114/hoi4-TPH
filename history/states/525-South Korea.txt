@@ -1,0 +1,40 @@
+state = {
+
+	id = 525
+	name = "STATE_525"
+	manpower = 6961368 # was 14284105, divided by 3 is 4761368
+	
+	state_category = town
+
+	resources = {
+	}
+
+	history = {
+
+		owner =  KOR
+		add_core_of =  KOR
+
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			7175 = {
+				naval_base = 3
+			}
+		}
+
+		victory_points = {
+			7125 3 # Seoul/Keijō/Gyeongseong
+		}
+
+		victory_points = {
+			1148 1 # Shunsen
+		}
+		add_core_of = MIN
+	}
+
+	provinces = {
+		7125 7221 10036 12040 15855 19832 19891 1148 4004 11958 9936 7021 12011 1100 19904 19879 11992 7175 19552 15858 
+	}
+
+	local_supplies = 0.0 
+}

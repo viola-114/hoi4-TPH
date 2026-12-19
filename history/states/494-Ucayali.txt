@@ -1,0 +1,38 @@
+
+state = {
+	id = 494
+	name = "STATE_494"
+	manpower = 735826
+	
+	state_category = rural
+	
+
+	history = {
+
+		owner =  AMZ
+		add_core_of =  PRU
+
+		buildings = {
+			infrastructure = 2
+		}
+
+		victory_points = {
+			8191 1
+		}
+
+
+		victory_points = {
+			2226 2
+		}
+		
+		controller=AMZ
+		add_core_of=AMZ
+		add_claim_by=PRU
+	}
+
+	provinces = {
+		  2226 8160 8191 10940 13280 13316 15477 15482 15483 15488 15489 15493 15571 17443 17446 2212 15478 15481 15573 17449 5188 8225 17530 2162 15474 15479
+	}
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,27 @@
+
+state={
+	id=441
+	name="STATE_441"
+	manpower = 2598027
+	
+	state_category = rural
+
+	history={
+		owner =  TIB
+		buildings = {
+			infrastructure = 1
+		}
+		add_claim_by =  SIK
+		add_claim_by =  SIK
+		add_core_of =  SIK
+		add_core_of =  SIK  
+
+		
+	}
+
+	provinces={
+		7273 7316 8005 12884 16007
+	}
+
+	local_supplies=0.0 
+}

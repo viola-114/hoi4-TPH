@@ -1,0 +1,68 @@
+division_template = {
+	name = "葡萄牙常备方阵"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "葡萄牙野战火炮方阵"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		artillery = { x = 3 y = 0 }
+		artillery = { x = 3 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = { name = "里斯本卫队" location = 799 division_template = "葡萄牙常备方阵" start_experience_factor = 0.3 start_equipment_factor = 0.7 }
+	division = { name = "第1波尔图方阵" location = 724 division_template = "葡萄牙常备方阵" start_experience_factor = 0.2 start_equipment_factor = 0.6 }
+	division = { name = "第2波尔图方阵" location = 724 division_template = "葡萄牙常备方阵" start_experience_factor = 0.2 start_equipment_factor = 0.6 }
+	division = { name = "第1阿连特茹方阵" location = 970 division_template = "葡萄牙常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第2阿连特茹方阵" location = 970 division_template = "葡萄牙常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第3阿连特茹方阵" location = 980 division_template = "葡萄牙常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第4阿连特茹方阵" location = 980 division_template = "葡萄牙常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第1贝拉方阵" location = 3790 division_template = "葡萄牙常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第2贝拉方阵" location = 3790 division_template = "葡萄牙常备方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第1火炮方阵" location = 799 division_template = "葡萄牙野战火炮方阵" start_experience_factor = 0.2 start_equipment_factor = 0.6 }
+	division = { name = "第2火炮方阵" location = 724 division_template = "葡萄牙野战火炮方阵" start_experience_factor = 0.2 start_equipment_factor = 0.6 }
+	division = { name = "第3火炮方阵" location = 970 division_template = "葡萄牙野战火炮方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第4火炮方阵" location = 980 division_template = "葡萄牙野战火炮方阵" start_experience_factor = 0.1 start_equipment_factor = 0.5 }
+	division = { name = "第1海外殖民方阵" location = 799 division_template = "葡萄牙常备方阵" start_experience_factor = 0.4 start_equipment_factor = 0.8 }
+	division = { name = "第2海外殖民方阵" location = 799 division_template = "葡萄牙常备方阵" start_experience_factor = 0.4 start_equipment_factor = 0.8 }
+}
+
+fleet = {
+	name = "葡萄牙皇家海军"
+	naval_base = 799
+	ships = {
+		ship = { name = "圣马丁号" type = ship_hull_light_1 }
+		ship = { name = "圣若昂号" type = ship_hull_light_1 }
+		ship = { name = "圣灵号" type = ship_hull_light_1 }
+		ship = { name = "圣佩德罗号" type = ship_hull_light_1 }
+		ship = { name = "圣安东尼奥号" type = ship_hull_light_1 }
+		ship = { name = "圣文森特号" type = ship_hull_light_1 }
+		ship = { name = "圣卡塔琳娜号" type = ship_hull_light_1 }
+		ship = { name = "圣伊莎贝尔号" type = ship_hull_light_1 }
+	}
+}

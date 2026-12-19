@@ -1,0 +1,128 @@
+add_namespace = NRM.e
+country_event = { #国家介绍NRM
+	id = NRM.e.1
+	title = NRM.1.t
+	desc = NRM.1.d
+	fire_only_once  = yes
+	is_triggered_only = yes
+	mean_time_to_happen = {
+		days = 1
+	}
+	option = {
+		name = NRM.1.a
+		add_political_power = 5
+	}
+}
+
+country_event = {#起兵报告
+	id = NRM.e.2
+	title = NRM.2.t
+	desc = NRM.2.d
+	fire_only_once  = yes
+	is_triggered_only = yes
+	option = {
+		name = NRM.2.a
+		add_political_power = 5
+	}
+}
+
+country_event = {
+	id = NRM.e.3
+	title = NRM.3.t
+	desc = NRM.3.d
+	fire_only_once  = yes
+	is_triggered_only = yes
+	option = {
+		name = NRM.3.a
+		add_political_power = 5
+	}
+}
+
+country_event = {#防御成功
+	id = NRM.e.4
+	title = NRM.4.t
+	desc = NRM.4.d
+	fire_only_once  = yes
+	is_triggered_only = yes
+	option = {
+		name = NRM.4.a
+		add_political_power = 5
+		add_command_power = 12
+	}
+}
+country_event = {#进军辽北
+	id = NRM.e.6
+	title = NRM.6.t
+	desc = NRM.6.d
+	fire_only_once  = yes
+	is_triggered_only = yes
+	option = {
+		name = NRM.6.a
+		add_political_power = 5
+	}
+}
+country_event = { #进军吉林
+	id = NRM.e.7
+	title = NRM.7.t
+	desc = NRM.7.d
+	fire_only_once  = yes
+	is_triggered_only = yes
+	option = {
+		name = NRM.7.a
+		add_political_power = 5
+	}
+}
+country_event = {#奴儿干解体-国家选择
+	id = NRM.e.5
+	title = NRM.5.t
+	desc = NRM.5.d
+	fire_only_once  = yes
+	is_triggered_only = yes
+	option = {
+		name = NRM.5.a
+		MAN = {
+			change_tag_from = ROOT
+		}
+	}
+	option = {
+		name = NRM.5.b
+	}
+	option = {
+		name = NRM.5.c
+		# WDB 不是已定义的国家 tag，此作用域无效（日志会报 Unknown effect-type: WDB）
+		# 若要让某国接管，把 WDB 换成实际存在的 tag 后取消注释：
+		# WDB = {
+		# 	change_tag_from = ROOT
+		# }
+	}
+}
+country_event = {#起义支援A
+	id = NRM.e.8
+	title = NRM.8.t
+	desc = NRM.8.d
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = NRM.8.a
+		add_command_power = 25
+		add_war_support = 0.05
+		add_political_power = 10
+		country_event = {
+			id = NRM.e.9
+			days = 7
+		}
+	}
+}
+country_event = {#起义支援B
+	id = NRM.e.9
+	title = NRM.9.t
+	desc = NRM.9.d
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = NRM.9.a
+		add_command_power = 10
+		add_war_support = 0.05
+		add_political_power = 10
+	}
+}

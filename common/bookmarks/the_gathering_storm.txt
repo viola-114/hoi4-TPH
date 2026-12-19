@@ -1,0 +1,115 @@
+bookmarks = {
+	bookmark = {
+		name = "GATHERING_STORM_NAME"
+		desc = "GATHERING_STORM_DESC"
+		date = 1636.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "MIN"
+		default = yes
+
+		filters = { label }
+		label_order = { TPH_ASIA_FILTER TPH_AFRICA_FILTER TPH_AMERICA_FILTER TPH_EUROPE_FILTER }
+		sort_unplayed_first = no
+		include_majors_in_minor_list = no
+		apply_filter_to_majors = yes
+		scrollable_country_list = yes
+		NRM = {
+			history = "NRM_GATHERING_DESC"
+			label = { TPH_ASIA_FILTER }
+			ideology = offical
+			focuses = {
+				defau_0
+				defau_1
+				defau_2
+			}
+		}
+		MON = {
+			history = "MON_GATHERING_DESC"
+			label = { TPH_ASIA_FILTER }
+			ideology = offical
+			focuses = {
+				defau_0
+				defau_1
+				defau_2
+			}
+		}
+		TIB = {
+			history = "TIB_GATHERING_DESC"
+			label = { TPH_ASIA_FILTER }
+			ideology = offical
+			focuses = {
+				defau_0
+				defau_1
+				defau_2
+			}
+		}
+		"RAJ"={
+			history = "OTHER_GATHERING_STORM_DESC"
+			label = { TPH_ASIA_FILTER }
+		}
+		"PER"={
+			history = "OTHER_GATHERING_STORM_DESC"
+			label = { TPH_AFRICA_FILTER }
+		}
+		VIN = {
+			history = "VIN_GATHERING_DESC"
+			label = { TPH_ASIA_FILTER }
+			ideology = offical
+			focuses = {
+				defau_0
+				defau_1
+				defau_2
+			}
+			}
+
+		"BRM"={
+			history = "OTHER_GATHERING_STORM_DESC"
+			minor = yes
+			label = { TPH_ASIA_FILTER }
+		}
+		"INS"={
+			minor = yes
+			history = "OTHER_GATHERING_STORM_DESC"
+			label = { TPH_ASIA_FILTER }
+		}
+		"SPR"={
+			history = "OTHER_GATHERING_STORM_DESC"
+			label = { TPH_AMERICA_FILTER }
+		}
+		"YIN"={
+			history = "OTHER_GATHERING_STORM_DESC"
+			minor = yes
+			label = { TPH_ASIA_FILTER }
+		}
+		"AUS"={
+			history = "OTHER_GATHERING_STORM_DESC"
+			label = { TPH_EUROPE_FILTER }
+			minor = yes
+		}
+		"---"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		#SIK = {
+			#minor = yes
+			#required_dlc = { "No Compromise, No Surrender" }
+			#history = "MIN_GATHERING_DESC"
+			#ideology = communism
+			#version = no_compromise_no_surrender
+			#ideas = {
+			#	PRC_government_corruption
+			#	CHI_ineffective_bureaucracy_warlord
+			#	CHI_warlord_state_idea
+			#}
+			#focuses = {
+			#	SIK_a_united_sinkiang_clique
+			#	SIK_march_into_khotan
+			#	SIK_six_great_policies
+			#}
+		#}
+
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

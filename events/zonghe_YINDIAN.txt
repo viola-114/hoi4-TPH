@@ -1,0 +1,39 @@
+add_namespace = zonghe
+news_event = {
+	id = zonghe.1
+	title = zonghe.1.t
+	desc = zonghe.1.d
+	picture = GFX_news_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = zonghe.1.a
+		trigger = { TAG = CAS }
+	}
+	option = {
+		name = zonghe.1.b
+		trigger = { NOT = { TAG = CAS } }
+	}
+}
+country_event = {
+	id = zonghe.2
+	title = zonghe.2.t
+	desc = zonghe.2.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = zonghe.2.a
+	}
+	immediate = { 
+        every_country = { 
+            news_event = { 
+                id = "zonghe.1" 
+            } 
+        } 
+        CAS = { 
+            create_faction = "SPAIN_WAR_AGIAN" 
+            add_to_faction = YDA 
+            add_to_faction = EXT
+            add_to_faction = NAR
+        }  
+    }
+}

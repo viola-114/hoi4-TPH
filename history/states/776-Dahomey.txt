@@ -1,0 +1,34 @@
+
+state={
+	id=776
+	name="STATE_776" # Benin/Dahomey
+	manpower = 1351563
+	
+	state_category = pastoral
+	history={
+		owner =  DAH
+		victory_points = {
+			10919 1
+		}
+		buildings = {
+			infrastructure = 2
+			10919 = {
+				naval_base = 1
+			}
+			1951 = {
+				naval_base = 1
+			
+			}
+		}
+		add_core_of = DAH
+		victory_points = {
+			1951 1
+		}
+	}
+
+	provinces={
+		10919 13415 14236 15903 15425 13416 13212 19312 1951 12874 12785 12843 8118 7424 14117
+	}
+
+	local_supplies=1.0 
+}

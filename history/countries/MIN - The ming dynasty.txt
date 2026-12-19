@@ -1,0 +1,408 @@
+capital = 1035
+
+# Starting tech
+# 基础火炮科技：解锁 artillery_equipment_1，让 OOB 里的 artillery 营有装备可用
+set_technology = {
+	gw_artillery = 1
+	tech_support = 1
+	tech_trucks = 1
+}
+recruit_character = MIN_CHONGZHEN
+set_politics = {
+	ruling_party = Conservatism 
+	last_election = "1636.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_power_balance = {
+	id = MIN_EMPEROR_OFFICER
+	set_default = yes	# 采用 MIN_EMPEROR_OFFICER.txt 里的 initial_value = 0.25；不写这行默认 no，条会从 0 开始
+}
+set_popularities = {
+	Radicalism = 5
+	Conservatism = 15
+	Moderatism = 7.5
+	Revolutionism = 2.5
+	reactionism = 25
+	Despotism = 45
+}
+set_variable = {
+	min_land = 0
+}
+set_oob = MIN_1936
+
+set_variable = {#通胀率
+	MIN_inflation = 0.8
+}
+set_variable = {#现金
+	MIN_cash = 20000
+}
+set_variable = {#储蓄金
+	MIN_saving = 8000
+}
+set_variable = {#失业率
+	MIN_unemployment = 0.85
+}
+set_variable = {#军部影响
+	MIN_militart_influence = 1
+}
+set_variable = {#月球影响
+	MIN_moon_influence = 1
+}
+	set_variable = { MIN_ECON_focus_done = 0 }
+
+
+#努尔哈赤危机决议组变量
+set_variable = {
+	MIN_NURGAN_WAR_READY = 0.05
+}
+set_variable = {
+	MIN_NURGAN_WAR_CONVERSATION = 0.1
+}
+#经济危机修正
+set_variable = {
+	MIN_ECONOMIC_CRISIS_consumer_goods_factor = 0.6
+}
+set_variable = {
+	MIN_ECONOMIC_CRISIS_state_production_speed_arms_factory_factor = -0.2
+}
+set_variable = {
+	MIN_ECONOMIC_CRISIS_production_speed_buildings_factor = -0.3
+}
+set_variable = {
+	MIN_ECONOMIC_CRISIS_monthly_population = -0.3
+}
+add_dynamic_modifier = {
+	modifier = MIN_IDEA_TOTTERING_ECONOMY
+}
+add_dynamic_modifier = {
+	modifier = MIN_LITTLE_ICE_AGE
+}
+add_dynamic_modifier = {
+	modifier = MIN_IDEA_MILITART_CORRUPTION
+}
+#摇摇欲坠经济修正
+set_variable = {
+    MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_EXPECTED_VALUE = 0.05
+}
+
+set_variable = {
+    MIN_IDEA_TOTTERING_ECONOMY_CONSUMER_GOODS_FACTOR = 0.75
+}
+
+set_variable = {
+    MIN_IDEA_TOTTERING_ECONOMY_PRODUCTION_SPEED_BUILDINGS_FACTOR = -0.2
+}
+
+set_variable = {
+    MIN_IDEA_TOTTERING_ECONOMY_PRODUCTION_FACTORY_MAX_EFFICIENCY_FACTOR = -0.25
+}
+
+set_variable = {
+    MIN_IDEA_TOTTERING_ECONOMY_PRODUCTION_FACTORY_EFFICIENCY_GAIN_FACTOR = -0.3
+}
+
+set_variable = {
+    MIN_IDEA_TOTTERING_ECONOMY_INDUSTRIAL_CAPACITY_DOCKYARD = -0.3
+}
+
+set_variable = {
+    MIN_IDEA_TOTTERING_ECONOMY_INDUSTRIAL_CAPACITY_FACTORY = -0.3
+}
+
+set_variable = {
+    MIN_IDEA_TOTTERING_ECONOMY_LOCAL_RESOURCES_FACTOR = -0.5
+}
+#小冰河修正
+
+
+
+set_variable = {
+    MIN_IDEA_LITTLE_ICE_AGE_CONSCRIPTION_FACTOR = -0.7
+}
+
+set_variable = {
+    MIN_IDEA_LITTLE_ICE_AGE_CONSUMER_GOODS_FACTOR = 0.25
+}
+
+set_variable = {
+    MIN_IDEA_LITTLE_ICE_AGE_CONSUMER_GOODS_EXPECTED_VALUE = 0.02
+}
+
+set_variable = {
+    MIN_IDEA_LITTLE_ICE_AGE_MONTHLY_POPULATION = -0.75
+}
+
+set_variable = {
+    MIN_IDEA_LITTLE_ICE_AGE_PRODUCTION_SPEED_BUILDINGS_FACTOR = -0.1
+}
+
+#陆军动态修正
+# --- MIN_IDEA_MILITART_CORRUPTION ---
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_CONSUMER_GOODS_FACTOR = 0
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_state_production_speed_supply_node_factor =0
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_state_production_speed_rail_way_factor = 0
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_conscription = 0
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_mobilization_speed = 0
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_weekly_manpower = 0
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_army_fuel_consumption_factor = 0
+}
+
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_supply_consumption_factor = 0
+}
+
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_army_core_defence_factor = 0
+}
+
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_army_core_attack_factor = 0
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_training_time_factor = 0
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_land_doctrine_cost_factor = 0.5
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_land_reinforce_rate = -0.15
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_army_attack_factor = -0.2
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_army_defence_factor = -0.2
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_breakthrough_factor = -0.3
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_army_non_core_attack_factor = -0.4
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_army_non_core_defence_factor = -0.4
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_army_speed_factor = -0.2
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_dig_in_speed_factor = -0.3
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_max_dig_in = -2
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_army_org_factor = -0.3
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_army_org_regain = -0.3
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_supply_consumption_factor = 0.75
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_winter_attrition_factor = 0.2
+}
+set_variable = {
+	MIN_IDEA_MILITART_CORRUPTION_heat_attrition = 0.2
+}
+
+
+create_faction_from_template = faction_template_The_Great_Ming_Dynasty
+add_to_faction = MON
+add_to_faction = TIB
+add_to_faction = NRM
+add_to_faction = SIK
+add_to_faction = MMF
+add_ideas = {
+	MIN_collapse_tribute
+	MIN_IDEA_offical_power
+	MIN_IDEA_BLUE_FORM
+	MIN_IDEA_MILITART_CORRUPTION
+	MIN_IDEA_AIR_LLLLL
+	MIN_IDEA_PEOPLE_POOR
+	MIN_IDEA_YONGLE_BOOK
+	MIN_IDEA_SEA_LLLL
+}
+set_autonomy = {
+	target = TIB
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = NRM
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = MON
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = SIK
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = BRM
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = RAJ
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = VIN
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = ESI
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = MSI
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = WSI
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = KAZ
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = KOR
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = OPS
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = INS
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = AST
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = UKR
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = SEE
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = PER
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = ISR
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = RCP
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = YEM
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = KEN
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = SAF
+	autonomy_state = autonomy_supervised_state
+}
+SIK = {
+	set_cosmetic_tag = SIK_OFMIN
+}
+TIB = {
+	set_cosmetic_tag = TIB_OFMIN
+}
+NRM = {
+	set_cosmetic_tag = NRM_OFMIN
+}
+MON = {
+	set_cosmetic_tag = MON_OFMIN
+}
+KOR = {
+	set_cosmetic_tag = KOR_OFMIN
+}
+VIN = {
+	set_cosmetic_tag = VIN_OFMIN
+}
+BRM = {
+	set_cosmetic_tag = BRM_OFMIN
+}
+INS = {
+	set_cosmetic_tag = INS_OFMIN
+}
+OPS = {
+	set_cosmetic_tag = OPS_OFMIN
+}
+RAJ = {
+	set_cosmetic_tag = RAJ_OFMIN
+}
+AST = {
+	set_cosmetic_tag = AST_OFMIN
+}
+WSI = {
+	set_cosmetic_tag = WSI_OFMIN
+}
+MSI = {
+	set_cosmetic_tag = MSI_OFMIN
+}
+ESI = {
+	set_cosmetic_tag = ESI_OFMIN
+}
+SEE = {
+	set_cosmetic_tag = SEE_OFMIN
+}
+SAM = {
+	set_cosmetic_tag = SAM_OFMIN
+}
+KAZ = {
+	set_cosmetic_tag = KAZ_OFMIN
+}
+
+UKR = {
+	set_cosmetic_tag = UKR_OFMIN
+}
+PER = {
+	set_cosmetic_tag = PER_OFMIN
+}
+RCP = {
+	set_cosmetic_tag = RCP_OFMIN
+}
+ISR = {
+	set_cosmetic_tag = ISR_OFMIN
+}
+YEM = {
+	set_cosmetic_tag = YEM_OFMIN
+}
+KEN = {
+	set_cosmetic_tag = KEN_OFMIN
+}
+SAF = {
+	set_cosmetic_tag = SAF_OFMIN
+}
+set_stability = 0.75
+set_war_support = 0.2
+set_research_slots = 4

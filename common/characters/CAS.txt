@@ -1,0 +1,15 @@
+characters = {
+	CAS_weila = {
+		name = CAS_weila
+		can_be_captured = no
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_CAS_weila"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			id = -1
+		}
+	}
+}

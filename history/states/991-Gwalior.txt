@@ -1,0 +1,18 @@
+state={
+	id=991
+	name="STATE_991"
+	provinces={
+		2036 7080 16084 18828 18911 18912 1949 16055 10807 18948 7905 19000 5096 16047 18826 
+	}
+	state_category = rural
+	manpower = 3523000
+	history={
+		owner =  RAJ
+		add_core_of =  RAJ
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

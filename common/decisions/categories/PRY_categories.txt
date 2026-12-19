@@ -1,0 +1,21 @@
+one_YIN = {
+	visible = { 
+	    tag = PRY 
+	}
+	priority = 88
+}
+dangpai = {
+	visible = { tag = PRY }
+	priority = 90
+	scripted_gui = PRY_decision_tab_ui
+	visible = { has_country_flag = NEW_PRY}
+}
+ESAT_GO = {
+    priority = 89
+    icon = generic_resistance
+    visible = { tag = PRY }
+	visible = { has_country_flag = NEW_PRY}
+    visible_when_empty = yes
+}
+
+
