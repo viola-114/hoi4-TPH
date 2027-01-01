@@ -1,0 +1,6 @@
+set_oob = ZHAZHASHI_1145
+set_stability = 0.23
+set_war_support = 0.07
+set_research_slots = 1
+set_politics = { ruling_party = reactionism }
+set_popularities = { reactionism = 100 }

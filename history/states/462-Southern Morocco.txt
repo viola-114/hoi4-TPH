@@ -1,0 +1,24 @@
+state = {
+	id = 462
+	name = "STATE_462"
+	manpower = 1865552
+	
+	state_category = wasteland
+
+	history = {
+
+		owner =  MOR
+		add_core_of =  NAF
+
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1152 4154 4933 7958 14407 18006 18033 18043 18052 18058 18059 18087 18089 1207 18097 18081 11987 10013 18068 7116 18035 989 1111 18023 18020 18090 7173 18018 4097 
+	}
+
+	local_supplies = 0.0 
+}

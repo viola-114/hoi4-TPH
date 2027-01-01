@@ -1,0 +1,12 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_FRA_portrait_richelieu"
+		texturefile = "gfx/interface/FRA_court/richelieu.dds"
+	}
+
+	spriteType = {
+		name = "GFX_FRA_portrait_louis13"
+		texturefile = "gfx/interface/FRA_court/louis13.dds"
+	}
+}

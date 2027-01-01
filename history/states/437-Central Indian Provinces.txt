@@ -1,0 +1,22 @@
+state={
+	id=437
+	name="STATE_437"
+	provinces={
+		1199 2092 4106 4971 7205 8076 10816 12080 12743 16056 16075 16076 18898 18971 18987 18995 4353 7177 10019 11993 4072 16068 16067 4187 18964 16066 7165 11952 7150 16057 16065 4149 18994 18907 
+	}
+	manpower=9628198
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+
+	history={
+		owner =  RAJ
+		victory_points = {
+			4106 5
+		}
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = RAJ
+	}
+}

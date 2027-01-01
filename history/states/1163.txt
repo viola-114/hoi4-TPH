@@ -1,0 +1,17 @@
+state = {
+	id = 1163
+	name = "STATE_1163"
+
+	manpower = 1
+	state_category = metropolis
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = ITA
+		add_core_of = SWO
+
+	}
+	provinces = { 14655 9794 3910 11882 14652 14654 3885 14653 }
+}

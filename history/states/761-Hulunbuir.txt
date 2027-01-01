@@ -1,0 +1,40 @@
+state={
+	id=761
+	name="STATE_761"
+	provinces={
+		1776 4745 4809 4852 4876 6250 6848 7697 7743 7873 8295 8345 10541 10567 10612 11134 12690 12783 13150 14623 16834 17121 19489 19495 19529 19530 19555 19567 19583 19603 19616 19521 19543 19561 19548 7848 14622 12537 19487 1847 7894 10638 19560 19571 10675 19467 
+	}
+	manpower=2000000
+	buildings_max_level_factor=1.000
+	state_category = pastoral
+
+	history = {
+
+		owner =  NRM
+		add_core_of =  NRM
+		add_core_of =  NRM
+		add_core_of =  NRM
+
+		victory_points = {
+			10612 1 # Manzhouli
+		}
+
+		victory_points = {
+			1776 1 # Genhe
+		}
+
+		victory_points = {
+			13150 1 # Hailar
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+
+		victory_points = {
+			7848 1 # Mohe
+		}
+	}
+
+	local_supplies = 0.0 
+}

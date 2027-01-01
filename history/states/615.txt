@@ -1,0 +1,43 @@
+state = {
+	id = 615
+	name = "STATE_615"
+
+	provinces = {
+		5007 16864 16836 12156 19515 5092 12713 19617 12408 19647 7406 7418 1976 9005 10733 2006 19507 19565 19610 1647
+	}
+	manpower = 1
+	state_category = large_city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+
+		buildings = {
+			5007 = {
+				bunker = 2
+			}
+			12156 = {
+				bunker = 2
+			}
+			10733 = {
+				bunker = 2
+			}
+		}
+	
+		victory_points = {
+			9005 10 # 长安
+		}
+		victory_points = {
+			19507 3 # 凤翔
+		}
+		victory_points = {
+			19617 3 # 潼关
+		}
+		victory_points = {
+			10733 2 # 咸阳
+		}
+	}
+}

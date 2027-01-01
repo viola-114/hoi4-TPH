@@ -1,0 +1,20 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_tph_scroll_drager_2"
+        texturefile = "gfx/interface/tph_scrollbar/scroll_drager_2.dds"
+    }
+    spriteType = {
+        name = "GFX_tph_scroll_left_2"
+        texturefile = "gfx/interface/tph_scrollbar/scroll_left_2.dds"
+    }
+    spriteType = {
+        name = "GFX_tph_scroll_right_2"
+        texturefile = "gfx/interface/tph_scrollbar/scroll_right_2.dds"
+    }
+    corneredTileSpriteType = {
+        name = "GFX_tph_scroll_track_horisontal_2"
+        texturefile = "gfx/interface/tph_scrollbar/scrollbar_horisontal_2.dds"
+        size = { x = 5 y = 5 }
+        borderSize = { x = 2 y = 2 }
+    }
+}

@@ -1,0 +1,37 @@
+state = {
+	id = 960
+	name = "STATE_960"
+	manpower = 881311
+	
+	state_category = rural
+
+	history = {
+
+		owner =  ALM
+		add_core_of =  ALM
+
+		buildings = {
+			infrastructure = 1
+		}
+
+		victory_points = {
+			2136 2 
+		}
+
+		victory_points = {
+			12978 1 
+		}
+		victory_points = {
+			10964 2 
+		}
+
+	}
+
+	provinces = {
+		2136 2179  11022 12928 12978 13309 14793 14794 14911 14951 14959 14960 14969 14970 14972 14974 14975 14979 14981 14983 14985 14986  15031  15038 15039 15043 15045 15049 15050 15053  15071 15072 15073 15077  15086 15087 15094 15096 
+		10992 14953
+		8215 14932 14955 15058 15092 15097 10964
+	}
+
+	local_supplies = 0.0 
+}

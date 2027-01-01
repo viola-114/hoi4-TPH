@@ -1,0 +1,28 @@
+state = {
+	id = 729
+	name = "STATE_729"
+
+	provinces = {
+		1004 11931 6932 19609 1139 19863 7508 1603 19702
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			1004 5 # 洛阳
+		}
+		victory_points = {
+			1139 2 # 怀庆
+		}
+		victory_points = {
+			6932 1 # 函谷关
+		}
+	}
+}

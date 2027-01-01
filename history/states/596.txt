@@ -1,0 +1,31 @@
+state = {
+	id = 596
+	name = "STATE_596"
+
+	provinces = {
+		12262 19780 10776 1383 19796 8680 19564 1522 10413 19737 5009 19705 19683 4210 7400 7909 4175 7974
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			7909 2 # 孟艮
+		}
+		victory_points = {
+			7974 2 # 景栋
+		}
+		victory_points = {
+			10776 2 # 车里
+		}
+		victory_points = {
+			19683 2 # 孟定
+		}
+	}
+}

@@ -1,0 +1,17 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			set_variable = { global.MIN_court_selected_faction = 0 }
+			clear_array = global.MIN_court_options
+			add_to_array = { array = global.MIN_court_options value = 101 }
+			add_to_array = { array = global.MIN_court_options value = 102 }
+			add_to_array = { array = global.MIN_court_options value = 109 }
+			add_to_array = { array = global.MIN_court_options value = 201 }
+			add_to_array = { array = global.MIN_court_options value = 202 }
+			add_to_array = { array = global.MIN_court_options value = 301 }
+			add_to_array = { array = global.MIN_court_options value = 302 }
+			add_to_array = { array = global.MIN_court_options value = 401 }
+			add_to_array = { array = global.MIN_court_options value = 402 }
+		}
+	}
+}

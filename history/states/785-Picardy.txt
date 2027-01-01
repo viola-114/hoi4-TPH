@@ -1,0 +1,37 @@
+state={
+	id=785
+	name="STATE_785"
+	manpower = 1580000
+	
+	state_category = town
+	resources={
+		steel=12 #was:20 was: 112
+		aluminium=4 # was: 22
+	}
+	
+	history={
+		victory_points = {
+			11506 50 # Paris
+		}
+		owner =  FRA
+		add_core_of =  BGD
+		buildings = {
+			infrastructure = 4 #was: 8
+			industrial_complex = 1
+		
+			9534 = {
+
+				# The Renault factories on Île Seguin in Billancourt
+
+				land_facility = 1
+
+			}
+		}
+	}
+
+	provinces={
+		6585 9534 9561 11506 11518 11549 454 3476
+	}
+
+	local_supplies=0.0 
+}

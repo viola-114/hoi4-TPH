@@ -1,0 +1,29 @@
+
+state={
+	id=783
+	name="STATE_783" # Sidi Ifni
+	manpower = 11043
+	
+	state_category = pastoral
+
+	history={
+		victory_points = {
+			12857 1
+		}
+
+		owner =  MOR
+		buildings = {
+			infrastructure = 1
+			12857 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = MOR
+	}
+
+	provinces={
+		12857 18011 8046 7908 18091 1989 10107 18094 18088 7203 18057 4022 18086 18060 18055 5046
+	}
+
+	local_supplies=0.0 
+}

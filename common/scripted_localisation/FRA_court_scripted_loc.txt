@@ -1,0 +1,53 @@
+# 首相肖像（左）——国策 set_country_flag 后自动换图
+defined_text = {
+	name = FRA_GetPremierPortrait
+
+	# 示例：完成“信任传统派”后换传统派首相（贴图待补）
+	#text = {
+	#	trigger = { has_country_flag = FRA_premier_traditionalists }
+	#	localization_key = "GFX_FRA_portrait_premier_traditionalists"
+	#}
+
+	# 默认：黎塞留
+	text = {
+		localization_key = "GFX_FRA_portrait_richelieu"
+	}
+}
+
+# 国王肖像（右）
+defined_text = {
+	name = FRA_GetKingPortrait
+
+	#text = {
+	#	trigger = { has_country_flag = FRA_king_alt }
+	#	localization_key = "GFX_FRA_portrait_king_alt"
+	#}
+
+	# 默认：路易十三
+	text = {
+		localization_key = "GFX_FRA_portrait_louis13"
+	}
+}
+
+# 首相头衔文字
+defined_text = {
+	name = FRA_GetPremierLabel
+
+	#text = {
+	#	trigger = { has_country_flag = FRA_premier_traditionalists }
+	#	localization_key = FRA_court_premier_label_alt
+	#}
+
+	text = {
+		localization_key = FRA_court_premier_label
+	}
+}
+
+# 国王头衔文字
+defined_text = {
+	name = FRA_GetKingLabel
+
+	text = {
+		localization_key = FRA_court_king_label
+	}
+}

@@ -1,0 +1,45 @@
+
+state = {
+	id = 301
+	name = "STATE_301"
+	manpower = 890100
+	
+	state_category = town
+	
+	history = {
+
+		owner =  ELD
+		
+
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 3
+			air_base = 1
+		}
+		
+		victory_points = {
+			2152 10 
+		}
+
+		victory_points = {
+			2194 5 
+		}
+
+		victory_points = {
+			11023 1
+		}
+
+		controller=ELD
+		
+		add_core_of=ELD
+	}
+
+	provinces = {
+		2152 2173 2194 11023 12901 15270 15269 15268 15267 15262 15263 15264 15261 15265 15266
+		14987 14989
+	}
+	
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,8 @@
+# PRY country definition · emitted by 何梓彤漂亮漂亮love export
+# common/countries/<file>.txt · graphical_culture (art set) + map color
+
+graphical_culture = western_european_gfx
+graphical_culture_2d = western_european_2d
+
+color = rgb { 200 60 60 }
+

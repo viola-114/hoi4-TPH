@@ -1,0 +1,62 @@
+guiTypes = {
+	containerWindowType = {
+			name = "SWO_Anarchy_Container"
+			position = { x = 0 y = 0 }
+			size = { width = 550 height = 100% }
+			clipping = yes
+
+			background = {
+				name = "bg"
+				quadTextureSprite = "GFX_tiled_window"
+			}
+
+			iconType = {
+				name = "swo_anarchy_banner"
+				position = { x = 18 y = 18 }
+				spriteType = "GFX_swo_anarchy_banner"
+			}
+
+			instantTextBoxType = {
+				name = "swo_anarchy_title"
+				position = { x = 34 y = 241 }
+				font = "tahoma_60"
+				text = "SWO_ANARCHY_TITLE"
+				format = left
+				maxWidth = 480
+				maxHeight = 80
+				borderSize = { x = 0 y = 0 }
+				fixedsize = yes
+			}
+
+			containerWindowType = {
+				name = "swo_anarchy_desc_area"
+				position = { x = 34 y = 322 }
+				size = { width = 480 height = 333 }
+				clipping = yes
+
+				instantTextBoxType = {
+					name = "swo_anarchy_desc"
+					position = { x = 0 y = 0 }
+					font = "hoi_18mbs"
+					text = "SWO_ANARCHY_DESC"
+					format = left
+					maxWidth = 480
+					maxHeight = 1000
+					borderSize = { x = 0 y = 0 }
+					fixedsize = yes
+				}
+			}
+
+			instantTextBoxType = {
+				name = "swo_anarchy_footer"
+				position = { x = 34 y = 655 }
+				font = "hoi_22chat"
+				text = "SWO_ANARCHY_FOOTER"
+				format = left
+				maxWidth = 480
+				maxHeight = 120
+				borderSize = { x = 0 y = 0 }
+				fixedsize = yes
+			}
+		}
+}

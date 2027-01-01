@@ -1,0 +1,30 @@
+state={
+	id=699
+	name="STATE_699"
+	manpower = 21056
+	
+	state_category = wasteland
+
+	history={
+		owner =  MOR
+		buildings = {
+			infrastructure = 1
+			8038 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			8038 1
+		}
+		victory_points = {
+			5034 1
+		}
+		add_core_of = MOR
+	}
+	
+	provinces={
+		4920 5012 7979 8038 8111 10875 14313 14314 14326 14339 14342 14347 14356 14368 14378 14380 14384 15352 15353 15354 18024 18030 18041 14282 18038 18046 10814 18016 14263 7992 5034 18005 
+	}
+
+	local_supplies=0.0 
+}

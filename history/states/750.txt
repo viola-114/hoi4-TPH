@@ -1,0 +1,39 @@
+state = {
+	id = 750
+	name = "STATE_750"
+
+	provinces = {
+		19801 9953 10095 11928 19856 19890 19816 4091 1089 4001 7181 4005 19874 12055 1121 7200 19915 19841 1029 1076 4123 4082 16196 4031 7142 12067 19806 19876 19892 13144
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+		buildings = {
+			19841 = { #was 1029
+				naval_base = 1
+			}
+		}
+	
+		victory_points = {
+			4123 5 # 淮安
+		}
+		victory_points = {
+			19876 5 # 扬州
+		}
+		victory_points = {
+			1089 2 # 泰州
+		}
+		victory_points = {
+			11928 2 # 崇明
+		}
+		victory_points = {
+			12067 1 # 盐城
+		}
+	}
+}

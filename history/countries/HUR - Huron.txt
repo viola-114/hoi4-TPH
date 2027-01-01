@@ -1,0 +1,14 @@
+capital = 1183
+set_research_slots = 1
+set_stability = 0.73
+set_war_support = 0.51
+set_politics = {
+	ruling_party = Despotism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	Despotism = 97
+	reactionism = 3
+}

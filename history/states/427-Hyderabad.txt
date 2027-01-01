@@ -1,0 +1,36 @@
+state={
+	id=427
+	name="STATE_427"
+	manpower = 13374676
+	
+	state_category = town
+	
+	resources={
+		chromium=11 # was: 8
+		steel = 13
+	}
+
+	history={
+		owner =  VIJ
+
+
+			
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			air_base = 3
+		}
+
+		add_core_of = RAJ
+		victory_points = {
+			10278 5 # Madras
+		}
+		add_core_of = VIJ
+	}
+
+	provinces={
+		16096 10897 19004 12779 10152 7310 18958 10278 1344 12180 18968 16095 4414 10756 10208 5032 1430 4321 10296 
+	}
+
+	local_supplies=7.0 
+}

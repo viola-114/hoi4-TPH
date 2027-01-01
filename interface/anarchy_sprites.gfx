@@ -1,0 +1,32 @@
+# GFX 定义文件
+# 放置于 interface/anarchy_sprites.gfx
+
+# 无政府国家精神图标
+spriteType = {
+	name = "GFX_idea_anarchy_ungovernable"
+	texturefile = "gfx/ideas/anarchy_icon.tga"
+}
+
+# 无政府大图标 - 外交界面中央
+spriteType = {
+	name = "GFX_anarchy_big_symbol"
+	texturefile = "gfx/interface/anarchy_big_symbol.tga"
+}
+
+# 无政府面板背景
+spriteType = {
+	name = "GFX_anarchy_panel_bg"
+	texturefile = "gfx/interface/anarchy_panel_bg.tga"
+}
+
+# 经济栏无政府图标
+spriteType = {
+	name = "GFX_anarchy_econ_icon"
+	texturefile = "gfx/interface/anarchy_econ_icon.tga"
+}
+
+# 冷战界面标签图标
+spriteType = {
+	name = "GFX_anarchy_coldwar_tab"
+	texturefile = "gfx/interface/anarchy_coldwar_tab.tga"
+}

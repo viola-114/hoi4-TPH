@@ -1,0 +1,36 @@
+state = {
+	id = 595
+	name = "STATE_595"
+
+	provinces = {
+		19902 10101 19822 4042 10034 19809 19925 19601 4173 10014 1125
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+
+		buildings = {
+			19822 = {
+				naval_base = 1
+				coastal_bunker = 1
+				bunker = 1
+			}
+		}
+	
+		victory_points = {
+			4042 5 # 嘉兴
+		}
+		victory_points = {
+			19601 5 # 钱塘
+		}
+		victory_points = {
+			10101 3 # 湖州
+		}
+	}
+}

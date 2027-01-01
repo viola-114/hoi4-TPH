@@ -1,0 +1,91 @@
+##reload posteffectvolumes
+#PostEffectVolumes.Enabled
+#PostEffectVolumes.Draw
+
+# 1. 定义你的泛黄滤镜
+posteffect_values = {
+	name = standard	
+	
+	# 这里指向你刚才做好的图片，注意路径和后缀
+	lut = "gfx/world/yellow.tga"
+	
+	BLOOM_WIDTH = 1.5
+	BLOOM_SCALE = 0.0        # 彻底关掉泛光，防止出现之前那种白点
+	BRIGHT_THRESHOLD = 100.0 # 极高阈值，防止过曝
+	tonemap_middlegrey = 0.55
+}
+
+# 2. 白天滤镜
+posteffect_values = {
+	name = default
+	inherit = standard
+	lut = "gfx/world/yellow.tga"
+}
+
+# 3. 黑夜滤镜（如果你希望晚上也泛黄，就填这个；如果希望晚上正常，就改回原版的 colorcorrection_farrange_night.tga）
+posteffect_values = {
+	name = default_night
+	inherit = standard
+	lut = "gfx/world/yellow.tga"
+}
+
+# 4. 拉远视角滤镜
+posteffect_values = {
+	name = max_distance
+	inherit = standard
+	lut = "gfx/world/yellow.tga"
+}
+
+posteffect_values = {
+	name = max_distance_night
+	inherit = standard
+	lut = "gfx/world/yellow.tga"
+}
+
+# 5. 中等距离滤镜
+posteffect_values = {
+	name = mid_distance
+	inherit = standard
+	lut = "gfx/world/yellow.tga"
+}
+
+posteffect_values = {
+	name = mid_distance_night
+	inherit = standard
+	lut = "gfx/world/yellow.tga"
+}
+
+
+################################# 
+############ VOLUMES ############ 
+#################################
+
+posteffect_volumes = {
+
+	# 最高缩放（看全球）
+	posteffect_height_volume = {
+		name = "Base Highest"
+		posteffect_values_day = max_distance
+		posteffect_values_night = max_distance_night
+		height = 1600
+		fade_distance = 200
+	}
+	
+	# 中等缩放（看大洲）
+	posteffect_height_volume = {
+		name = "Base Medium"
+		posteffect_values_day = mid_distance
+		posteffect_values_night = mid_distance_night
+		height = 900
+		fade_distance = 200
+	}
+	
+	# 近距离缩放（看国家/省份）
+	posteffect_height_volume = {
+		name = "Base"
+		posteffect_values_day = default
+		posteffect_values_night = default_night
+		height = 0
+		fade_distance = 0
+	}
+}

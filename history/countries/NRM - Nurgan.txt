@@ -1,0 +1,8 @@
+capital = 1035
+
+set_variable = {
+	nehc = 0
+	bwld = 0
+}
+#set_oob = NRM_1936
+set_oob = ZHAZHASHI_1145

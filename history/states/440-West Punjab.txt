@@ -1,0 +1,31 @@
+state={
+	id=440
+	name="STATE_440"
+	provinces={
+		1107 1910 4979 7903 8022 8106 9084 10139 10173 10887 10905 12754 14262 16005 16014 16023 16027 16028 16029 16030 16031 16032 18830 18880 18887 18899 18910 18925 18928 18941 18946 18989 18993 18998 18881 19010 16013 19012 16011 18876 16010 18851
+	}
+	history={
+		owner =  RAJ
+		add_core_of =  RAJ
+		add_core_of =  RAJ
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+		victory_points = { 	10772 15 }
+		victory_points = { 	10898 1 }
+		victory_points = { 10173 3 }
+		victory_points = {
+			1910 1
+		}
+		victory_points = {
+			12754 1
+		}
+
+	}
+	state_category = town
+	manpower=16024000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.500
+}

@@ -1,0 +1,25 @@
+state = {
+	id = 613
+	name = "STATE_613"
+
+	provinces = {
+		19593 19490 19520 4939 3745 16800 9071 8081 15190 1985 5025 16840 18003 3742 14445
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			5025 3 # 平凉
+		}
+		victory_points = {
+			19490 2 # 庆阳
+		}
+	}
+}

@@ -1,0 +1,46 @@
+guiTypes = {
+    extendedScrollbarType = {
+        name = "tph_bottom_horizontal_slider_2"
+        position = { x = 0 y = -6 }
+        size = { width = 18 height = 18 }
+        tileSize = { width = 12 height = 12 }
+        maxValue = 1
+        minValue = 0
+        stepSize = 0.01
+        startValue = 0
+        horizontal = yes
+        orientation = lower_left
+        origo = lower_left
+
+        background = {
+            name = "Background"
+            quadTextureSprite = "GFX_tph_scroll_track_horisontal_2"
+            position = { x = -2 y = 2 }
+        }
+
+        slider = {
+            name = "Slider"
+            quadTextureSprite = "GFX_tph_scroll_drager_2"
+            position = { x = 0 y = 0 }
+        }
+
+        track = {
+            name = "Track"
+            quadTextureSprite = "GFX_tph_scroll_track_horisontal_2"
+            position = { x = 0 y = 3 }
+            alwaystransparent = yes
+        }
+
+        decreaseButton = {
+            name = "Decrease"
+            quadTextureSprite = "GFX_tph_scroll_left_2"
+            position = { x = 3 y = 1 }
+        }
+
+        increaseButton = {
+            name = "Increase"
+            quadTextureSprite = "GFX_tph_scroll_right_2"
+            position = { x = -19 y = -17 }
+        }
+    }
+}

@@ -1,0 +1,26 @@
+state = {
+	id = 782
+	name = "STATE_782" # Tombouctou
+	manpower = 79243
+	
+	state_category = wasteland
+	impassable = yes
+	force_link_ownership_to = 898 # Gao
+
+	history = {
+
+		owner =  ALT
+		add_core_of =  ALT
+
+		buildings = {
+			infrastructure = 0
+		}
+
+	}
+
+	provinces = {
+		2068 10725 10838 10868 14214 14244 14250 14255 14267 14283 14291 14319 14329 1897 14287 14432 14249 
+	}
+
+	local_supplies = 0.0 
+}

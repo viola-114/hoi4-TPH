@@ -1,0 +1,20 @@
+state = {
+	id = 1172
+	name = "STATE_1172"
+
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = POL
+		add_core_of = SWO
+
+		victory_points = {
+			442 3 
+		}
+	}
+	provinces = { 15811 466 3434 536 6522 15812 11413 15840 11398 417 3410 442 15816 6499 15814 15815 }
+}

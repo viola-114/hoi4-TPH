@@ -1,0 +1,188 @@
+spriteTypes = {
+
+	# ===== 银河背景 =====
+	spriteType = {
+		name = "GFX_solar_probe_bg"
+		texturefile = "gfx/interface/solar/probe_bg.dds"
+	}
+
+	# ===== 半透明标签底（Pillow 生成，168x44 贴图按 84x22 显示）=====
+	spriteType = {
+		name = "GFX_solar_label"
+		texturefile = "gfx/interface/solar/label_bg.png"
+	}
+
+	# ===== 顶栏入口图标 =====
+	spriteType = {
+		name = "GFX_solar_probe_icon"
+		texturefile = "gfx/interface/solar/probe_icon.dds"
+	}
+
+	# ===== 太阳（程序化 shader）=====
+	spriteType = {
+		name = "GFX_solar_sun"
+		texturefile = "gfx/interface/solar/tex_earth_map.png"
+		effectFile = "gfx/FX/solar_sun.shader"
+	}
+
+	# ===== mercury =====
+	spriteType = {
+		name = "GFX_solar_mercury"
+		texturefile = "gfx/interface/solar/tex_mercury_map.png"
+		effectFile = "gfx/FX/solar_p_mercury.shader"
+	}
+
+	# ===== venus =====
+	spriteType = {
+		name = "GFX_solar_venus"
+		texturefile = "gfx/interface/solar/tex_venus_map.png"
+		effectFile = "gfx/FX/solar_p_venus.shader"
+	}
+
+	# ===== earth =====
+	spriteType = {
+		name = "GFX_solar_earth"
+		texturefile = "gfx/interface/solar/tex_earth_map.png"
+		effectFile = "gfx/FX/solar_p_earth.shader"
+	}
+
+	# ===== mars =====
+	spriteType = {
+		name = "GFX_solar_mars"
+		texturefile = "gfx/interface/solar/tex_mars_map.png"
+		effectFile = "gfx/FX/solar_p_mars.shader"
+	}
+
+	# ===== jupiter =====
+	spriteType = {
+		name = "GFX_solar_jupiter"
+		texturefile = "gfx/interface/solar/tex_jupiter_map.png"
+		effectFile = "gfx/FX/solar_p_jupiter.shader"
+	}
+
+	# ===== saturn =====
+	spriteType = {
+		name = "GFX_solar_saturn"
+		texturefile = "gfx/interface/solar/tex_saturn_map.png"
+		effectFile = "gfx/FX/solar_p_saturn.shader"
+	}
+
+	# ===== uranus =====
+	spriteType = {
+		name = "GFX_solar_uranus"
+		texturefile = "gfx/interface/solar/tex_uranus_map.png"
+		effectFile = "gfx/FX/solar_p_uranus.shader"
+	}
+
+	# ===== neptune =====
+	spriteType = {
+		name = "GFX_solar_neptune"
+		texturefile = "gfx/interface/solar/tex_neptune_map.png"
+		effectFile = "gfx/FX/solar_p_neptune.shader"
+	}
+
+	# ===== 土星环 =====
+	spriteType = {
+		name = "GFX_solar_saturn_ring"
+		texturefile = "gfx/interface/solar/tex_saturn_ring.dds"
+	}
+
+
+
+
+	spriteType = {
+		name = "GFX_solar_orbits_fg"
+		texturefile = "gfx/interface/solar/probe_orbits_fg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_solar_fix_mercury_s20"
+		texturefile = "gfx/interface/solar/ball/mercury_s20.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_venus_s20"
+		texturefile = "gfx/interface/solar/ball/venus_s20.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_earth_s20"
+		texturefile = "gfx/interface/solar/ball/earth_s20.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_mars_s20"
+		texturefile = "gfx/interface/solar/ball/mars_s20.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_jupiter_s48"
+		texturefile = "gfx/interface/solar/ball/jupiter_s48.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_saturn_s43"
+		texturefile = "gfx/interface/solar/ball/saturn_s43.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_uranus_s23"
+		texturefile = "gfx/interface/solar/ball/uranus_s23.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_neptune_s20"
+		texturefile = "gfx/interface/solar/ball/neptune_s20.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_earth_detail"
+		texturefile = "gfx/interface/solar/ball/earth_detail.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_mars_detail"
+		texturefile = "gfx/interface/solar/ball/mars_detail.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_jupiter_detail"
+		texturefile = "gfx/interface/solar/ball/jupiter_detail.png"
+	}
+	spriteType = {
+		name = "GFX_solar_fix_saturn_detail"
+		texturefile = "gfx/interface/solar/ball/saturn_detail.png"
+	}
+
+
+	spriteType = {
+		name = "GFX_solar_shade_mercury"
+		texturefile = "gfx/interface/solar/tex_mercury_map.png"
+		effectFile = "gfx/FX/solar_p_mercury.shader"
+	}
+	spriteType = {
+		name = "GFX_solar_shade_venus"
+		texturefile = "gfx/interface/solar/tex_venus_map.png"
+		effectFile = "gfx/FX/solar_p_venus.shader"
+	}
+	spriteType = {
+		name = "GFX_solar_shade_earth"
+		texturefile = "gfx/interface/solar/tex_earth_map.png"
+		effectFile = "gfx/FX/solar_p_earth.shader"
+	}
+	spriteType = {
+		name = "GFX_solar_shade_mars"
+		texturefile = "gfx/interface/solar/tex_mars_map.png"
+		effectFile = "gfx/FX/solar_p_mars.shader"
+	}
+	spriteType = {
+		name = "GFX_solar_shade_jupiter"
+		texturefile = "gfx/interface/solar/tex_jupiter_map.png"
+		effectFile = "gfx/FX/solar_p_jupiter.shader"
+	}
+	spriteType = {
+		name = "GFX_solar_shade_saturn"
+		texturefile = "gfx/interface/solar/tex_saturn_map.png"
+		effectFile = "gfx/FX/solar_p_saturn.shader"
+	}
+	spriteType = {
+		name = "GFX_solar_shade_uranus"
+		texturefile = "gfx/interface/solar/tex_uranus_map.png"
+		effectFile = "gfx/FX/solar_p_uranus.shader"
+	}
+	spriteType = {
+		name = "GFX_solar_shade_neptune"
+		texturefile = "gfx/interface/solar/tex_neptune_map.png"
+		effectFile = "gfx/FX/solar_p_neptune.shader"
+	}
+}

@@ -1,0 +1,180 @@
+focus_tree = {
+	id = default_focustree_A
+	reset_on_civilwar = no
+	default = yes
+	continuous_focus_position = {
+		x = 1200
+		y = 9178
+	}
+	country = {
+		factor = 1
+	}
+	focus = {
+		id = defau_0
+		icon = GFX_focus_MYGO
+		x = 10
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = defau_2
+		icon = GFX_focus_MYGO
+		x = 8
+		y = 2
+		cost = 7
+		prerequisite = {
+			focus = defau_0
+		}
+		mutually_exclusive = {
+			focus = defau_1
+		}
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = defau_1
+		icon = GFX_focus_MYGO
+		x = 12
+		y = 2
+		cost = 7
+		prerequisite = {
+			focus = defau_0
+		}
+		mutually_exclusive = {
+			focus = defau_2
+		}
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = defau_3
+		icon = GFX_focus_MYGO
+		x = 10
+		y = 3
+		prerequisite = {
+			focus = defau_1
+			focus = defau_2
+		}
+	}
+	focus = {
+		id = defau_4
+		icon = GFX_focus_MYGO
+		x = 6
+		y = 5
+		prerequisite = {
+	
+			focus = defau_2
+		}
+	}
+	focus = {
+		id = defau_5
+		icon = GFX_focus_MYGO
+		x = 14
+		y = 5
+		prerequisite = {
+	
+			focus = defau_1
+		}
+	}
+	focus = {
+		id = defau_6
+		icon = GFX_focus_MYGO
+		x = 8
+		y = 4
+		prerequisite = {
+	
+			focus = defau_3
+		}
+	}
+	focus = {
+		id = defau_7
+		icon = GFX_focus_MYGO
+		x = 12
+		y = 4
+		prerequisite = {
+			focus = defau_3
+		}
+	}
+	focus = {
+		id = defau_8
+		icon = GFX_focus_MYGO
+		x = 12
+		y = 7
+		prerequisite = {
+			focus = defau_7
+		}
+	}
+	focus = {
+		id = defau_9
+		icon = GFX_focus_MYGO
+		x = 8
+		y = 7
+		prerequisite = {
+			focus = defau_6
+		}
+	}
+	focus = {
+		id = defau_10
+		icon = GFX_focus_MYGO
+		x = 6
+		y = 7
+		prerequisite = {
+			focus = defau_4
+		}
+	}
+	focus = {
+		id = defau_11
+		icon = GFX_focus_MYGO
+		x = 14
+		y = 7
+		prerequisite = {
+			focus = defau_5
+		}
+	}
+	focus = {
+		id = defaul_1
+		icon = GFX_focus_MYGO
+		x = 10
+		y = 8
+		prerequisite = {
+			focus = defau_10
+			focus = defau_11
+		}
+		mutually_exclusive = {
+			focus = defaul_3
+			focus = defaul_2
+		}
+	}
+	focus = {
+		id = defaul_2
+		icon = GFX_focus_MYGO
+		x = 12
+		y = 8
+		prerequisite = {
+			focus = defau_11
+		}
+		mutually_exclusive = {
+			focus = defaul_1
+			focus = defaul_3
+		}
+	}
+	focus = {
+		id = defaul_3
+		icon = GFX_focus_MYGO
+		x = 8
+		y = 8
+		prerequisite = {
+			focus = defau_10
+		}
+		mutually_exclusive = {
+			focus = defaul_1
+			focus = defaul_2
+		}
+	}
+}
+	

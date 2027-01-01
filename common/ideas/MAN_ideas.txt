@@ -1,0 +1,32 @@
+ideas = {
+    country = {
+		MAN_ARMY_GOD = { #军队修正
+			#picture = gunmu
+			modifier = {
+				command_power_gain_mult = 0.25
+				max_command_power_mult = 0.15
+				training_time_army_factor = -0.3
+				attrition = -0.35
+				no_supply_grace = 91
+				supply_consumption_factor = -0.1
+				out_of_supply_factor = -0.75
+				supply_node_range = 0.2
+				army_org_factor = 1.5
+				army_morale_factor = 2.5
+				org_loss_when_moving = -0.8
+				org_loss_at_low_org_factor = -0.95
+				land_reinforce_rate = 0.3
+				coordination_bonus = 0.05
+				army_infantry_attack_factor = 0.5
+				army_attack_factor = 0.2
+				army_defence_factor = 0.5
+				breakthrough_factor = 2
+				land_night_attack = 0.25
+				max_planning = 0.15
+				max_planning_factor = 0.35
+				planning_speed = 0.75
+				army_speed_factor = 7.8
+			}
+		}
+	}
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 600
+	name = "STATE_600"
+
+	provinces = {
+		8095 19516 1474 9939 19592 19612 7577 7521 7549 19546 19573 19510 4532 19527
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			7521 2 # 黎平
+		}
+		victory_points = {
+			19516 2 # 铜仁
+		}
+		victory_points = {
+			19592 2 # 思南
+		}
+	}
+}

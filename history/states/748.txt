@@ -1,0 +1,31 @@
+state = {
+	id = 748
+	name = "STATE_748"
+
+	provinces = {
+		19817 10079 19899 9937 4079 10064 12036 7094 1146 4148 1161 1001 19882 19839 19889 10040 11973 19859 7025 10008 9995 17141
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			11973 5 # 徐州
+		}
+		victory_points = {
+			19882 3 # 钟离
+		}
+		victory_points = {
+			9937 2 # 颍州
+		}
+		victory_points = {
+			10040 2 # 宿州
+		}
+	}
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 747
+	name = "STATE_747"
+
+	provinces = {
+		10017 1083 12061 11994 7222 19866 4203 9959 19821 7035 19920
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			1083 3 # 安庆
+		}
+		victory_points = {
+			7222 3 # 庐州
+		}
+		victory_points = {
+			11994 1 # 和州
+		}
+	}
+}

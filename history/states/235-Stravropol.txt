@@ -1,0 +1,29 @@
+
+state={
+	id=235
+	name="STATE_235"
+	manpower = 1316516
+	
+	state_category = rural
+	resources={
+		chromium=14 # was: 20
+	}
+
+	history={
+		owner =  ANR
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+		}
+		victory_points = {
+			11696 3
+		}
+		add_core_of = ANR
+	}
+
+	provinces={
+		731 748 3748 6702 6718 6733 6750 6753 9707 11661 11678 11690 11694 11696 15137 
+	}
+
+	local_supplies=0.0 
+}

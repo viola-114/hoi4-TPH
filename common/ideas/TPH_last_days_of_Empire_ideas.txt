@@ -1,0 +1,86 @@
+ideas = { country = { AUS_Pacify = {
+	modifier = { war_support_factor = 0.15 army_org_factor = 0.05 army_core_attack_factor = 0.15 army_core_defence_factor = 0.15 }
+}
+	AUS_Oldnation_Newsystem = {
+		modifier = { production_speed_buildings_factor = 0.1 production_factory_max_efficiency_factor = 0.1 production_factory_efficiency_gain_factor = -0.05 }
+	}
+	AUS_Discontented_nobles = {
+		modifier = { consumer_goods_factor = 0.5 }
+	}
+	AUS_border_war = {
+		modifier = { monthly_population = -0.05 stability_weekly = -0.002 }
+	}
+	ENG_Ming_Governor = {
+		modifier = { stability_factor = -0.1 war_support_factor = -0.1 political_power_factor = -0.2 }
+	}
+	ENG_Personal_rule = {
+		modifier = { stability_factor = -0.25 war_support_factor = -0.5 production_speed_buildings_factor = -0.25 stability_weekly = -0.005 }
+	}
+	Movement_of_enclosures = {
+		modifier = { stability_factor = -0.1 production_speed_buildings_factor = 0.1 stability_weekly = -0.005 }
+	}
+	Emerging_industry = {
+		modifier = { production_speed_buildings_factor = -0.25 production_factory_max_efficiency_factor = -0.25 production_factory_efficiency_gain_factor = -0.25 }
+	}
+	Fortress_Catholic_church = {
+		modifier = { political_power_factor = 0.05 }
+	}
+	Member_Imperial_circle = {
+		modifier = { industrial_capacity_factory = -0.2 political_power_factor = -0.2 stability_factor = 0.2 production_speed_buildings_factor = 0.2 }
+	}
+	Convenantal_revolution = {
+		modifier = { army_core_defence_factor = 0.25 war_support_factor = 0.5 }
+	}
+	Bound_emerald_land = {
+		modifier = { stability_factor = -0.2 war_support_factor = -0.2 }
+	}
+	Comprehensive_rectification = {
+		modifier = { stability_weekly = 0.005 }
+	}
+	agricultural_society = {
+		modifier = { production_speed_buildings_factor = -0.5 consumer_goods_factor = 0.5 }
+	}
+	bishop_chancellor = {
+		modifier = { stability_factor = 0.1 political_power_factor = 0.1 }
+	}
+	Pain_of_FRASPR_war = {
+		modifier = { stability_factor = -0.1 war_support_factor = -0.25 consumer_goods_factor = 0.25 production_speed_buildings_factor = -0.2 conscription_factor = -0.1 }
+	}
+	Kingdom_chess = {
+		modifier = { stability_factor = -0.1 }
+	}
+	Chaotic_socio_economy = {
+		modifier = { production_speed_buildings_factor = -0.25 consumer_goods_factor = 0.1 production_factory_max_efficiency_factor = -0.15 production_factory_efficiency_gain_factor = -0.15 research_speed_factor = -0.15 }
+	}
+	farmers_dissatisfaction = {
+		modifier = { stability_weekly = -0.005 war_support_factor = -0.1 conscription_factor = -0.25 }
+	}
+	Franch_armed_forces = {
+		modifier = { }
+	}
+	MIN_idea_lasting_natural_calamity = {
+		modifier = { stability_factor = -0.25 consumer_goods_factor = 1 production_speed_buildings_factor = -0.75 }
+		picture = ""
+	}
+	MIN_idea_factional_strife = {
+		modifier = { political_power_factor = -0.25 }
+		picture = "MIN_offical_power"
+	}
+	MIN_idea_exhausted_people = {
+		modifier = { stability_weekly = -0.005 war_support_factor = -0.2 production_factory_efficiency_gain_factor = -0.25 production_factory_max_efficiency_factor = -0.25 }
+		picture = "MIN_PEOPLE_POOR"
+	}
+	MIN_idea_exhaustion_troops = {
+		modifier = { 
+            conscription_factor = -0.8
+            training_time_army_factor = 0.5
+            custom_modifier_tooltip = MIN_idea_exhaustion_troops_tt 
+        }
+		rule = { can_send_volunteers = no }
+		on_add = { country_lock_all_division_template = yes }
+		picture = "MIN_MILITART_CORRUPTION"
+	}
+	MIN_idea_sino_barbarian_discourse = {
+		modifier = { stability_factor = -0.1 non_core_manpower = -0.5 }
+	}
+} }

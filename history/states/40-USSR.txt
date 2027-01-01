@@ -1,0 +1,35 @@
+
+state={
+	id=40
+	name="STATE_40" # Barnaul
+	manpower = 2107451
+	
+	state_category = large_town
+
+	history={
+		owner =  MSI
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+		add_core_of =  WSI
+		add_core_of =  WSI  #Could be a claim too
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 2
+			}
+		}
+		victory_points = {
+			1794 1
+		}
+		victory_points = {
+			12594 2 # Seipalatinsk
+		}
+	}
+
+	provinces={
+		1297 1794 1797 7680 10537 10546 11410 12515 12613 12594 7890 
+	}
+
+	local_supplies=5.0 
+}

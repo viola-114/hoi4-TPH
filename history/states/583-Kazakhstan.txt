@@ -1,0 +1,23 @@
+state={
+	id=583
+	name="STATE_583"
+
+	history={
+		owner =  MSI
+		add_core_of =  WSI
+		buildings = {
+			infrastructure = 2
+
+		}
+		add_core_of =  WSI
+	}
+
+	provinces={
+		1303 1363 4337 4369 7357 10140 10168 10284 12115 12143 12170 12185 12257
+	}
+	manpower=315450
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=0.0 
+}

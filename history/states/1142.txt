@@ -1,0 +1,36 @@
+state = {
+	id = 1142
+	name = "STATE_1142"
+
+	provinces = {
+		19633 19687 19773 4196 10069 4099 1094 19715 4070 10012 11961 10042 19669
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+
+		buildings = {
+			4196 = {
+				naval_base = 3
+				coastal_bunker = 1
+				bunker = 1
+			}
+		}
+	
+		victory_points = {
+			4196 5 # 闽县
+		}
+		victory_points = {
+			10042 3 # 建宁
+		}
+		victory_points = {
+			10069 2 # 福宁
+		}
+	}
+}

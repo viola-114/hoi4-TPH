@@ -1,0 +1,30 @@
+state = {
+	id = 1167
+	name = "STATE_1167"
+
+	manpower = 1
+	state_category = metropolis
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = HAS
+		add_core_of = SWO
+
+		victory_points = {
+			6469 10 # Essen
+		}
+		victory_points = {
+			495 5 # Dortmund
+		}
+		1939.1.1 = {
+			buildings = {
+				3444 = {
+					bunker = 2
+				}
+			}
+		}
+	}
+	provinces = { 6469 529 9482 6570 9547 3398 495 6622 18143 3512 3444 }
+}

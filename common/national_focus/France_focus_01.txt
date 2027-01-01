@@ -1,0 +1,269 @@
+focus_tree = {
+    id = France_focus_01
+    country = {
+	factor = 0
+	modifier = {
+		add = 10000
+		tag = FRA
+	}
+    }
+    default = no
+    focus = {
+        id = paris_at_dusk
+        x = 2
+        y = 1
+        cost = 1
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        icon = GFX_focus_MYGO # 巴黎暮色
+		completion_reward = {
+			country_event = { id = FRA_0.1 }
+		}
+	}
+	focus = {
+		id = restore_the_royal_treasury
+		x = -2
+		y = 2
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 重建王室财政
+		prerequisite = {
+			focus = paris_at_dusk
+		}
+	}
+	focus = {
+		id = study_the_lessons_of_the_spanish_war
+		x = 7
+		y = 2
+		cost = 2
+		cancel_if_invalid = no
+		continue_if_invalid = yes
+		icon = GFX_focus_MYGO # 审视西班牙战争的教训
+		prerequisite = {
+			focus = paris_at_dusk
+		}
+	}
+	focus = {
+		id = reaffirm_bourbon_authority
+		x = 1
+		y = 3
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 重申波旁王朝权威
+		prerequisite = {
+			focus = restore_the_royal_treasury
+		}
+	}
+	focus = {
+		id = trust_richelieu
+		x = -1
+		y = 4
+		cost = 1
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 信任黎塞留
+		mutually_exclusive = {
+			focus = trust_the_traditionalists
+		}
+		prerequisite = {
+			focus = reaffirm_bourbon_authority
+		}
+	}
+	focus = {
+		id = trust_the_traditionalists
+		x = 3
+		y = 4
+		cost = 1
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 信任传统派
+		mutually_exclusive = {
+			focus = trust_richelieu
+		}
+		prerequisite = {
+			focus = reaffirm_bourbon_authority
+		}
+	}
+	focus = {
+		id = restore_royal_credit
+		x = -5
+		y = 3
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 恢复王室信用
+		prerequisite = {
+			focus = restore_the_royal_treasury
+		}
+	}
+	focus = {
+		id = consolidate_the_royal_court
+		x = 1
+		y = 5
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 巩固王室宫廷
+		prerequisite = {
+			focus = trust_richelieu
+		}
+		prerequisite = {
+			focus = trust_the_traditionalists
+		}
+	}
+	focus = {
+		id = exploit_religious_connections
+		x = -2
+		y = 5
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 利用宗教关系
+		prerequisite = {
+			focus = trust_richelieu
+		}
+	}
+	focus = {
+		id = the_european_nobility
+		x = 4
+		y = 5
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 欧罗巴贵族圈
+		prerequisite = {
+			focus = trust_the_traditionalists
+		}
+	}
+	focus = {
+		id = unis_comme_un_seul_homme
+		x = 1
+		y = 6
+		cost = 1
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 团结一心
+		prerequisite = {
+			focus = consolidate_the_royal_court
+		}
+	}
+	focus = {
+		id = revive_french_industry
+		x = -6
+		y = 4
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 振兴法国工业
+		prerequisite = {
+			focus = restore_royal_credit
+		}
+	}
+	focus = {
+		id = restore_overseas_trade
+		x = -4
+		y = 4
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 恢复海外贸易
+		prerequisite = {
+			focus = restore_royal_credit
+		}
+	}
+	focus = {
+		id = implement_land_reform
+		x = -6
+		y = 5
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 实施土地改革
+		prerequisite = {
+			focus = revive_french_industry
+		}
+	}
+	focus = {
+		id = stabilize_market_confidence
+		x = -4
+		y = 5
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 稳定市场信心
+		prerequisite = {
+			focus = restore_overseas_trade
+		}
+	}
+	focus = {
+		id = tout_est_pret
+		x = -5
+		y = 6
+		cost = 1
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 万事俱备
+		prerequisite = {
+			focus = stabilize_market_confidence
+		}
+		prerequisite = {
+			focus = implement_land_reform
+		}
+	}
+	focus = {
+		id = reorganize_the_officer_corps
+		x = 7
+		y = 4
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 整顿军官体系
+		prerequisite = {
+			focus = study_the_lessons_of_the_spanish_war
+		}
+	}
+	focus = {
+		id = impatients_de_passer_a_l_action
+		x = 7
+		y = 6
+		cost = 1
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 跃跃欲试
+		prerequisite = {
+			focus = reorganize_the_officer_corps
+		}
+	}
+	focus = {
+		id = mobilize_the_nation
+		x = 1
+		y = 7
+		cost = 2
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 动员国民
+		prerequisite = {
+			focus = unis_comme_un_seul_homme
+		}
+		prerequisite = {
+			focus = tout_est_pret
+		}
+		prerequisite = {
+			focus = impatients_de_passer_a_l_action
+		}
+	}
+	focus = {
+		id = en_avant
+		x = 1
+		y = 8
+		cost = 1
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		icon = GFX_focus_MYGO # 前进！
+		prerequisite = {
+			focus = mobilize_the_nation
+		}
+	}
+}

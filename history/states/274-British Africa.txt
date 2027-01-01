@@ -1,0 +1,33 @@
+state = {
+	id = 274
+	name = "STATE_274"
+	state_category = rural
+	manpower = 3163600
+
+	resources = {
+		steel = 8 
+		tungsten = 8 
+		chromium = 4
+	} #Maganese
+
+	history = {
+
+		owner =  ASD
+		add_core_of =  SHD
+
+
+
+		buildings = {
+			infrastructure = 2
+		}
+
+		add_core_of = ASD
+	}
+
+	provinces = {
+		13136 13414 14025 14034 14242 15282 15284 15285 15417 15418 15419 15420 15421 15422 14426 15286 
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0 
+}

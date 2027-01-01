@@ -1,0 +1,31 @@
+state = {
+	id = 1151
+	name = "STATE_1151"
+
+	provinces = {
+		19581 12344 1519 16780 19635 19743 14022 4074 12300 19767 10367 15183 12078 1203 4469 1438 1027 10053 4208
+	}
+	manpower = 1
+	state_category = large_city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			1519 10 # 太原
+		}
+		victory_points = {
+			1438 2 # 雁门关
+		}
+		victory_points = {
+			4469 2 # 代州
+		}
+		victory_points = {
+			12078 2 # 娘子关
+		}
+	}
+}

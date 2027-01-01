@@ -1,0 +1,44 @@
+
+state = {
+	id = 158
+	name = "STATE_158"
+	manpower = 4765476
+	
+	state_category = metropolis
+	resources = {
+		steel = 24 # was: 40
+		aluminium = 16 # was: 28
+		chromium = 2 # was: 4
+		tungsten = 1 # was: 2
+		coal = 1 # initial distribution
+	}
+
+	history = {
+		owner =  MLN
+		
+		
+		victory_points = { #Milano
+			3780 15 
+		}
+		buildings = {
+			infrastructure = 4 #was: 7
+			arms_factory = 7
+			industrial_complex = 1
+			air_base = 8
+		}
+		add_core_of =  MLN
+		add_core_of =  MLN
+		1939.1.1 = {
+			buildings = {
+				arms_factory = 10
+				industrial_complex = 2
+			}
+		}
+	}
+
+	provinces = {
+		771 776 3780 3782 9741 11570 11726 14641 14642
+	}
+
+	local_supplies = 0.0 
+}

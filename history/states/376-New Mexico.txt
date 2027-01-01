@@ -1,0 +1,37 @@
+
+state={
+	id=376
+	name="STATE_376"
+	manpower = 423316
+	
+	state_category = rural
+	
+	resources={
+		oil=8 # was: 20 #2025-12-12: was: 14
+		aluminium=30 # was: 52
+		coal = 5 # initial distribution = with infra 8.4 / 1280 total
+	}
+
+
+	history={
+		owner =  NUM
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = {
+			8097 10
+		}
+		victory_points = {
+			4975 1
+		}
+		add_core_of = NUM
+	}
+
+	provinces={
+		 3867 3883 8070 10867 12720 12791 1998 3875 3972 9773 12301 12848 12893 2055 9908 12624 4919 10702 7762 8097 10740 1954 10894 5038 4955 4975 12684 2102 10642 12627 1738 4586
+	}
+	
+
+	local_supplies=0.0 
+}

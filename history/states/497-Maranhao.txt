@@ -1,0 +1,35 @@
+
+state = {
+	id = 497
+	name = "STATE_497"
+	manpower = 575050 # was 2950100, then 1150100
+	
+	state_category = pastoral # Was rural
+	
+	resources = {
+		rubber = 13 # was: 30, then 23
+	}
+
+	history = {
+
+		owner =  ELD
+		
+
+		buildings = {
+			infrastructure = 1
+			#industrial_complex = 1 Should probably not have this factory
+			air_base = 1
+		}
+
+
+		controller=ELD
+		add_core_of=ELD
+		victory_points={ 5220 1 }
+	}
+
+	provinces = {
+		2150 5220 12913  12947  17404  
+	}
+
+	local_supplies = 0.0 
+}

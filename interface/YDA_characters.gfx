@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_YDA_keerdisi
+		texturefile = "gfx/leaders/YDA/portrait_YDA_keerdisi.png"
+    }
+}

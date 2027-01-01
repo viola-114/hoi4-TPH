@@ -1,0 +1,18 @@
+NRM_fp = {
+	name = "NRM_fp01"
+	desc = "NRM_fp01_desc"
+	allowed = {
+		original_tag = NRM
+	}
+	enable = {
+		has_focus_tree = Nurgan_focustree_A
+	}
+	abort = {
+		not = {
+			has_focus_tree = Nurgan_focustree_A
+		}
+	}
+	ai_national_focuses = {
+		NRM_FOCUS_REVOLUTION
+	}
+}

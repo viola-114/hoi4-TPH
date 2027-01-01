@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_AMZ_pisaluo
+		texturefile = "gfx/leaders/AMZ/portrait_AMZ_pisaluo.png"
+	}
+}

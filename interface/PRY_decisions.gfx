@@ -1,0 +1,11 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_decision_pry_yin"
+        texturefile = "gfx/interface/PRY/decisions/decision_pry_yin.dds"
+    }
+    spriteType = {
+        name = "GFX_active_button"
+        texturefile = "gfx/interface/PRY/decisions/active_button.dds"
+        legacy_lazy_load = no
+    }
+}

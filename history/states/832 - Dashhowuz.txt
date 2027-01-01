@@ -1,0 +1,29 @@
+state = {
+	id = 832
+	name = "STATE_832"
+
+	history = {
+	
+		owner =  PER
+		
+		
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+
+		}
+		
+
+		add_core_of =  PER
+	}
+
+	provinces = {
+		7618 10414 7491 18679 7924 10742 18626 4549 14759 4482 10357 7560 4958 18682 18790 18681 5003 18632 12233 
+	}
+	manpower = 133065
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+
+	local_supplies = 4.0 
+	
+}

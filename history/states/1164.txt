@@ -1,0 +1,25 @@
+state = {
+	id = 1164
+	name = "STATE_1164"
+
+	manpower = 1
+	state_category = town
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = VNS
+		add_core_of = SWO
+
+		victory_points = { #Venezia
+			11584 10 
+		}
+		buildings = {
+			11584 = {
+				naval_base = 6
+			}
+		}
+	}
+	provinces = { 14647 11584 628 3657 9613 14648 656 6656 }
+}

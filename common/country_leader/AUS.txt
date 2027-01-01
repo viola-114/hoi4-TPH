@@ -1,0 +1,13 @@
+leader_traits = {
+    Great_legislator = {
+
+        war_support_factor = -0.1
+        stability_factor = -0.1
+        political_power_factor = +0.3
+    }
+    The_imperator = {
+
+        stability_factor = 0.05
+        political_power_factor = 0.1
+    }
+}

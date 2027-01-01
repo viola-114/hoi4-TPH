@@ -1,0 +1,25 @@
+state = {
+	id = 728
+	name = "STATE_728"
+
+	provinces = {
+		7540 10434 12426 19471 10446 19824 4158 7568 19881 19870 12012 19820 7459 4519 4547 19753
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			19820 3 # 南阳
+		}
+		victory_points = {
+			19824 3 # 汝宁
+		}
+	}
+}

@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_QUE_taka
+		texturefile = "gfx/leaders/QUE/portrait_QUE_taka.png"
+	}
+}

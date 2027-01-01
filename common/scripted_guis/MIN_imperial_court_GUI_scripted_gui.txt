@@ -1,0 +1,125 @@
+scripted_gui = {
+	MIN_imperial_court_GUI_scripted_gui = {
+		context_type = player_context
+		window_name = "MIN_imperial_court_GUI"
+		visible = { has_country_flag = yiyisihehe }
+
+		triggers = {
+			MIN_court_options_container_1_visible = {
+				check_variable = { global.MIN_court_selected_faction = 1 }
+			}
+			MIN_court_options_container_2_visible = {
+				check_variable = { global.MIN_court_selected_faction = 2 }
+			}
+			MIN_court_options_container_3_visible = {
+				check_variable = { global.MIN_court_selected_faction = 3 }
+			}
+			MIN_court_options_container_4_visible = {
+				check_variable = { global.MIN_court_selected_faction = 4 }
+			}
+			MIN_court_menu_bg_1_visible = {
+				check_variable = { global.MIN_court_selected_faction = 1 }
+			}
+			MIN_court_options_title_1_visible = {
+				check_variable = { global.MIN_court_selected_faction = 1 }
+			}
+			MIN_court_menu_close_1_visible = {
+				check_variable = { global.MIN_court_selected_faction = 1 }
+			}
+			MIN_court_menu_bg_2_visible = {
+				check_variable = { global.MIN_court_selected_faction = 2 }
+			}
+			MIN_court_options_title_2_visible = {
+				check_variable = { global.MIN_court_selected_faction = 2 }
+			}
+			MIN_court_menu_close_2_visible = {
+				check_variable = { global.MIN_court_selected_faction = 2 }
+			}
+			MIN_court_menu_bg_3_visible = {
+				check_variable = { global.MIN_court_selected_faction = 3 }
+			}
+			MIN_court_options_title_3_visible = {
+				check_variable = { global.MIN_court_selected_faction = 3 }
+			}
+			MIN_court_menu_close_3_visible = {
+				check_variable = { global.MIN_court_selected_faction = 3 }
+			}
+			MIN_court_menu_bg_4_visible = {
+				check_variable = { global.MIN_court_selected_faction = 4 }
+			}
+			MIN_court_options_title_4_visible = {
+				check_variable = { global.MIN_court_selected_faction = 4 }
+			}
+			MIN_court_menu_close_4_visible = {
+				check_variable = { global.MIN_court_selected_faction = 4 }
+			}
+		}
+
+		dynamic_lists = {
+			MIN_court_options_grid_1 = {
+				array = global.MIN_court_options
+				value = v
+				index = i
+				change_scope = no
+				entry_container = "[GetMINCourtOptionEntry1]"
+			}
+			MIN_court_options_grid_2 = {
+				array = global.MIN_court_options
+				value = v
+				index = i
+				change_scope = no
+				entry_container = "[GetMINCourtOptionEntry2]"
+			}
+			MIN_court_options_grid_3 = {
+				array = global.MIN_court_options
+				value = v
+				index = i
+				change_scope = no
+				entry_container = "[GetMINCourtOptionEntry3]"
+			}
+			MIN_court_options_grid_4 = {
+				array = global.MIN_court_options
+				value = v
+				index = i
+				change_scope = no
+				entry_container = "[GetMINCourtOptionEntry4]"
+			}
+		}
+
+		effects = {
+			MIN_imperial_court_GUI_ic1_click = {
+				set_variable = { global.MIN_court_selected_faction = 1 }
+			}
+			MIN_imperial_court_GUI_ic2_click = {
+				set_variable = { global.MIN_court_selected_faction = 2 }
+			}
+			MIN_imperial_court_GUI_ic3_click = {
+				set_variable = { global.MIN_court_selected_faction = 3 }
+			}
+			MIN_imperial_court_GUI_ic4_click = {
+				set_variable = { global.MIN_court_selected_faction = 4 }
+			}
+			MIN_court_menu_close_1_click = {
+				set_variable = { global.MIN_court_selected_faction = 0 }
+			}
+			MIN_court_menu_close_2_click = {
+				set_variable = { global.MIN_court_selected_faction = 0 }
+			}
+			MIN_court_menu_close_3_click = {
+				set_variable = { global.MIN_court_selected_faction = 0 }
+			}
+			MIN_court_menu_close_4_click = {
+				set_variable = { global.MIN_court_selected_faction = 0 }
+			}
+			MIN_court_opt_1_101_click = { add_political_power = 25 }
+			MIN_court_opt_1_102_click = { add_stability = 0.02 }
+			MIN_court_opt_1_109_click = { add_political_power = 50 }
+			MIN_court_opt_2_201_click = { add_political_power = 20 }
+			MIN_court_opt_2_202_click = { add_stability = 0.02 }
+			MIN_court_opt_3_301_click = { add_political_power = 20 }
+			MIN_court_opt_3_302_click = { add_stability = 0.02 }
+			MIN_court_opt_4_401_click = { add_political_power = 30 }
+			MIN_court_opt_4_402_click = { add_stability = -0.01 }
+		}
+	}
+}

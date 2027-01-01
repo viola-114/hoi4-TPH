@@ -1,0 +1,5 @@
+capital = 671 #Hanoi
+
+
+
+set_oob = ZHAZHASHI_1145

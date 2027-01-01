@@ -1,0 +1,67 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_0721"
+		texturefile = "gfx/interface/MIN0721_LOGO_A.png"
+	}
+
+	spriteType = {
+		name = "0721"
+		texturefile = "gfx/interface/MIN0721_LOGO_A.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_generic_political_control"
+		texturefile = "gfx/interface/ideas/idea_generic_agrarian_reform.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_generic_army_communist"
+		texturefile = "gfx/interface/ideas/idea_generic_agrarian_reform.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_generic_production"
+		texturefile = "gfx/interface/ideas/idea_generic_agrarian_reform.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_generic"
+		texturefile = "gfx/event_pictures/report_event_001.dds"
+	}
+
+	spriteType = {
+		name = "GFX_news_event_generic_civil_war"
+		texturefile = "gfx/event_pictures/news_event_001.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_YIN_yinzhou_fire1"
+		texturefile = "gfx/event_pictures/report_event_001.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_YIN_yinzhou.fire1"
+		texturefile = "gfx/event_pictures/report_event_001.dds"
+	}
+	spriteType = {
+		name = "GFX_MIN_ECONOMIC_CRISIS_GUI"
+		texturefile = "gfx/interface/MIN_ECONOMIC_CRISIS_GUI.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_PRY_anasaqi"
+		texturefile = "gfx/leaders/PRY/portrait_PRY_anasaqi.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_YSA_puweibuluo"
+		texturefile = "gfx/leaders/YSA/portrait_YSA_puweibuluo.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_YIN_zhengheyuan"
+		texturefile = "gfx/leaders/YIN/portrait_YIN_zhengheyuan.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_AMZ_pisaluo"
+		texturefile = "gfx/leaders/AMZ/portrait_AMZ_pisaluo.png"
+	}
+}

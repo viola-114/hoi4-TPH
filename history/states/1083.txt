@@ -1,0 +1,28 @@
+state = {
+	id = 1083
+	name = "STATE_1083"
+
+	provinces = {
+		19525 7653 1628 3992 19480 19462 10501 12495 11988 10114 4631 19803 13141
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			3992 10 # 南昌
+		}
+		victory_points = {
+			1628 5 # 九江
+		}
+		victory_points = {
+			19462 2 # 瑞州
+		}
+	}
+}

@@ -1,0 +1,106 @@
+one_YIN = {
+
+	PRY_YIN = {
+		icon = GFX_decision_pry_yin
+		allowed = { tag = PRY }
+		fire_only_once = yes
+		available = {
+			tag = PRY
+		}
+		visible = {
+			owns_state = 378
+			owns_state = 379
+			owns_state = 380
+			owns_state = 385
+			NOT = { country_exists = YIN }
+		}
+		cost = 10
+		days_remove = 30
+		remove_effect = {
+			add_state_core = 378
+			add_state_core = 379
+			add_state_core = 380
+			add_state_core = 385
+			add_stability = 0.05
+			country_event = {
+			    id = PRY_FIRE.7
+			}
+			hidden_effect = {
+			    YIN = { remove_state_core = 378 }
+				YIN = { remove_state_core = 379 }
+				YIN = { remove_state_core = 380 }
+				YIN = { remove_state_core = 385 }
+				set_country_flag = NO_ZHENG
+			}
+		}
+		
+		ai_will_do = {
+            base = 100
+        }
+	}
+    PRY_YSA = {
+		icon = GFX_decision_pry_yin
+		allowed = { tag = PRY }
+		fire_only_once = yes
+		available = {
+			tag = PRY
+		}
+		visible = {
+			owns_state = 378
+			owns_state = 379
+			owns_state = 380
+			owns_state = 385
+			NOT = { country_exists = YSA }
+		}
+		cost = 10
+		days_remove = 30
+		remove_effect = {
+			add_state_core = 740
+			add_state_core = 473
+			add_state_core = 386
+			add_stability = 0.05
+			country_event = {
+			    id = PRY_FIRE.8
+			}
+			hidden_effect = {
+			    YSA = { remove_state_core = 740 }
+				YSA = { remove_state_core = 473 }
+				YSA = { remove_state_core = 386 }
+				set_country_flag = NO_PUWEIBULUO
+			}
+		}
+		
+		ai_will_do = {
+            base = 100
+        }
+	}
+	PRY_NEW_guo = {
+		icon = GFX_decision_pry_yin
+		allowed = { tag = PRY }
+		fire_only_once = yes
+		available = {
+			tag = PRY
+		}
+		visible = {
+            has_country_flag = NO_ZHENG
+			has_country_flag = NO_PUWEIBULUO
+		}
+		complete_effect = {
+		    country_event = {
+			    id = PRY_FIRE.9
+			}
+			set_cosmetic_tag = PRY_NEW
+			hidden_effect = {
+				set_country_flag = NEW_PRY
+				set_variable = { national_drive = 25 }
+                set_variable = { anasaqi_influence  = 46 }
+                set_variable = { puweibuluo_influence = 18 }
+                set_variable = { limazi_influence = 24 }
+                set_variable = { yangren_influence = 7 }
+			}
+		}	
+		ai_will_do = {
+            base = 100
+        }
+	}
+}

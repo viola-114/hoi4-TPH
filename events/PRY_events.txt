@@ -1,0 +1,157 @@
+add_namespace = PRY_FIRE
+
+country_event = {
+	id = PRY_FIRE.1
+	title = PRY_FIRE.1.t
+	desc = PRY_FIRE.1.d
+	picture = GFX_report_event_YIN_yinzhou.fire1
+
+	is_triggered_only = yes
+
+	option = {
+		name = PRY_FIRE.1.a
+		add_war_support = 0.05
+		add_political_power = 25
+		add_manpower = 10000 
+	}
+}
+country_event = {
+    id = PRY_FIRE.2
+    title = PRY_FIRE.2.t
+    desc = PRY_FIRE.2.d
+    picture = GFX_news_event_generic_peasant 
+    is_triggered_only = yes
+
+    option = {
+        name = PRY_FIRE.2.a
+        add_war_support = 0.02 
+    }
+}
+country_event = {
+    id = PRY_FIRE.3
+    title = PRY_FIRE.3.t
+    desc = PRY_FIRE.3.d
+    picture = GFX_news_event_generic_peasant 
+    
+    is_triggered_only = yes
+
+    option = {
+        name = PRY_FIRE.3.a
+        add_war_support = 0.02
+        add_stability = 0.01
+    }
+}
+country_event = {
+    id = PRY_FIRE.4
+    title = PRY_FIRE.4.t
+    desc = PRY_FIRE.4.d
+    picture = GFX_news_event_generic_factory 
+    
+    is_triggered_only = yes
+
+    option = {
+        name = PRY_FIRE.4.a
+        add_political_power = 10
+    }
+}
+country_event = {
+    id = PRY_FIRE.5
+    title = PRY_FIRE.5.t
+    desc = PRY_FIRE.5.d
+    picture = GFX_news_event_generic_violence
+    
+    is_triggered_only = yes
+
+    option = {
+        name = PRY_FIRE.5.a
+        add_war_support = 0.05
+        add_stability = -0.02
+        add_manpower = -6    
+    }
+}
+country_event = {
+    id = PRY_FIRE.6
+    title = PRY_FIRE.6.t
+    desc = PRY_FIRE.6.d
+    picture = GFX_news_event_generic_harvest 
+    
+    is_triggered_only = yes
+
+    option = {
+        name = PRY_FIRE.6.a
+        add_political_power = 50
+        add_stability = 0.05
+    }
+}
+country_event = {
+    id = PRY_FIRE.7
+    title = PRY_FIRE.7.t
+    desc = PRY_FIRE.7.d
+    picture = GFX_news_event_generic_harvest 
+    
+    is_triggered_only = yes
+
+    option = {
+        name = PRY_FIRE.7.a
+    }
+}
+country_event = {
+    id = PRY_FIRE.8
+    title = PRY_FIRE.8.t
+    desc = PRY_FIRE.8.d
+    picture = GFX_news_event_generic_harvest 
+    
+    is_triggered_only = yes
+
+    option = {
+        name = PRY_FIRE.8.a
+    }
+}
+country_event = {
+    id = PRY_FIRE.9
+    title = PRY_FIRE.9.t
+    desc = PRY_FIRE.9.d
+    picture = GFX_news_event_generic_harvest 
+    
+    is_triggered_only = yes
+
+    option = {
+        name = PRY_FIRE.9.a
+		hidden_effect = {
+            country_event = {
+			    id = PRY_NEW.1
+			}
+		}
+    }
+}
+add_namespace = PRY_NEW
+news_event = {
+	id = PRY_NEW.1
+	title = PRY_NEW.1.t
+	desc = PRY_NEW.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = PRY_NEW.1.a
+        trigger = { NOT = { TAG = PRY } }
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+	    name = PRY_NEW.1.b
+        trigger = { TAG = PRY }
+	    ai_chance = { base = 1 }
+	}
+}
+country_event = {
+    id = PRY_FIRE.10
+    title = PRY_FIRE.10.t
+    desc = PRY_FIRE.10.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = PRY_FIRE.10.a
+    }
+}

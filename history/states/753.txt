@@ -1,0 +1,28 @@
+state = {
+	id = 753
+	name = "STATE_753"
+
+	provinces = {
+		9984 4038 4185 19452 7054 1066 7007 19570 1110 19460 19470 1153 19454
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			1066 3 # 广信
+		}
+		victory_points = {
+			4185 3 # 饶州
+		}
+		victory_points = {
+			9984 3 # 抚州
+		}
+	}
+}

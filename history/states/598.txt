@@ -1,0 +1,33 @@
+state = {
+	id = 598
+	name = "STATE_598"
+
+	provinces = {
+		19793 4559 19080 4937 19653 8126 19068 19625 19745 19674 19042 4318 1934 4996 4425 8063 19622 19795 10863 10920 1082 19788 19655 19665 19643 12898 12789 7965 19731 7976 8531 8425
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			7965 5 # 大理
+		}
+		victory_points = {
+			8425 2 # 永昌
+		}
+		victory_points = {
+			19622 2 # 腾冲
+		}
+		victory_points = {
+			19793 2 # 丽江
+		}
+		victory_points = {
+			8126 1 # 中甸
+		}
+	}
+}

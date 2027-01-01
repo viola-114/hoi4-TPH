@@ -1,0 +1,17 @@
+state = {
+	id = 1168
+	name = "STATE_1168"
+
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = TUR
+		add_core_of = SWO
+
+	}
+	provinces = { 11858 16197 10858 16201 }
+}

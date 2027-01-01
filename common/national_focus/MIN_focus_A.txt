@@ -1,0 +1,75 @@
+focus_tree = {
+    id = MIN_focus_A
+    country = {
+        factor = 0
+        modifier = {
+            add = 9178
+            tag = MIN
+        }
+    }
+    focus = {
+        id = MIN_focus_A_1
+        icon = GFX_goal_unknown
+        x = 7
+        y = -2
+        cost = 10
+        available = { }
+        bypass = { }
+        completion_reward = { 
+            country_event = {
+                id = MING_e_a.1
+            }
+        }
+        ai_will_do = { factor = 1 }
+    }
+    focus = {
+        id = MIN_focus_A_2
+        icon = GFX_goal_unknown
+        x = 5
+        y = -1
+        prerequisite = { focus = MIN_focus_A_1 }
+        cost = 10
+        available = { }
+        bypass = { }
+        completion_reward = { country_event = { id = MING_e_a.3 } }
+        ai_will_do = { factor = 1 }
+    }
+    focus = {
+        id = MIN_focus_A_3
+        icon = GFX_goal_unknown
+        x = 7
+        y = -1
+        prerequisite = { focus = MIN_focus_A_1 }
+        cost = 10
+        available = { }
+        bypass = { }
+        completion_reward = { country_event = { id = MING_e_a.2 } }
+        ai_will_do = { factor = 1 }
+    }
+    focus = {
+        icon = GFX_goal_unknown
+        id = MIN_focus_A_4
+        x = 9
+        y = -1
+        prerequisite = { focus = MIN_focus_A_1 }
+        cost = 10
+        available = { }
+        bypass = { }
+        completion_reward = { }
+        ai_will_do = { factor = 1 }
+    }
+    focus = {
+        id = MIN_focus_A_5
+        icon = GFX_goal_unknown
+        x = 7
+        y = 0
+        prerequisite = { focus = MIN_focus_A_2 }
+        prerequisite = { focus = MIN_focus_A_3 }
+        prerequisite = { focus = MIN_focus_A_4 }
+        cost = 10
+        available = { }
+        bypass = { }
+        completion_reward = { }
+        ai_will_do = { factor = 1 }
+    }
+}

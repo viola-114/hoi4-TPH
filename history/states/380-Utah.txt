@@ -1,0 +1,29 @@
+state= {
+	id=380
+	name="STATE_380"
+	manpower = 507846
+	
+	state_category = rural
+	
+	resources={
+		tungsten=76 # was: 106
+		coal = 4 #initial distribution = with infra 5.6 / 1280 total
+	}
+
+	history={
+		owner =  YIN
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of =  YIN
+		victory_points = {
+			4865 1 
+		}
+	}
+	provinces={
+		  1756 1972 4742 4865 7684 7764 7818 7999 9792 10573 10645 10662 12552 13153 15347 4668 1740 6897 7821 12765 850 12699
+	}
+
+	local_supplies=0.0 
+}

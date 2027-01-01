@@ -1,0 +1,31 @@
+state = {
+	id = 602
+	name = "STATE_602"
+
+	provinces = {
+		11972 8705 12705 19729 8853 19898 19700 19774 12819 19648 5072 12841 2067 19695 7294 19646 19710 12141 8937 10841 19787 10819 4192
+	}
+	manpower = 1
+	state_category = rural
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			19898 3 # 嘉定
+		}
+		victory_points = {
+			4192 2 # 东川
+		}
+		victory_points = {
+			5072 2 # 乌蒙
+		}
+		victory_points = {
+			7294 2 # 建昌卫
+		}
+	}
+}

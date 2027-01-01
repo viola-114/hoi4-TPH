@@ -1,0 +1,141 @@
+add_namespace = civil_war
+
+country_event = {
+	id = civil_war.1
+	title = civil_war.1.t
+	desc = civil_war.1.d
+	picture = GFX_news_event_generic_civil_war 
+    hidden = yes
+	is_triggered_only = yes 
+	trigger = {
+        date > 1636.3.7
+    }
+	immediate = {
+		hidden_effect = {
+			ENG = {
+				transfer_state = 357
+				transfer_state = 331
+				transfer_state = 332
+			}
+			FRA = {
+				transfer_state = 468
+				transfer_state = 464
+				transfer_state = 465
+			}
+		}
+	}
+}
+
+country_event = {
+	id = civil_war.2
+	title = civil_war.2.t
+	desc = civil_war.2.d
+	picture = GFX_news_event_generic_civil_war 
+    hidden = yes
+	is_triggered_only = yes 
+	trigger = {
+        date > 1636.7.17
+    }
+	immediate = {
+		hidden_effect = {
+			VAL = {
+				transfer_state = 167
+				transfer_state = 168
+				transfer_state = 793
+				transfer_state = 166
+				transfer_state = 794
+				transfer_state = 165
+				transfer_state = 172
+				transfer_state = 176
+				transfer_state = 792
+				add_state_core = 41
+				add_state_core = 112
+				add_state_core = 165
+				add_state_core = 166
+				add_state_core = 167
+				add_state_core = 168
+				add_state_core = 169
+				add_state_core = 170
+				add_state_core = 171
+				add_state_core = 172
+				add_state_core = 173
+				add_state_core = 174
+				add_state_core = 175
+				add_state_core = 176
+				add_state_core = 179
+				add_state_core = 180
+				add_state_core = 181
+				add_state_core = 788
+				add_state_core = 789
+				add_state_core = 790
+				add_state_core = 791
+				add_state_core = 792
+				add_state_core = 793
+				add_state_core = 794
+				add_state_core = 795
+				
+				declare_war_on = {
+				    target = POR
+				    type = annex_everything
+			    }
+				declare_war_on = {
+				    target = ADU
+				    type = annex_everything
+			    }
+				load_oob = "VAL_war"
+			}
+			ADU = {
+				transfer_state = 173
+				transfer_state = 169
+				transfer_state = 789
+				transfer_state = 175
+				add_state_core = 41
+				add_state_core = 112
+				add_state_core = 165
+				add_state_core = 166
+				add_state_core = 167
+				add_state_core = 168
+				add_state_core = 169
+				add_state_core = 170
+				add_state_core = 171
+				add_state_core = 172
+				add_state_core = 173
+				add_state_core = 174
+				add_state_core = 175
+				add_state_core = 176
+				add_state_core = 179
+				add_state_core = 180
+				add_state_core = 181
+				add_state_core = 788
+				add_state_core = 789
+				add_state_core = 790
+				add_state_core = 791
+				add_state_core = 792
+				add_state_core = 793
+				add_state_core = 794
+				add_state_core = 795
+				
+				declare_war_on = {
+				    target = POR
+				    type = annex_everything
+			    }
+				declare_war_on = {
+				    target = VAL
+				    type = annex_everything
+			    }
+				load_oob = "ADU_war"
+			}
+			POR = {
+			    declare_war_on = {
+				    target = ADU
+				    type = annex_everything
+			    }
+				declare_war_on = {
+				    target = VAL
+				    type = annex_everything
+			    }
+				load_oob = "POR_war"
+			}
+		}
+	}
+}

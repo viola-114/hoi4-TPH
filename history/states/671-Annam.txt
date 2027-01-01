@@ -1,0 +1,56 @@
+state = {
+	id = 671
+	name = "STATE_671"
+	manpower = 8528000 # was 11528000
+	
+	state_category = town
+	
+	resources = {
+		chromium = 2 # was: 8, then 6
+		tungsten = 20 # was: 38, then 27
+		coal = 3
+	}
+
+
+	history = {
+
+		owner =  MIN
+		add_core_of =  VIN
+
+		buildings = {
+
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+
+			4119 = {
+				naval_base = 2
+			}
+
+		}
+
+		add_core_of = MIN
+	
+		victory_points = {
+			19086 10 # 升龙
+		}
+		victory_points = {
+			9948 3 # 谅山
+		}
+		victory_points = {
+			19064 3 # 高平
+		}
+		victory_points = {
+			7518 2 # 宣光
+		}
+		victory_points = {
+			19084 2 # 海阳
+		}
+	}
+
+	provinces = {
+		1073 1157 1185 4075 4119 7015 7093 7518 9948 10075 10103 10129 11936 12008 12048 12065 12075 12319 19013 19018 19021 19048 19064 19065 19074 19083 19084 19085 19086 19087 19161 4529 19059 15704 12392 12433 7218 9961 11909 
+	}
+
+	local_supplies = 0.0 
+}

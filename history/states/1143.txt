@@ -1,0 +1,36 @@
+state = {
+	id = 1143
+	name = "STATE_1143"
+
+	provinces = {
+		19782 7027 19642 19739 11986 7131 19759 12084 10054 19666 10010 10093 7071 19553
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+
+		buildings = {
+			7071 = {
+				naval_base = 1
+				coastal_bunker = 1
+				bunker = 1
+			}
+		}
+	
+		victory_points = {
+			11986 5 # 泉州
+		}
+		victory_points = {
+			19666 5 # 漳州
+		}
+		victory_points = {
+			7027 3 # 兴化
+		}
+	}
+}

@@ -1,0 +1,34 @@
+state = {
+	id = 603
+	name = "STATE_603"
+
+	provinces = {
+		12274 19910 19814 19865 7256 2091 4925 1395 7240 19834 19877 19916 8734 19906 19800 8026 12767 19513 10132 1367 19718 19878 19843 19922 4375 1257 4403 19682 19742 8744 19901
+	}
+	manpower = 1
+	state_category = large_town
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			4925 10 # 成都
+		}
+		victory_points = {
+			8026 3 # 顺庆
+		}
+		victory_points = {
+			19865 3 # 保宁
+		}
+		victory_points = {
+			10132 2 # 龙安
+		}
+		victory_points = {
+			19513 2 # 剑门关
+		}
+	}
+}

@@ -1,0 +1,10 @@
+﻿l_simp_chinese:
+ MIN_LIUBU:0 "分理庶政"
+ MIN_LIUBU_desc:0 ""
+ MIN_PIAONIPIDA:0 "票拟批答"
+ MIN_PIAONIPIDA_desc:0 ""
+ MIN_BAISI:0 "纠劾百司"
+ MIN_BAISI_desc:0 ""
+ MIN_NEIGE:0 "内阁"
+ MIN_DUCHAYUAN:0 "都察院"
+ MIN_idea_exhaustion_troops_tt:"§R明军无法训练新部队、编辑部队编制、解散部队和派遣志愿军！直到本朝完成军事改革"

@@ -1,0 +1,427 @@
+guiTypes = {
+	containerWindowType = {
+		name = "MIN_ECONOMIC_CRISIS_GUI"
+		position = { x = 0 y = 0 }
+		size = { width = 500 height = 360 }
+		clipping = yes
+
+		iconType = {
+			name = "MIN_ECONOMIC_CRISIS_GUI_icon_1"
+			position = { x = 15 y = 18 }
+			size = { width = 490 height = 270 }
+			scale = 0.263
+			spriteType = "GFX_MIN_ECONOMIC_CRISIS_A"
+		}
+
+		#background = { quadTextureSprite = "console_background2" }
+		instantTextBoxType = {
+			name = "MIN_ECONOMIC_CRISIS_GUI_instanttextbox_1"
+			position = { x = 20 y = 296 }
+			size = { width = 464 height = 134 }
+			text = "MIN_ECONOMIC_CRISIS_GUI_TEXTB"
+			font = "hoi_18b"
+			orientation = "UPPER_LEFT"
+			multiline = yes
+			maxWidth = 500
+		}
+	}
+
+
+
+
+
+
+
+    containerWindowType = {
+	moveable = yes
+        name = "MIN_imperial_court_GUI"
+        background = {
+            quadTextureSprite = console_background2
+        }
+	    moveable = yes
+	    origo = CENTER
+        orientation = CENTER
+        size = { width = 1667 height = 950 }
+        containerWindowType = {
+            name = "MIN_impco_background_0"
+            
+            iconType = {
+                name = MIN_impco_background_0_ic
+                spriteType = GFX_MIN_imperial_court_background
+                position = { x = 2 y = -1 }
+                scale = 0.98
+            }
+            size = { width = 1637.277473 height = 920.418093 }
+            position = { x = 16 y = 16 }
+        }
+        containerWindowType = {
+            name = "MIN_impco_background_1"
+            position = { x = 696.564498 y = 47 }
+            size = { width = 269.430035 height = 344.012474 }
+                iconType = {
+                    name = "MIN_impco_background_1_bgicon"
+                    spriteType = "GFX_MIN_court_background_03"
+                    position = { x = 5 y = 0 }
+                    scale = 0.245619
+                }
+            buttonType = {
+                name = "MIN_imperial_court_GUI_ic1"
+                spriteType = "GFX_MIN_ch_ZhuYoujian"
+                position = { x = 17 y = 20 }
+                scale = 0.21
+                pdx_tooltip = "MIN_imperial_court_tt3"
+                clicksound = click_default
+            }
+            instantTextBoxType = {
+                name = "MIN_imperial_court_GUI_instanttextbox_1"
+                position = { x = 15 y = 336 }
+                size = { width = 641.465023 height = 135.714467 }
+                text = "MIN_imperial_court_T1"
+                font = "hoi_36header"
+                maxWidth = 1145
+            }
+        }
+        containerWindowType = {
+            name = "MIN_impco_background_3"
+            #background = {
+            #    quadTextureSprite = "GFX_MIN_court_background_03"
+            #}
+            position = { x = 710.957197 y = 475.009099 }
+            size = { width = 239.742078 height = 299.942349 }
+                iconType = {
+                    name = "MIN_impco_background_3_bgicon"
+                    spriteType = "GFX_MIN_court_background_03"
+                    position = { x = 3 y = 4 }
+                    scale = 0.228708
+                }
+            buttonType = {
+                name = "MIN_imperial_court_GUI_ic3"
+                spriteType = "GFX_MIN_ch_WenTiren"
+                position = { x = 19 y = 20 }
+                scale = 0.187
+                pdx_tooltip = "MIN_imperial_court_tt3"
+                clicksound = click_default
+            }
+            instantTextBoxType = {
+                name = "MIN_imperial_court_GUI_instanttextbox_1_4"
+                position = { x = 19 y = 300 }
+                size = { width = 464.174119 height = 156.73271 }
+                text = "MIN_imperial_court_T3"
+                font = "hoi_36header"
+                maxWidth = 1145
+            }
+        }
+        containerWindowType = {
+            name = "MIN_impco_background_2"
+            
+            position = { x = 226.279899 y = 337.555299 }
+            size = { width = 231.859578 height = 299.94235 }
+                iconType = {
+                    name = "MIN_impco_background_2_bgicon"
+                    spriteType = "GFX_MIN_court_background_03"
+                    position = { x = -1 y = -3 }
+                    scale = 0.224851
+                }
+            buttonType = {
+                name = "MIN_imperial_court_GUI_ic2"
+                spriteType = "GFX_MIN_ch_GaoPanlong"
+                position = { x = 15 y = 13 }
+                scale = 0.187
+                pdx_tooltip = "MIN_imperial_court_tt2"
+                clicksound = click_default
+            }
+            instantTextBoxType = {
+                name = "MIN_imperial_court_GUI_instanttextbox_1_2"
+                position = { x = 23 y = 285 }
+                size = { width = 374.773856 height = 105.928952 }
+                text = "MIN_imperial_court_T2"
+                font = "hoi_36header"
+                maxWidth = 1145
+            }
+        }
+        containerWindowType = {
+            name = "MIN_impco_background_4"
+            position = { x = 1198.772196 y = 344.146698 }
+            size = { width = 237.114377 height = 307.82515 }
+                iconType = {
+                    name = "MIN_impco_background_4_bgicon"
+                    spriteType = "GFX_MIN_court_background_03"
+                    position = { x = 5 y = 0 }
+                    scale = 0.2240149
+                }
+            instantTextBoxType = {
+                name = "MIN_imperial_court_GUI_instanttextbox_1_3"
+                position = { x = 20 y = 295 }
+                size = { width = 474.186809 height = 211.770133 }
+                text = "MIN_imperial_court_T4"
+                font = "hoi_36header"
+                format = "left"
+                vertical_alignment = "centre"
+                maxWidth = 1145
+            }
+            buttonType = {
+                name = "MIN_imperial_court_GUI_ic4"
+                spriteType = "GFX_MIN_ch_WeiZhongxian"
+                position = { x = 19 y = 15 }
+                scale = 0.187
+                pdx_tooltip = "MIN_imperial_court_tt4"
+                clicksound = click_default
+            }
+        }
+
+
+            containerWindowType = {
+            name = "MIN_court_options_container_1"
+            position = { x = 485.564498 y = 14.035 }
+            size = { width = 220 height = 410 }
+            clipping = yes
+            buttonType = {
+                name = "MIN_court_menu_bg_1"
+                position = { x = 0 y = 0 }
+                size = { x = 220 y = 410 }
+                quadTextureSprite = "console_background2"
+            }
+            instantTextBoxType = {
+                name = "MIN_court_options_title_1"
+                position = { x = 18 y = 10 }
+                size = { width = 158 height = 26 }
+                text = "MIN_court_options_title"
+                font = "hoi_20bs"
+                format = "left"
+                maxWidth = 158
+            }
+            buttonType = {
+                name = "MIN_court_menu_close_1"
+                position = { x = 190 y = 7 }
+                quadTextureSprite = "GFX_closebutton"
+                clicksound = "click_close"
+                pdx_tooltip = "MIN_court_menu_close_tooltip"
+            }
+            gridBoxType = {
+                name = "MIN_court_options_grid_1"
+                position = { x = 20 y = 38 }
+                size = { width = 180 height = 360 }
+                slotsize = { width = 180 height = 38 }
+                max_slots_horizontal = 1
+                format = "UPPER_LEFT"
+            }
+        }
+        containerWindowType = {
+            name = "MIN_court_options_container_2"
+            position = { x = 13.279899 y = 280.943 }
+            size = { width = 220 height = 410 }
+            clipping = yes
+            buttonType = {
+                name = "MIN_court_menu_bg_2"
+                position = { x = 0 y = 0 }
+                size = { x = 220 y = 410 }
+                quadTextureSprite = "console_background2"
+            }
+            instantTextBoxType = {
+                name = "MIN_court_options_title_2"
+                position = { x = 18 y = 10 }
+                size = { width = 158 height = 26 }
+                text = "MIN_court_options_title"
+                font = "hoi_20bs"
+                format = "left"
+                maxWidth = 158
+            }
+            buttonType = {
+                name = "MIN_court_menu_close_2"
+                position = { x = 190 y = 7 }
+                quadTextureSprite = "GFX_closebutton"
+                clicksound = "click_close"
+                pdx_tooltip = "MIN_court_menu_close_tooltip"
+            }
+            gridBoxType = {
+                name = "MIN_court_options_grid_2"
+                position = { x = 20 y = 38 }
+                size = { width = 180 height = 360 }
+                slotsize = { width = 180 height = 38 }
+                max_slots_horizontal = 1
+                format = "UPPER_LEFT"
+            }
+        }
+        containerWindowType = {
+            name = "MIN_court_options_container_3"
+            position = { x = 501.957197 y = 425.397 }
+            size = { width = 220 height = 410 }
+            clipping = yes
+            buttonType = {
+                name = "MIN_court_menu_bg_3"
+                position = { x = 0 y = 0 }
+                size = { x = 220 y = 410 }
+                quadTextureSprite = "console_background2"
+            }
+            instantTextBoxType = {
+                name = "MIN_court_options_title_3"
+                position = { x = 18 y = 10 }
+                size = { width = 158 height = 26 }
+                text = "MIN_court_options_title"
+                font = "hoi_20bs"
+                format = "left"
+                maxWidth = 158
+            }
+            buttonType = {
+                name = "MIN_court_menu_close_3"
+                position = { x = 190 y = 7 }
+                quadTextureSprite = "GFX_closebutton"
+                clicksound = "click_close"
+                pdx_tooltip = "MIN_court_menu_close_tooltip"
+            }
+            gridBoxType = {
+                name = "MIN_court_options_grid_3"
+                position = { x = 20 y = 38 }
+                size = { width = 180 height = 360 }
+                slotsize = { width = 180 height = 38 }
+                max_slots_horizontal = 1
+                format = "UPPER_LEFT"
+            }
+        }
+        containerWindowType = {
+            name = "MIN_court_options_container_4"
+            position = { x = 989.772196 y = 289.535 }
+            size = { width = 220 height = 410 }
+            clipping = yes
+            buttonType = {
+                name = "MIN_court_menu_bg_4"
+                position = { x = 0 y = 0 }
+                size = { x = 220 y = 410 }
+                quadTextureSprite = "console_background2"
+            }
+            instantTextBoxType = {
+                name = "MIN_court_options_title_4"
+                position = { x = 18 y = 10 }
+                size = { width = 158 height = 26 }
+                text = "MIN_court_options_title"
+                font = "hoi_20bs"
+                format = "left"
+                maxWidth = 158
+            }
+            buttonType = {
+                name = "MIN_court_menu_close_4"
+                position = { x = 190 y = 7 }
+                quadTextureSprite = "GFX_closebutton"
+                clicksound = "click_close"
+                pdx_tooltip = "MIN_court_menu_close_tooltip"
+            }
+            gridBoxType = {
+                name = "MIN_court_options_grid_4"
+                position = { x = 20 y = 38 }
+                size = { width = 180 height = 360 }
+                slotsize = { width = 180 height = 38 }
+                max_slots_horizontal = 1
+                format = "UPPER_LEFT"
+            }
+        }
+}
+
+    containerWindowType = {
+        name = "MIN_court_entry_1_101"
+        size = { width = 180 height = 38 }
+        buttonType = {
+            name = "MIN_court_opt_1_101"
+            quadTextureSprite = "GFX_sort_button_171x35"
+            buttonText = "MIN_court_opt_101"
+            buttonFont = "hoi_16mbs"
+            pdx_tooltip = "MIN_court_opt_101_desc"
+            clicksound = click_default
+        }
+    }
+    containerWindowType = {
+        name = "MIN_court_entry_1_102"
+        size = { width = 180 height = 38 }
+        buttonType = {
+            name = "MIN_court_opt_1_102"
+            quadTextureSprite = "GFX_sort_button_171x35"
+            buttonText = "MIN_court_opt_102"
+            buttonFont = "hoi_16mbs"
+            pdx_tooltip = "MIN_court_opt_102_desc"
+            clicksound = click_default
+        }
+    }
+    containerWindowType = {
+        name = "MIN_court_entry_1_109"
+        size = { width = 180 height = 38 }
+        buttonType = {
+            name = "MIN_court_opt_1_109"
+            quadTextureSprite = "GFX_sort_button_171x35"
+            buttonText = "MIN_court_opt_109"
+            buttonFont = "hoi_16mbs"
+            pdx_tooltip = "MIN_court_opt_109_desc"
+            clicksound = click_default
+        }
+    }
+    containerWindowType = {
+        name = "MIN_court_entry_2_201"
+        size = { width = 180 height = 38 }
+        buttonType = {
+            name = "MIN_court_opt_2_201"
+            quadTextureSprite = "GFX_sort_button_171x35"
+            buttonText = "MIN_court_opt_201"
+            buttonFont = "hoi_16mbs"
+            pdx_tooltip = "MIN_court_opt_201_desc"
+            clicksound = click_default
+        }
+    }
+    containerWindowType = {
+        name = "MIN_court_entry_2_202"
+        size = { width = 180 height = 38 }
+        buttonType = {
+            name = "MIN_court_opt_2_202"
+            quadTextureSprite = "GFX_sort_button_171x35"
+            buttonText = "MIN_court_opt_202"
+            buttonFont = "hoi_16mbs"
+            pdx_tooltip = "MIN_court_opt_202_desc"
+            clicksound = click_default
+        }
+    }
+    containerWindowType = {
+        name = "MIN_court_entry_3_301"
+        size = { width = 180 height = 38 }
+        buttonType = {
+            name = "MIN_court_opt_3_301"
+            quadTextureSprite = "GFX_sort_button_171x35"
+            buttonText = "MIN_court_opt_301"
+            buttonFont = "hoi_16mbs"
+            pdx_tooltip = "MIN_court_opt_301_desc"
+            clicksound = click_default
+        }
+    }
+    containerWindowType = {
+        name = "MIN_court_entry_3_302"
+        size = { width = 180 height = 38 }
+        buttonType = {
+            name = "MIN_court_opt_3_302"
+            quadTextureSprite = "GFX_sort_button_171x35"
+            buttonText = "MIN_court_opt_302"
+            buttonFont = "hoi_16mbs"
+            pdx_tooltip = "MIN_court_opt_302_desc"
+            clicksound = click_default
+        }
+    }
+    containerWindowType = {
+        name = "MIN_court_entry_4_401"
+        size = { width = 180 height = 38 }
+        buttonType = {
+            name = "MIN_court_opt_4_401"
+            quadTextureSprite = "GFX_sort_button_171x35"
+            buttonText = "MIN_court_opt_401"
+            buttonFont = "hoi_16mbs"
+            pdx_tooltip = "MIN_court_opt_401_desc"
+            clicksound = click_default
+        }
+    }
+    containerWindowType = {
+        name = "MIN_court_entry_4_402"
+        size = { width = 180 height = 38 }
+        buttonType = {
+            name = "MIN_court_opt_4_402"
+            quadTextureSprite = "GFX_sort_button_171x35"
+            buttonText = "MIN_court_opt_402"
+            buttonFont = "hoi_16mbs"
+            pdx_tooltip = "MIN_court_opt_402_desc"
+            clicksound = click_default
+        }
+    }
+}

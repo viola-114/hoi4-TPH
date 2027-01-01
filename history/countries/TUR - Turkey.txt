@@ -1,0 +1,11 @@
+capital = 49
+set_autonomy = {
+	target = TRP
+	autonomy_state = autonomy_supervised_state
+}
+set_oob = ZHAZHASHI_1145
+set_autoNOMY = {
+    target = WLC
+    autonomy_state = autonomy_supervised_state
+}
+set_popularities = { Despotism = 50 reactionism = 50 }

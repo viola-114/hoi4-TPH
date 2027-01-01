@@ -1,0 +1,12 @@
+add_namespace = FRA_0
+
+# 巴黎暮色
+country_event = {
+	id = FRA_0.1
+	title = FRA_0.1.t
+	is_triggered_only = yes
+
+	option = {
+		name = FRA_0.1.a
+	}
+}

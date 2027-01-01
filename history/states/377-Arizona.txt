@@ -1,0 +1,36 @@
+
+state={
+	id=377
+	name="STATE_377"
+	manpower = 435572
+	
+	state_category = rural
+	
+	resources={
+		steel=20 # was: 40
+		oil=5 # was: 10
+		aluminium=8 # was: 16
+	}
+
+	history={
+		owner =  YIN
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 2
+			
+		}
+		add_core_of =  YIN
+		victory_points = {
+			853 3 
+			
+		}
+
+	}
+
+	provinces={
+		853 1793 3834 7747 8115 2069 4727 8012 10783 11814 12833 4796 5044 7920 10914 17300
+	}
+
+	local_supplies=8.0 
+}

@@ -1,0 +1,26 @@
+state = {
+	id=884
+	name = "STATE_884"  # Upper Nile 
+	manpower = 1040121
+	state_category = pastoral
+
+	history = {
+		owner =  NUB
+		add_core_of =  SWO
+
+		
+		buildings = {
+			infrastructure = 2
+
+		}
+
+		add_core_of = NUB
+	}
+
+	provinces = {
+		10877 12800 14072 14089 14130 18525 18528 18533 18535 18536 18522 18529 14061 
+	}
+
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

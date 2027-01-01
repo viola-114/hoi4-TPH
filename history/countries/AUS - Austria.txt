@@ -1,0 +1,49 @@
+capital = 4 # Vienna
+create_faction_from_template = faction_template_The_Holy_Roman_Empire
+
+set_politics = {
+	ruling_party = Despotism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+recruit_character = AUS_Ferdinand_2
+add_to_faction = BAY
+add_to_faction = SIL
+add_to_faction = SAX
+add_to_faction = WUR
+#add_to_faction = HAN
+add_to_faction = CZE
+add_to_faction = HOL
+add_to_faction = VNS
+add_to_faction = RHI
+set_autonomy = {
+	target = BAY
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = SIL
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = SAX
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = WUR
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = CZE
+	autonomy_state = autonomy_supervised_state
+}
+set_oob = ZHAZHASHI_1145
+set_stability = 0.6
+set_war_support = 0.75
+add_ideas = { partial_economic_mobilisation }
+add_ideas = { AUS_Oldnation_Newsystem }
+add_ideas = { AUS_border_war }
+add_ideas = { AUS_Pacify }
+add_ideas = { AUS_Discontented_nobles }
+set_research_slots = 3
+set_popularities = { Despotism = 55 reactionism = 30 Conservatism = 5 Moderatism = 4 Radicalism = 3 Revolutionism = 3 }

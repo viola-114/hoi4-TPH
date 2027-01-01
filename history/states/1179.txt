@@ -1,0 +1,25 @@
+state = {
+	id = 1179
+	name = "STATE_1179"
+
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = NAF
+		add_core_of = SWO
+
+		victory_points = {
+			7132 5 
+		}
+		buildings = {
+			7132 = {
+				naval_base = 6
+			}
+		}
+	}
+	provinces = { 4116 1013 18083 18084 4150 18075 7132 11923 }
+}

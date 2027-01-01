@@ -1,0 +1,23 @@
+state={
+	id=1135
+	name="STATE_1135"
+	manpower = 994302
+	
+	state_category = city
+
+	history={
+		owner =  MUS
+		victory_points = { 12735 1 }
+
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of =  MUS
+	}
+	
+	provinces={
+		860 11509 12803 5059 4594 10192 1587 12735 5090 968 9996 17304
+	}
+
+	local_supplies=0.0 
+}

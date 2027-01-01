@@ -1,0 +1,18 @@
+capital = 274
+set_research_slots = 1
+set_stability = 0.77
+set_war_support = 0.45
+set_politics = {
+	ruling_party = Despotism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	Moderatism = 0
+	Radicalism = 0
+	Revolutionism = 0
+	Despotism = 100
+
+}
+set_oob = ZHAZHASHI_1145

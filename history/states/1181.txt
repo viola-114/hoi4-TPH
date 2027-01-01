@@ -1,0 +1,25 @@
+state = {
+	id = 1181
+	name = "STATE_1181"
+
+	manpower = 1
+	state_category = town
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = ITA
+		add_core_of = SWO
+
+		buildings = {
+			925 = {
+				naval_base = 4
+			}
+		}
+		victory_points = {
+			925 1 
+		}
+	}
+	provinces = { 967 14656 925 11790 6926 11861 9924 14475 }
+}

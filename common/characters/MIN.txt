@@ -1,0 +1,106 @@
+characters = {
+    MIN_CHONGZHEN = {
+        name = MIN_CHONGZHEN
+
+        portraits = {
+            civilian = {
+                large = "GFX_Anime_Xingai"
+            }
+        }
+
+        country_leader = {
+            ideology = conservatism_sub
+            id = -1
+            desc = MIN_CHONGZHEN_desc
+        }
+
+    }
+
+    MIN_TIANQI = {
+        name = MIN_TIANQI
+
+        portraits = {
+            civilian = {
+                large = "GFX_MIN_ZhuYouxiao"
+                small = "GFX_MIN_ZhuYouxiao"
+            }
+        }
+
+        country_leader = {
+            ideology = despotism_sub
+            id = -1
+            traits = { TIANQI_MUJIANG }
+            desc = MIN_TianQi_desc
+        }
+
+    }
+
+    MIN_LIUBU = {
+        name = "六部"
+
+        portraits = {
+            civilian = {
+                large = "GFX_Anime_Guanxi"
+                small = "GFX_agency_defense_department"
+            }
+        }
+
+        advisor = {
+            slot = political_advisor
+            idea_token = MIN_LIUBU
+            ledger = civilian
+            cost = 150
+            traits = { MIN_LIUBU }
+
+            modifier = {
+                political_power = 0.10
+            }
+        }
+    }
+
+    MIN_NEIGE = {
+        name = "内阁"
+
+        portraits = {
+            civilian = {
+                large = "GFX_Anime_Niguizi"
+                small = "GFX_agency_defense_department"
+            }
+        }
+
+        advisor = {
+            slot = political_advisor
+            idea_token = MIN_NEIGE
+            ledger = civilian
+            cost = 150
+            traits = { MIN_PIAONIPIDA }
+
+            modifier = {
+                political_power = 0.10
+            }
+        }
+    }
+
+    MIN_DUCHAYUAN = {
+        name = "都察院"
+
+        portraits = {
+            civilian = {
+                large = "GFX_Anime_Liulang"
+                small = "GFX_agency_defense_department"
+            }
+        }
+
+        advisor = {
+            slot = political_advisor
+            idea_token = MIN_DUCHAYUAN
+            ledger = civilian
+            cost = 150
+            traits = { MIN_BAISI }
+
+            modifier = {
+                political_power = 0.10
+            }
+        }
+    }
+}

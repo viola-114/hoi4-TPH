@@ -1,0 +1,37 @@
+state = {
+	id = 1032
+	name = "STATE_1032"
+
+	provinces = {
+		11761 19808 1134 16908 9969 4137 10068 16916 14183 11822 19799 19869 19772 4140 12026 12043 900 19528 19600
+	}
+	manpower = 1
+	state_category = metropolis
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+
+		buildings = {
+			10068 = {
+				naval_base = 2
+			}
+		}
+	
+		victory_points = {
+			10068 5 # 天津卫
+		}
+		victory_points = {
+			11761 5 # 顺天
+		}
+		victory_points = {
+			19869 3 # 通州
+		}
+		victory_points = {
+			19772 2 # 居庸关
+		}
+	}
+}

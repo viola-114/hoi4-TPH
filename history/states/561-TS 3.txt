@@ -1,0 +1,31 @@
+
+state={
+	id = 561
+	name = "STATE_561" # Amur
+	manpower = 454281
+	
+	state_category = rural
+
+	history = {
+
+		owner =  NRM
+		add_core_of =  NRM
+		add_core_of =  NRM
+
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+		}
+
+		victory_points = {
+			7851 1 # Albazino
+		}
+
+	}
+
+	provinces = {
+		1739 4731 4847 5331 7754 7851 10678 12543 12657 19250 19466 19483
+	}
+
+	local_supplies = 6.0 
+}

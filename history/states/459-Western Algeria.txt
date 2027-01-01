@@ -1,0 +1,34 @@
+
+state={
+	id=459
+	name="STATE_459" # Algiers
+	manpower = 3089944
+	state_category = town
+	
+	resources={
+		steel=65 # was:26 was: 36
+		coal = 2 #initial distribution
+	}
+
+	history={
+		owner =  NAF
+		add_core_of =  NAF
+
+		victory_points = {
+			1145 5 
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 5
+			1145 = {
+				naval_base = 2
+			}
+		}
+	}
+
+	provinces={
+		1145 3959 4131 4146 9964 11939 18064 18073 18078
+	}
+
+	local_supplies=0.0 
+}

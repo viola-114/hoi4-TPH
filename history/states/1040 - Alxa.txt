@@ -1,0 +1,55 @@
+state={
+	id=1040
+	name="STATE_1040"
+	provinces={
+		4783 7727 7803 10899
+		8102 19411
+		10770
+		12714 12750 15739 16696
+	}
+	manpower=450000
+	buildings_max_level_factor=1.000
+	state_category = wasteland
+	history={
+
+		owner =  MON
+		add_core_of =  MON
+		add_core_of =  MON
+		add_core_of =  MON
+
+		victory_points = {
+			4783 1 # Ejin Banner
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				MON  = { transfer_state = PREV }
+				add_core_of =  MON
+				remove_core_of =  MON
+			}
+		}
+
+		1938.10.25 = {
+			IF = {
+				limit = {
+					MON  = {
+						has_dlc = "Waking the Tiger" 
+					}
+				}
+				MON  = {
+					transfer_state = PREV
+				}
+			}
+		}
+
+	}
+
+	local_supplies = 0.0 
+}

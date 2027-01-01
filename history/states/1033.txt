@@ -1,0 +1,28 @@
+state = {
+	id = 1033
+	name = "STATE_1033"
+
+	provinces = {
+		11996 10119 11944 19884 11980 10003 4032 10022 7109 16878 7000
+	}
+	manpower = 1
+	state_category = large_city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			16878 5 # 保定
+		}
+		victory_points = {
+			10022 3 # 河间
+		}
+		victory_points = {
+			19884 2 # 沧州
+		}
+	}
+}

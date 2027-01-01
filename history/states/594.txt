@@ -1,0 +1,28 @@
+state = {
+	id = 594
+	name = "STATE_594"
+
+	provinces = {
+		19537 19728 7174 9944 9972 19504 19790 10086 12059 1195 11947 11920 19659
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			10086 3 # 金华
+		}
+		victory_points = {
+			19728 3 # 衢州
+		}
+		victory_points = {
+			1195 2 # 处州
+		}
+	}
+}

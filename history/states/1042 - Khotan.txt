@@ -1,0 +1,60 @@
+state = {
+	id = 1042
+	name = "STATE_1042"
+	manpower = 380000
+	state_category = wasteland
+
+	history = {
+
+		owner =  MIN
+		add_core_of =  SIK
+		add_core_of =  SIK
+		add_core_of =  SIK
+
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				SIK  = { transfer_state = PREV }
+				add_core_of =  SIK
+			}
+		}	
+
+		buildings = {
+			infrastructure = 1
+		}
+
+		add_core_of = MIN
+		1938.10.25 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				remove_core_of =  SIK
+			}	
+			owner =  SIK
+			controller =  SIK		
+		}
+	
+		victory_points = {
+			4973 5 # 于阗
+		}
+		victory_points = {
+			1970 2 # 叶城
+		}
+		victory_points = {
+			8112 1 # 皮山
+		}
+		victory_points = {
+			19709 1 # 策勒
+		}
+	}
+
+	provinces = {
+		1943 1970 4973 8112 10315 10911 18878 19394 19624 19630 19632 19667 19681 19709 19723 19779 
+	}
+
+	buildings_max_level_factor = 1.000
+	local_supplies = 1.0 
+}

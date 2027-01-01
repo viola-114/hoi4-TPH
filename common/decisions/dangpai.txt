@@ -1,0 +1,82 @@
+dangpai = {
+	PRY_YNR_DANGPAI = {
+		available = { 
+            original_tag = PRY 
+            check_variable = {
+                var = anasaqi_influence
+                value = -1
+                compare = greater_than
+            } 
+        }
+		complete_effect = { 
+            add_to_variable = { 
+                anasaqi_influence = 25 
+            }
+            clamp_variable = {
+                var = anasaqi_influence
+                min = 0
+                max = 100
+            }
+        }
+	}
+    PRY_YSA_DANGPAI = {
+		available = { 
+            original_tag = PRY 
+            check_variable = {
+                var = puweibuluo_influence
+                value = -1
+                compare = greater_than
+            }
+        }
+        complete_effect = { 
+            add_to_variable = { 
+                puweibuluo_influence = 25 
+            }
+            clamp_variable = {
+                var = puweibuluo_influence
+                min = 0
+                max = 100
+            }
+        }
+	}
+    PRY_MIN_DANGPAI = {
+		available = { 
+            original_tag = PRY 
+             check_variable = {
+                var = limazi_influence
+                value = -1
+                compare = greater_than
+            }
+        }
+        complete_effect = { 
+            add_to_variable = { 
+                limazi_influence = 25 
+            }
+            clamp_variable = {
+                var = limazi_influence
+                min = 0
+                max = 100
+            }
+        }
+	}
+    PRY_WEST_DANGPAI = {
+		available = { 
+            original_tag = PRY 
+             check_variable = {
+                var = yangren_influence
+                value = -1
+                compare = greater_than
+            }
+        }
+        complete_effect = { 
+            add_to_variable = { 
+                yangren_influence = 25 
+            }
+            clamp_variable = {
+                var = yangren_influence
+                min = 0
+                max = 100
+            }
+        }
+	}
+}

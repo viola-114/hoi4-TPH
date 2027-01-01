@@ -1,0 +1,31 @@
+state = {
+	id = 511
+	name = "STATE_511" # Mendoza
+	manpower = 1090274
+	
+	state_category = rural
+
+	history = {
+
+		owner =  KRD
+		
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+			# Minister Pistarini Reservoir
+			5152 = { dam = 1 }
+		}
+
+		controller=KRD
+		add_core_of=KRD
+	}
+
+	provinces = {
+		 5152 5219  11021 12970  14918   14936   14944  14949 14950    15037  15046     
+
+	}
+
+	local_supplies = 0.0 
+}

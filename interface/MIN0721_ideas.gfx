@@ -1,0 +1,34 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_MIN_MILITART_CORRUPTION"
+		textureFile = "gfx/interface/ideas_MIN/idea_MIN_MILITART_CORRUPTION.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MIN_BLUE_FORM"
+		textureFile = "gfx/interface/ideas_MIN/idea_MIN_BLUE_FORM.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MIN_offical_power"
+		textureFile = "gfx/interface/ideas_MIN/idea_MIN_offical_power.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MIN_YONGLE_BOOK"
+		textureFile = "gfx/interface/ideas_MIN/idea_MIN_YONGLE_BOOK.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MIN_SEA_LLLL"
+		textureFile = "gfx/interface/ideas_MIN/idea_MIN_SEA_LLLL.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MIN_PEOPLE_POOR"
+		textureFile = "gfx/interface/ideas_MIN/idea_MIN_PEOPLE_POOR.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MIN_AIR_LLLLL"
+		textureFile = "gfx/interface/ideas_MIN/idea_MIN_AIR_LLLLL.png"
+	}
+	spriteType = {
+		name = "GFX_CHA_MIN_CHONGZHEN_A"
+		textureFile = "gfx/interface/character_MIN/MIN_CHA_CHONGZHEN_A.png"
+	}
+}

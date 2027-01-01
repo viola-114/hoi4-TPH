@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ TPH_ASIA_FILTER: "§Y亚洲§!"
+ TPH_ASIA_FILTER_tt: "只显示亚洲地区的国家。"
+ TPH_AFRICA_FILTER: "§Y非洲§!"
+ TPH_AFRICA_FILTER_tt: "只显示非洲地区的国家。"
+ TPH_AMERICA_FILTER: "§Y美洲§!"
+ TPH_AMERICA_FILTER_tt: "只显示美洲地区的国家。"
+ TPH_EUROPE_FILTER: "§Y欧洲§!"
+ TPH_EUROPE_FILTER_tt: "只显示欧洲地区的国家。"

@@ -1,0 +1,35 @@
+# PRY history overrides · emitted by 何梓彤漂亮漂亮love export
+# Filename idiom `PRY - z<modname>.txt` · loads after vanilla `PRY - <Name>.txt`(z > U/G/F/etc 字母序覆盖)
+
+recruit_character = kepan
+recruit_character = PRY_anasaqi
+recruit_character = PRY_aisitewan
+recruit_character = PRY_luohasi
+recruit_character = PRY_kuxi
+
+set_politics = {
+	ruling_party = Revolutionism
+	elections_allowed = no
+}
+
+set_popularities = {
+	Moderatism = 12
+	Conservatism = 8
+	reactionism = 2
+	Despotism = 3
+	Revolutionism = 7
+	Revolutionism = 76
+	Revolutionism = 5
+	Revolutionism = 58
+	Radicalism = 1
+	Radicalism = 17
+}
+oob = "PRY_spawn" 
+
+set_stability = 0.8
+set_war_support = 0.95
+set_research_slots = 2
+add_ideas = { limited_conscription }
+add_ideas = { low_economic_mobilisation }
+add_ideas = { extensive_conscription }
+set_oob = ZHAZHASHI_1145

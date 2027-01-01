@@ -1,0 +1,73 @@
+#标题的本地化key
+defined_text = {
+	name = get_super_event_title
+	text = {
+		trigger = {
+			has_global_flag = sp.min.nuke
+		}
+		localization_key = "sp.min.nuke_TITLE"
+	}
+    text = {
+		trigger = {
+			has_global_flag = sp.yin.revolution
+		}
+		localization_key = "sp.yin.revolution_TITLE"
+	}
+}
+#按钮文本
+defined_text = {
+    name = get_super_event_remark
+    
+    text = { 
+        trigger = {
+            has_global_flag = sp.min.nuke
+        }
+        localization_key = "sp.min.nuke_REMARK"
+    }
+    text = { 
+        trigger = {
+            has_global_flag = sp.yin.revolution
+        }
+        localization_key = "sp.yin.revolution_REMARK"
+    }
+}
+
+#名人名言
+defined_text = {
+    name = get_super_event_quote
+    text = {
+        trigger = {
+            has_global_flag = sp.min.nuke
+        }
+        localization_key = "sp.min.nuke_QUOTE"
+    }
+    text = {
+        trigger = {
+            has_global_flag = sp.yin.revolution
+        }
+        localization_key = "sp.yin.revolution_QUOTE"
+    }
+}
+
+#————————————————————————————————————————————————————————————
+defined_text = {
+    name = MIN_welcome_text
+    text = {
+        trigger = {
+            has_global_flag = MING_WELCOME_1
+        }
+        localization_key = "MING_WELCOME_1"
+    }
+    text = {
+        trigger = {
+            has_global_flag = MING_WELCOME_2
+        }
+        localization_key = "MING_WELCOME_2"
+    }
+    text = {
+        trigger = {
+            has_global_flag = MING_WELCOME_3
+        }
+        localization_key = "MING_WELCOME_3"
+    }
+}

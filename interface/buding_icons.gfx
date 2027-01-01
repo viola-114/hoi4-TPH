@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_DONGJIN"
+		texturefile = "gfx/interface/GFX_DONGJIN.dds"
+	}
+}

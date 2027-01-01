@@ -1,0 +1,28 @@
+state = {
+	id = 620
+	name = "STATE_620"
+
+	provinces = {
+		4986 16833 16846 7659 3427 6447 19620 7314 12356 517 10880 11849 19597 19692 8049 19586
+	}
+	manpower = 1
+	state_category = town
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			517 5 # 延安
+		}
+		victory_points = {
+			19620 2 # 绥德
+		}
+		victory_points = {
+			6447 1 # 偏头关
+		}
+	}
+}

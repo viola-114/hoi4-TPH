@@ -1,0 +1,45 @@
+state = {
+	id = 1141
+	name = "STATE_1141"
+
+	provinces = {
+		19845 19857 7089 1184 7105 19864 1104 19907 4186 10018 4205 1200 19587 10000
+	}
+	manpower = 1
+	state_category = large_town
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+		buildings = {
+			1104 = {
+				naval_base = 1
+				coastal_bunker = 1
+				bunker = 1
+			}
+			4205 = {
+				naval_base = 2
+				coastal_bunker = 1
+				bunker = 1
+			}
+			10000 = {
+				naval_base = 5
+				coastal_bunker = 1
+				bunker = 1
+			}
+		}
+	
+		victory_points = {
+			1104 5 # 登州
+		}
+		victory_points = {
+			19864 5 # 莱州
+		}
+		victory_points = {
+			4205 3 # 威海卫
+		}
+	}
+}

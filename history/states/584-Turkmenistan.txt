@@ -1,0 +1,35 @@
+state = {
+	id = 584
+	name = "STATE_584"
+
+	history = {
+	
+		owner =  PER
+		
+		victory_points = {
+			12333 2
+		}
+		
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			7477 = { #Krasnovodsk - Caspian Sea addition
+				naval_base = 1
+			}
+		}
+		
+		add_core_of =  KAZ
+		add_core_of =  KAZ
+
+	}
+
+	provinces = {
+		1593 4599 7477 7563 7635 8099 10359 10510 12324 12333 12359 12491 14704 14705 18615 
+	}
+	manpower = 931458
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+
+	local_supplies = 4.0 
+	
+}

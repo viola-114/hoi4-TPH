@@ -1,0 +1,20 @@
+state = {
+	id = 1173
+	name = "STATE_1173"
+
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = ISR
+		add_core_of = SWO
+
+		victory_points = {
+			1086 3 # Jerusalem
+		}
+	}
+	provinces = { 1086 }
+}

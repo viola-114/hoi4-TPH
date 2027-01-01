@@ -1,0 +1,31 @@
+state = {
+	id = 1035
+	name = "STATE_1035"
+
+	provinces = {
+		4619 19912 12467 19924 13869 16932 19897 1036 7637 19847 10462 7167 19846 7625 19833 19861 19854 19893 19618 19827 1612 4130
+	}
+	manpower = 1
+	state_category = large_city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			19897 10 # 武昌
+		}
+		victory_points = {
+			12467 5 # 汉阳
+		}
+		victory_points = {
+			19847 3 # 黄州
+		}
+		victory_points = {
+			19861 3 # 承天
+		}
+	}
+}

@@ -1,0 +1,26 @@
+state = {
+	id = 1010
+	name = "STATE_1010"
+	state_category = rural
+	manpower = 479801
+
+	resources = {
+		oil = 3
+	}
+
+	history = {
+		owner =  NAJ
+		add_core_of =  SWO
+		
+		victory_points =  {
+			12413 1 # Rumadiyah
+		}
+	}
+
+	provinces = {
+		4951 15755 16301 16304 16309 16300 16299 1631 16302 16298 16303 16297 12839 12413
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

@@ -1,0 +1,11 @@
+characters={
+
+	Louis_13={
+		name = Louis_13
+		country_leader = {
+			ideology = despotism_sub
+			traits = {  }
+			expire = "1965.1.1.1"
+		}
+	}
+}

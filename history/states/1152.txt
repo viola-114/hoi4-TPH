@@ -1,0 +1,28 @@
+state = {
+	id = 1152
+	name = "STATE_1152"
+
+	provinces = {
+		19594 1053 10112 4081 11945 9942 4183 7199 19531 12030 19607 19599 10057 7172 4083
+	}
+	manpower = 1
+	state_category = town
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			9942 5 # 赣州
+		}
+		victory_points = {
+			10057 5 # 吉安
+		}
+		victory_points = {
+			4183 2 # 南安
+		}
+	}
+}

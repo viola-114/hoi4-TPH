@@ -1,0 +1,61 @@
+state = {
+	id = 1044
+	name = "STATE_1044"
+	manpower = 1010300
+	state_category = pastoral
+
+	history = {
+
+		owner =  MIN
+		add_core_of =  MIN
+		add_core_of =  MIN
+		add_core_of =  MIN
+
+		buildings = {
+			infrastructure = 1
+		}
+
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				MIN  = { transfer_state = PREV }
+				add_core_of =  MIN
+				remove_core_of =  MIN
+			}
+		}
+
+		1938.10.25 = {
+			if = {
+				limit = {
+					MIN  = {
+						has_dlc = "Waking the Tiger" 
+					}
+				}
+				MIN  = {
+					transfer_state = PREV
+				}
+			}
+		}
+	
+		victory_points = {
+			12327 5 # 凉州
+		}
+		victory_points = {
+			12776 2 # 镇番
+		}
+		victory_points = {
+			5057 1 # 古浪
+		}
+	}
+
+	provinces = {
+		1630 5031 5057 5100 12327 12776 16844 16857
+	}
+	
+	buildings_max_level_factor = 1.000
+	
+
+	local_supplies = 0.0 
+}

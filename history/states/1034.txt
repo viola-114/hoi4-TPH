@@ -1,0 +1,28 @@
+state = {
+	id = 1034
+	name = "STATE_1034"
+
+	provinces = {
+		19849 11933 4114 19917 7092 1188 1169 12062 9070 4093 4190 17220 19807
+	}
+	manpower = 1
+	state_category = large_city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			4190 5 # 真定
+		}
+		victory_points = {
+			12062 3 # 顺德
+		}
+		victory_points = {
+			19849 3 # 大名
+		}
+	}
+}

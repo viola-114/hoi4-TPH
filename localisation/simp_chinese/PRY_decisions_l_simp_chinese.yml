@@ -1,0 +1,25 @@
+﻿l_simp_chinese:
+ PRY_YIN: "驱逐郑匪"
+ PRY_YIN_desc: "郑和远在这片土地上的统治结束了"
+ PRY_YSA: "收拾叛徒"
+ PRY_YSA_desc: "该死的普韦布洛"
+ one_YIN: "殷洲事务"
+ PRY_NEW_guo: "成立殷地人民共和国"
+ PRY_NEW_guo_desc: "为殷地安人欢呼吧！"
+ ESAT_GO: "东进运动"
+ GOGOGOESAT: "向[FROM.GetName]前进"
+ GOGOGOESAT_desc: "科潘同志号召我们：把革命的火种播撒过去！在[FROM.GetName]的荒野与城镇中，将那些被遗弃的土地重新交还给殷地安人民，建立我们自己的殷地安祖国！"
+ expanding: "正在向东进军"
+ NEW_PRY: "我们已经独立"
+ dangpai_desc:"旧殖民地绞索断裂后的§R共和国§!并未迎来真正的平静，随着§Y第一届殷地安人民大会§!的结束，§8四§!§3股§!§O势§!§6力§!围绕着国家未来的道路展开了激烈的博弈\n\n§8民族解放运动§!：激进的殷地安民间集团，坚定的血债血偿支持者，对非殷地安种族抱有强烈的敌意，希望以§Y排外动员§!和§Y军事狂热§!重塑殷地安人的脊梁\n\n§3和平发展路线§!：党内的温和官员与旧改良派，主张§Y对内妥协、法治秩序与外交谈判§!，他们试图用和平的框架§Y约束枪杆子，缓和内部仇恨§!，常被激进者视作对民族的软弱与背叛\n\n§O日月工人阵线§!：多为移民后代所生的§Y底层混血劳工§!，是共和国§Y工厂与田野的支柱§!，渴望寻求承认其群体力量的平等地位，保障面包与尊严，坚决反对共和国内部的§8极端排外歧视§!\n\n§6天主协同教会§!：西洋国商团、传教士与政治顾问的§Y利益代言人§!，主张保护私有资本、维持海外贸易与务实路线，他们在共和国内部的§R红色浪潮§!中如履薄冰，最好随时准备为自己留好最后一条退路......\n\n每一分影响力的倾斜，都将决定这个新生共和国是走向§R大同§!、§g军国§!，还是在可能的§L第二次内战§!中彻底撕裂......"
+ decision_cost_CP_100:0 "国家动力: £active_button [?national_drive|0]"
+ decision_cost_CP_110:0 "£active_button §Y10§!"
+ decision_cost_CP_110_blocked:0 "£active_button §R10§!"
+ decision_cost_CP_110_tooltip:0 "需要 £active_button §Y10§! 点国家动力"
+ decision_cost_CP_200:0 "§Y影响力:[?anasaqi_influence|0]§!"
+ decision_cost_CP_210:0 "§Y影响力:[?puweibuluo_influence|0]§!"
+ decision_cost_CP_220:0 "§Y影响力:[?limazi_influence|0]§!"
+ decision_cost_CP_230:0 "§Y影响力:[?yangren_influence|0]§!"
+
+
+

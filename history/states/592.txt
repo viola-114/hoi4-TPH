@@ -1,0 +1,22 @@
+state = {
+	id = 592
+	name = "STATE_592"
+
+	provinces = {
+		11916
+	}
+	manpower = 1
+	state_category = metropolis
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			11916 5 # 中都
+		}
+	}
+}

@@ -1,0 +1,12 @@
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 10000
+}
+
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_oob = ZHAZHASHI_1145
+
+capital = 830

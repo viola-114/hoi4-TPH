@@ -1,0 +1,24 @@
+NRM_fp1 = {
+	name = "MAN_fp01"
+	desc = "MAN_fp01_desc"
+	allowed = {
+		original_tag = MAN
+	}
+	enable = {
+		tag = MAN
+		has_focus_tree = MAN_focustree_A
+	}
+	abort = {
+		not = {
+			has_focus_tree = MAN_focustree_A
+		}
+	}
+	ai_national_focuses = {
+		MAN_focus_revolution_st
+		MAN_focus_anon
+		MAN_focus_FINDTIB
+		MAN_focus_WARTOMIN
+		MAN_focus_ZHENGHE
+	}
+	
+}

@@ -1,0 +1,25 @@
+state={
+	id=903
+	name="STATE_903"
+	manpower = 610560
+	state_category = pastoral
+
+	history={
+		owner =  SCS
+		buildings = {
+			infrastructure = 1
+
+		}
+		
+		add_core_of =  KEN
+		add_core_of =  KEN
+
+	}
+
+	provinces={
+		2066 8133 13948 13959 
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

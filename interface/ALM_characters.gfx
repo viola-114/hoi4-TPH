@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_ALM_aermageluo
+		texturefile = "gfx/leaders/ALM/portrait_ALM_aermageluo.png"
+	}
+}

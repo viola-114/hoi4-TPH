@@ -1,0 +1,36 @@
+state = {
+	id = 749
+	name = "STATE_749"
+
+	provinces = {
+		11913 19853 1099 19872
+	}
+	manpower = 1
+	state_category = metropolis
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+
+		buildings = {
+			11913 = {
+							landmark_nanjing_presidential_palace = {
+								level = 1
+								allowed = {
+									has_dlc = "No Compromise, No Surrender"
+								}
+							}
+			}
+		}
+	
+		victory_points = {
+			11913 20 # 南京
+		}
+		victory_points = {
+			19853 3 # 江宁
+		}
+	}
+}

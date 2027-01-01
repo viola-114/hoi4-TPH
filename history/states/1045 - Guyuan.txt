@@ -1,0 +1,64 @@
+state = {
+	id = 1045
+	name = "STATE_1045"
+	manpower = 1105400
+	state_category = rural
+	resources = {
+		tungsten = 1
+	}
+
+	history = {
+		owner =  MIN
+		add_core_of =  MIN
+		add_core_of =  MIN
+		add_core_of =  MIN
+
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+		}
+
+
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				MIN  = { transfer_state = PREV }
+				add_core_of =  MIN
+				remove_core_of =  MIN
+			}
+		}
+
+		1938.10.25 = {
+			if = {
+				limit = {
+					MIN  = {
+						has_dlc = "Waking the Tiger"
+					}
+
+				}
+				MIN  = {
+					transfer_state = PREV
+
+				}
+			}
+		}
+	
+		victory_points = {
+			16476 5 # 固原
+		}
+		victory_points = {
+			7511 1 # 海原
+		}
+	}
+
+	provinces = {
+		7511 16476
+	}
+	
+	buildings_max_level_factor = 1.000
+	
+
+	local_supplies = 0.0 
+}

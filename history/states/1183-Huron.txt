@@ -1,0 +1,28 @@
+state = {
+    id = 1183
+    name = "STATE_1183" # Huron
+    manpower = 432787
+    
+    state_category = rural
+    
+    history = {
+        owner = HUR
+
+        buildings = {
+            infrastructure = 1
+            arms_factory = 0
+            industrial_complex = 0
+            air_base = 0
+        }
+        victory_points = {
+            3775 10 # Toronto
+        }
+        add_core_of = HUR
+    }
+
+    provinces = {
+        11725 3763 774 9743 6607 779 6610 3775 6797 9583 722 11695 9711 15726
+    }
+
+    local_supplies = 0.0
+}

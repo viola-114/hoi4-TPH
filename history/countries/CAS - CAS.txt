@@ -1,0 +1,14 @@
+capital = 685
+set_research_slots = 3
+set_stability = 0.88
+set_war_support = 0.9
+set_politics = {
+	ruling_party = reactionism
+}
+set_popularities = {
+	reactionism = 89
+	Despotism = 11
+}
+recruit_character = CAS_weila
+add_ideas = { limited_conscription }
+set_oob = ZHAZHASHI_1145

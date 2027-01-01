@@ -1,0 +1,263 @@
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 10000
+}
+
+capital = 1035
+
+# Starting tech
+# 基础火炮科技：解锁 artillery_equipment_1，让 OOB 里的 artillery 营有装备可用
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	tech_support = 1
+	tech_trucks = 1
+}
+recruit_character = MIN_CHONGZHEN
+recruit_character = MIN_TIANQI
+recruit_character = MIN_LIUBU
+recruit_character = MIN_NEIGE
+recruit_character = MIN_DUCHAYUAN
+add_advisor_role = {
+    character = MIN_LIUBU
+    activate = yes
+    advisor = {
+        slot = political_advisor
+        cost = 0
+        idea_token = MIN_LIUBU
+        ledger = civilian
+        traits = { MIN_LIUBU }
+    }
+}
+
+add_advisor_role = {
+    character = MIN_NEIGE
+    activate = yes
+    advisor = {
+        slot = political_advisor
+        cost = 0
+        idea_token = MIN_NEIGE
+        ledger = civilian
+        traits = { MIN_PIAONIPIDA }
+    }
+}
+
+add_advisor_role = {
+    character = MIN_DUCHAYUAN
+    activate = yes
+    advisor = {
+        slot = political_advisor
+        cost = 0
+        idea_token = MIN_DUCHAYUAN
+        ledger = civilian
+        traits = { MIN_BAISI }
+    }
+}
+set_politics = {
+	ruling_party = Despotism 
+	last_election = "1636.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_power_balance = {
+	id = MIN_EMPEROR_OFFICER
+	set_default = yes	# 采用 MIN_EMPEROR_OFFICER.txt 里的 initial_value = 0.25；不写这行默认 no，条会从 0 开始
+}
+set_popularities = {
+	Moderatism = 10
+	Conservatism = 17
+	Despotism = 29
+	reactionism = 26
+	Radicalism = 18
+}
+set_variable = {
+	min_land = 0
+}
+set_oob = MIN_1936
+
+create_faction_from_template = faction_template_The_Great_Ming_Dynasty
+add_to_faction = MON
+add_to_faction = TIB
+add_to_faction = NRM
+add_to_faction = SIK
+add_to_faction = MMF
+add_ideas = {
+	MIN_collapse_tribute
+}
+add_ideas = { MIN_idea_sino_barbarian_discourse }
+add_ideas = { MIN_idea_exhaustion_troops }
+add_ideas = { MIN_idea_factional_strife }
+add_ideas = { MIN_idea_lasting_natural_calamity }
+add_ideas = { MIN_idea_exhausted_people }
+set_autonomy = {
+	target = TIB
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = NRM
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = MON
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = SIK
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = BRM
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = RAJ
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = VIN
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = ESI
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = MSI
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = WSI
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = KAZ
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = KOR
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = OPS
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = INS
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = AST
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = UKR
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = SEE
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = PER
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = ISR
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = RCP
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = YEM
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = ANR
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = KEN
+	autonomy_state = autonomy_supervised_state
+}
+set_autonomy = {
+	target = SAF
+	autonomy_state = autonomy_supervised_state
+}
+SIK = {
+	set_cosmetic_tag = SIK_OFMIN
+}
+TIB = {
+	set_cosmetic_tag = TIB_OFMIN
+}
+NRM = {
+	set_cosmetic_tag = NRM_OFMIN
+}
+MON = {
+	set_cosmetic_tag = MON_OFMIN
+}
+KOR = {
+	set_cosmetic_tag = KOR_OFMIN
+}
+VIN = {
+	set_cosmetic_tag = VIN_OFMIN
+}
+BRM = {
+	set_cosmetic_tag = BRM_OFMIN
+}
+INS = {
+	set_cosmetic_tag = INS_OFMIN
+}
+OPS = {
+	set_cosmetic_tag = OPS_OFMIN
+}
+RAJ = {
+	set_cosmetic_tag = RAJ_OFMIN
+}
+AST = {
+	set_cosmetic_tag = AST_OFMIN
+}
+WSI = {
+	set_cosmetic_tag = WSI_OFMIN
+}
+MSI = {
+	set_cosmetic_tag = MSI_OFMIN
+}
+ESI = {
+	set_cosmetic_tag = ESI_OFMIN
+}
+SEE = {
+	set_cosmetic_tag = SEE_OFMIN
+}
+SAM = {
+	set_cosmetic_tag = SAM_OFMIN
+}
+KAZ = {
+	set_cosmetic_tag = KAZ_OFMIN
+}
+
+UKR = {
+	set_cosmetic_tag = UKR_OFMIN
+}
+PER = {
+	set_cosmetic_tag = PER_OFMIN
+}
+RCP = {
+	set_cosmetic_tag = RCP_OFMIN
+}
+ISR = {
+	set_cosmetic_tag = ISR_OFMIN
+}
+YEM = {
+	set_cosmetic_tag = YEM_OFMIN
+}
+KEN = {
+	set_cosmetic_tag = KEN_OFMIN
+}
+SAF = {
+	set_cosmetic_tag = SAF_OFMIN
+}
+set_stability = 0.5
+set_war_support = 0.5
+set_research_slots = 4

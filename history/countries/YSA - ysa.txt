@@ -1,0 +1,20 @@
+# PRY history overrides · emitted by 何梓彤漂亮漂亮love export
+# Filename idiom `PRY - z<modname>.txt` · loads after vanilla `PRY - <Name>.txt`(z > U/G/F/etc 字母序覆盖)
+
+recruit_character = puweibuluo
+
+set_politics = {
+	ruling_party = Conservatism
+	elections_allowed = no
+}
+
+set_popularities = {
+	Conservatism = 92
+	Moderatism = 8
+}
+oob = "YSA_spawn" 
+
+set_oob = ZHAZHASHI_1145
+set_stability = 0.23
+set_war_support = 0.88
+set_research_slots = 1

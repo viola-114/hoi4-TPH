@@ -1,0 +1,59 @@
+add_namespace = YDA_START
+country_event = {
+	id = YDA_START.1
+	title = YDA_START.1.t
+	desc = YDA_START.1.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = YDA_START.1.a
+	}
+	immediate = { 
+        YDA = { 
+            transfer_state = 477 
+            declare_war_on = { 
+                target = AZT 
+                type = annex_everything 
+            } 
+            load_oob = "YDA_AZT" 
+        } 
+        AZT = { 
+            set_province_controller = 443
+            set_province_controller = 7490
+            set_province_controller = 8079
+            set_province_controller = 8089
+            set_province_controller = 10732
+            set_province_controller = 10889
+            set_province_controller = 14487
+            set_province_controller = 14488
+            set_province_controller = 14496
+            set_province_controller = 14499
+            set_province_controller = 14507
+            set_province_controller = 14513
+            set_province_controller = 16886
+            set_province_controller = 16895
+            set_province_controller = 16961
+            set_province_controller = 17134
+            set_province_controller = 17311
+            set_province_controller = 17325
+        }
+        every_country = { news_event = { id = "YDA_START.2" } }
+    }
+	hidden = yes
+}
+news_event = {
+	id = YDA_START.2
+	title = YDA_START.2.t
+	desc = YDA_START.2.d
+	picture = GFX_news_event_generic_read_write 
+	is_triggered_only = yes
+	option = {
+		name = YDA_START.2.a
+        trigger = { TAG = YDA } 
+
+	}
+    option = {
+		name = YDA_START.2.b
+        trigger = { NOT = { TAG = YDA } }
+	}
+}

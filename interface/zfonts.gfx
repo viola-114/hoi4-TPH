@@ -1,0 +1,24 @@
+bitmapfonts = {
+    bitmapfont = {
+        name = "tahoma_60"
+        fontfiles = {
+            "gfx/fonts/mapfont_chn_00"
+            "gfx/fonts/mapfont_chn_01"
+            "gfx/fonts/mapfont_chn_02" 
+            "gfx/fonts/mapfont_chn_03"
+            "gfx/fonts/mapfont_chn_04"                                   
+            "gfx/fonts/mapfont_chn_05"
+            "gfx/fonts/mapfont_chn_06"
+            "gfx/fonts/mapfont_chn_07"
+            "gfx/fonts/mapfont_chn_08"
+            "gfx/fonts/mapfont_chn_09"
+            "gfx/fonts/mapfont_chn_10"
+            "gfx/fonts/mapfont_chn_11"
+        }
+        color = 0xffffffff
+
+        textcolors = {
+            G = { 0 0 0 }
+        }
+    }
+}

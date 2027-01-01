@@ -1,0 +1,20 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			ENG = {
+				country_event = {
+					id = civil_war.1	
+					days = 67
+				}
+			}
+			
+			POR = {
+				country_event = {
+					id = civil_war.2	
+					days = 200
+				}
+			}
+		}
+	}
+}
+

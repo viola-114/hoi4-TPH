@@ -1,0 +1,11 @@
+capital = 113 
+set_oob = ZHAZHASHI_1145
+recruit_character = Thomas_Winterbottom
+set_politics = { ruling_party = Despotism last_election = "1636.1.1" election_frequency = 48 }
+set_popularities = { Despotism = 50 Conservatism = 25 reactionism = 25 }
+set_stability = 0.25
+set_war_support = 0
+set_research_slots = 3
+add_ideas = { Bound_emerald_land }
+add_ideas = { agricultural_society }
+add_ideas = { Comprehensive_rectification }

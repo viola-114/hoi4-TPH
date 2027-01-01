@@ -1,0 +1,38 @@
+
+state={
+	id=983
+	name="STATE_983" #
+	manpower = 1697161 
+	
+	state_category = rural
+	
+	resources={
+
+	}
+
+	history={
+		owner =  BIJ
+		add_core_of =  SWO
+		buildings = {
+			infrastructure = 1 #was: 5
+			7244 = {
+				naval_base = 1
+			}
+		}
+
+		victory_points = {
+			12295 2 # Kolhapur
+		}
+
+		victory_points = {
+			7244 1
+		}
+		add_core_of = BIJ
+	}
+
+	provinces={
+		4278 4291 4395 7250 12105 12208 12295 16086 16092 19001 10799 7395 7244 18874 1359 7411 10259 16093 5104 19003 
+	}
+
+	local_supplies=0.0 
+}

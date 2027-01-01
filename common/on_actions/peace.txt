@@ -1,0 +1,457 @@
+on_actions = {
+    on_capitulation = {
+        effect = {
+			if = {
+				limit = {
+					tag = PRS
+					FROM = {
+						exists = yes
+						original_tag = MIN
+					}
+				}
+				MIN = {
+					white_peace = {
+						tag = PRS
+						message = PEACE_TEXT_MIN_PRS_A
+					}
+					annex_country = {
+						target = PRS
+					}
+					set_country_flag = MING_SOLVE_LEE_CRISIS
+				}
+			}
+			if = {
+				limit = {
+					tag = RAJ
+				}
+				FROM = {
+					exists = yes
+					original_tag = MIN
+				}
+				MIN = {
+					white_peace = {
+						tag = RAJ
+						message = PEACE_TEXT_MIN_JJS
+					}
+					annex_country = {
+						target = RAJ
+					}
+				}
+			}
+			if = {
+				limit = {
+					tag = VIN
+				}
+				FROM = {
+					exists = yes
+					original_tag = MIN
+				}
+				MIN = {
+					white_peace = {
+						tag = VIN
+						message = PEACE_TEXT_MIN_JJS
+					}
+					annex_country = {
+						target = VIN
+					}
+				}
+			}
+			if = {
+				limit = {
+					tag = INS
+				}
+				FROM = {
+					exists = yes
+					original_tag = MIN
+				}
+				MIN = {
+					white_peace = {
+						tag = INS
+						message = PEACE_TEXT_MIN_JJS
+					}
+					annex_country = {
+						target = INS
+					}
+				}
+			}
+			if = {
+				limit = {
+					tag = AST
+				}
+				FROM = {
+					exists = yes
+					original_tag = MIN
+				}
+				MIN = {
+					white_peace = {
+						tag = AST
+						message = PEACE_TEXT_MIN_JJS
+					}
+					annex_country = {
+						target = AST
+					}
+				}
+			}
+            if = {
+                limit = {
+                    tag = YIN 
+                    FROM = { exists = yes original_tag = PRY } 
+                }
+                PRY = {
+                    annex_country = { target = YIN }
+                }
+            }
+			if = {
+                limit = {
+                    tag = YIN 
+                    FROM = { exists = yes original_tag = YSA } 
+                }
+                YSA = {
+                    annex_country = { target = YIN }
+                }
+            }
+			if = {
+                limit = {
+                    tag = PRY 
+                    FROM = { exists = yes original_tag = YIN } 
+                }
+                YIN = {
+                    annex_country = { target = PRY }
+                }
+            }
+			if = {
+                limit = {
+                    tag = PRY 
+                    FROM = { exists = yes original_tag = YSA } 
+                }
+                YSA = {
+                    annex_country = { target = PRY }
+                }
+            }
+			if = {
+                limit = {
+                    tag = YSA 
+                    FROM = { exists = yes original_tag = YIN } 
+                }
+                YIN = {
+                    annex_country = { target = YSA }
+                }
+            }
+			if = {
+                limit = {
+                    tag = YSA 
+                    FROM = { exists = yes original_tag = PRY } 
+                }
+                PRY = {
+                    annex_country = { target = YSA }
+                }
+            }
+			if = {
+				limit = {
+					tag = ADU
+					FROM = { exists = yes original_tag = POR }
+				}
+				ADU = {
+					remove_state_core = 165
+					remove_state_core = 166
+					remove_state_core = 167
+					remove_state_core = 168
+					remove_state_core = 169
+					remove_state_core = 171
+					remove_state_core = 172
+					remove_state_core = 173
+					remove_state_core = 174
+					remove_state_core = 175
+					remove_state_core = 176
+					remove_state_core = 177
+					remove_state_core = 178
+					remove_state_core = 179
+					remove_state_core = 180
+					remove_state_core = 181
+					remove_state_core = 182
+					remove_state_core = 183
+					remove_state_core = 184
+					remove_state_core = 185
+					remove_state_core = 186
+					remove_state_core = 187
+					remove_state_core = 188
+					remove_state_core = 189
+					remove_state_core = 190
+					remove_state_core = 191
+					remove_state_core = 192
+					remove_state_core = 193
+					remove_state_core = 194
+					remove_state_core = 195
+					remove_state_core = 196
+					remove_state_core = 197
+					remove_state_core = 198
+					remove_state_core = 199
+					remove_state_core = 200
+					remove_state_core = 201
+					remove_state_core = 202
+					remove_state_core = 203
+					remove_state_core = 204
+					remove_state_core = 789
+					remove_state_core = 793
+					remove_state_core = 794
+				}
+				POR = { annex_country = { target = ADU } }
+			}
+			if = {
+				limit = {
+					tag = VAL
+					FROM = { exists = yes original_tag = POR }
+				}
+				VAL = {
+					remove_state_core = 165
+					remove_state_core = 166
+					remove_state_core = 167
+					remove_state_core = 168
+					remove_state_core = 169
+					remove_state_core = 171
+					remove_state_core = 172
+					remove_state_core = 173
+					remove_state_core = 174
+					remove_state_core = 175
+					remove_state_core = 176
+					remove_state_core = 177
+					remove_state_core = 178
+					remove_state_core = 179
+					remove_state_core = 180
+					remove_state_core = 181
+					remove_state_core = 182
+					remove_state_core = 183
+					remove_state_core = 184
+					remove_state_core = 185
+					remove_state_core = 186
+					remove_state_core = 187
+					remove_state_core = 188
+					remove_state_core = 189
+					remove_state_core = 190
+					remove_state_core = 191
+					remove_state_core = 192
+					remove_state_core = 193
+					remove_state_core = 194
+					remove_state_core = 195
+					remove_state_core = 196
+					remove_state_core = 197
+					remove_state_core = 198
+					remove_state_core = 199
+					remove_state_core = 200
+					remove_state_core = 201
+					remove_state_core = 202
+					remove_state_core = 203
+					remove_state_core = 204
+					remove_state_core = 789
+					remove_state_core = 793
+					remove_state_core = 794
+				}
+				POR = { annex_country = { target = VAL } }
+			}
+			if = {
+				limit = {
+					tag = POR
+					FROM = { exists = yes original_tag = ADU }
+				}
+				POR = {
+					remove_state_core = 165
+					remove_state_core = 166
+					remove_state_core = 167
+					remove_state_core = 168
+					remove_state_core = 169
+					remove_state_core = 171
+					remove_state_core = 172
+					remove_state_core = 173
+					remove_state_core = 174
+					remove_state_core = 175
+					remove_state_core = 176
+					remove_state_core = 177
+					remove_state_core = 178
+					remove_state_core = 179
+					remove_state_core = 180
+					remove_state_core = 181
+					remove_state_core = 182
+					remove_state_core = 183
+					remove_state_core = 184
+					remove_state_core = 185
+					remove_state_core = 186
+					remove_state_core = 187
+					remove_state_core = 188
+					remove_state_core = 189
+					remove_state_core = 190
+					remove_state_core = 191
+					remove_state_core = 192
+					remove_state_core = 193
+					remove_state_core = 194
+					remove_state_core = 195
+					remove_state_core = 196
+					remove_state_core = 197
+					remove_state_core = 198
+					remove_state_core = 199
+					remove_state_core = 200
+					remove_state_core = 201
+					remove_state_core = 202
+					remove_state_core = 203
+					remove_state_core = 204
+					remove_state_core = 789
+					remove_state_core = 793
+					remove_state_core = 794
+				}
+				ADU = { annex_country = { target = POR } }
+			}
+			if = {
+				limit = {
+					tag = VAL
+					FROM = { exists = yes original_tag = ADU }
+				}
+				VAL = {
+					remove_state_core = 165
+					remove_state_core = 166
+					remove_state_core = 167
+					remove_state_core = 168
+					remove_state_core = 169
+					remove_state_core = 171
+					remove_state_core = 172
+					remove_state_core = 173
+					remove_state_core = 174
+					remove_state_core = 175
+					remove_state_core = 176
+					remove_state_core = 177
+					remove_state_core = 178
+					remove_state_core = 179
+					remove_state_core = 180
+					remove_state_core = 181
+					remove_state_core = 182
+					remove_state_core = 183
+					remove_state_core = 184
+					remove_state_core = 185
+					remove_state_core = 186
+					remove_state_core = 187
+					remove_state_core = 188
+					remove_state_core = 189
+					remove_state_core = 190
+					remove_state_core = 191
+					remove_state_core = 192
+					remove_state_core = 193
+					remove_state_core = 194
+					remove_state_core = 195
+					remove_state_core = 196
+					remove_state_core = 197
+					remove_state_core = 198
+					remove_state_core = 199
+					remove_state_core = 200
+					remove_state_core = 201
+					remove_state_core = 202
+					remove_state_core = 203
+					remove_state_core = 204
+					remove_state_core = 789
+					remove_state_core = 793
+					remove_state_core = 794
+				}
+				ADU = { annex_country = { target = VAL } }
+			}
+			if = {
+				limit = {
+					tag = POR
+					FROM = { exists = yes original_tag = VAL }
+				}
+				POR = {
+					remove_state_core = 165
+					remove_state_core = 166
+					remove_state_core = 167
+					remove_state_core = 168
+					remove_state_core = 169
+					remove_state_core = 171
+					remove_state_core = 172
+					remove_state_core = 173
+					remove_state_core = 174
+					remove_state_core = 175
+					remove_state_core = 176
+					remove_state_core = 177
+					remove_state_core = 178
+					remove_state_core = 179
+					remove_state_core = 180
+					remove_state_core = 181
+					remove_state_core = 182
+					remove_state_core = 183
+					remove_state_core = 184
+					remove_state_core = 185
+					remove_state_core = 186
+					remove_state_core = 187
+					remove_state_core = 188
+					remove_state_core = 189
+					remove_state_core = 190
+					remove_state_core = 191
+					remove_state_core = 192
+					remove_state_core = 193
+					remove_state_core = 194
+					remove_state_core = 195
+					remove_state_core = 196
+					remove_state_core = 197
+					remove_state_core = 198
+					remove_state_core = 199
+					remove_state_core = 200
+					remove_state_core = 201
+					remove_state_core = 202
+					remove_state_core = 203
+					remove_state_core = 204
+					remove_state_core = 789
+					remove_state_core = 793
+					remove_state_core = 794
+				}
+				VAL = { annex_country = { target = POR } }
+			}
+			if = {
+				limit = {
+					tag = ADU
+					FROM = { exists = yes original_tag = VAL }
+				}
+				ADU = {
+					remove_state_core = 165
+					remove_state_core = 166
+					remove_state_core = 167
+					remove_state_core = 168
+					remove_state_core = 169
+					remove_state_core = 171
+					remove_state_core = 172
+					remove_state_core = 173
+					remove_state_core = 174
+					remove_state_core = 175
+					remove_state_core = 176
+					remove_state_core = 177
+					remove_state_core = 178
+					remove_state_core = 179
+					remove_state_core = 180
+					remove_state_core = 181
+					remove_state_core = 182
+					remove_state_core = 183
+					remove_state_core = 184
+					remove_state_core = 185
+					remove_state_core = 186
+					remove_state_core = 187
+					remove_state_core = 188
+					remove_state_core = 189
+					remove_state_core = 190
+					remove_state_core = 191
+					remove_state_core = 192
+					remove_state_core = 193
+					remove_state_core = 194
+					remove_state_core = 195
+					remove_state_core = 196
+					remove_state_core = 197
+					remove_state_core = 198
+					remove_state_core = 199
+					remove_state_core = 200
+					remove_state_core = 201
+					remove_state_core = 202
+					remove_state_core = 203
+					remove_state_core = 204
+					remove_state_core = 789
+					remove_state_core = 793
+					remove_state_core = 794
+				}
+				VAL = { annex_country = { target = ADU } }
+			}
+        }
+    }
+}

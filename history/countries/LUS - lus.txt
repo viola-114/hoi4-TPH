@@ -1,0 +1,23 @@
+# LUS history overrides · emitted by 殷洲内容 export
+# Filename idiom `LUS - z<modname>.txt` · loads after vanilla `LUS - <Name>.txt`(z > U/G/F/etc 字母序覆盖)
+
+recruit_character = LUS_bulagan
+
+capital = 501
+
+set_politics = {
+	ruling_party = Despotism
+	elections_allowed = no
+}
+
+set_popularities = {
+	Moderatism = 9
+	Radicalism = 0
+	Despotism = 91
+
+}
+
+set_oob = ZHAZHASHI_1145
+set_stability = 0.89
+set_war_support = 0.79
+set_research_slots = 2

@@ -1,0 +1,44 @@
+state={
+	id=261
+	name="STATE_261"
+	resources={
+		steel=28 # was: 48.000
+		aluminium=9 # was: 16.000
+		coal = 13 # initial distribution = with infra 46.8 / 1280 total
+	}
+	
+	state_category = metropolis
+
+	history={
+		owner =  IRO
+		buildings = {
+			infrastructure = 4 #was: 7
+			arms_factory = 1
+			industrial_complex = 6
+
+		}
+		victory_points = {
+			6855 5 
+		}
+		victory_points = {
+			6890 10 
+		}
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 7
+
+			}
+
+		}
+
+		add_core_of = IRO
+	}
+
+	provinces={
+		659 882 3685 3853 4442 6855 6874 6890 9808 9825 11760 13154
+	}
+	manpower=6646694
+	buildings_max_level_factor=1.000
+
+	local_supplies=11.0 
+}

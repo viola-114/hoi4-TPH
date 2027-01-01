@@ -1,0 +1,39 @@
+state={
+	id=1158
+	name="STATE_1158"
+	manpower=5367
+	state_category = small_island
+
+	history={
+		owner =  NAJ
+		buildings = {
+			infrastructure = 1
+			13048 = {
+				naval_base = 1
+			}
+			13049 = {
+				naval_base = 1
+			}
+			13053 = {
+				naval_base = 1
+			}
+			#
+			19958 = {
+				naval_base = 1
+			}
+			19984 = {
+				naval_base = 1
+			}
+			19997 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = YEM
+	}
+	
+	provinces={
+		2048 8108
+	}
+
+	local_supplies=0.0 
+}

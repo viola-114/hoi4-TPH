@@ -1,0 +1,23 @@
+scripted_gui = {
+	# 复现 2026-11-01 的写法：三个实例共用同一个 window_name，分别挂三个内置 token
+	SWO_Anarchy_GUI = {
+		context_type = selected_country_context
+		parent_window_token = selected_country_view
+		window_name = "SWO_Anarchy_Container"
+		visible = { SWO_is_anarchy_visible = yes }
+	}
+
+	SWO_Anarchy_GUI_Diplo = {
+		context_type = selected_country_context
+		parent_window_token = selected_country_view_diplomacy
+		window_name = "SWO_Anarchy_Container"
+		visible = { SWO_is_anarchy_visible = yes }
+	}
+
+	SWO_Anarchy_GUI_Info = {
+		context_type = selected_country_context
+		parent_window_token = selected_country_view_info
+		window_name = "SWO_Anarchy_Container"
+		visible = { SWO_is_anarchy_visible = yes }
+	}
+}

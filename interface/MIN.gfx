@@ -1,0 +1,34 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_MIN_imperial_court_background"
+        texturefile = "gfx/MIN/GFX_MIN_imperial_court_background.png"
+    }
+    spriteType = {
+        name = "GFX_MIN_ch_ZhuYoujian"
+        texturefile = "gfx/MIN/GFX_MIN_ch_ZhuYoujian.jpg"
+    }
+    spriteType = {
+        name = "GFX_MIN_ch_WenTiren"
+        texturefile = "gfx/MIN/GFX_MIN_ch_WenTiren.png"
+    }
+    spriteType = {
+        name = "GFX_MIN_ch_GaoPanlong"
+        texturefile = "gfx/MIN/GFX_MIN_ch_GaoPanlong.png"
+    }
+    spriteType = {
+        name = "GFX_MIN_ch_WeiZhongxian"
+        texturefile = "gfx/MIN/GFX_MIN_ch_WeiZhongxian.png"
+    }
+    spriteType = {
+        name = "GFX_MIN_court_background_03"
+        texturefile = "gfx/MIN/GFX_MIN_court_background_03.png"
+    }
+    spriteType = {
+        name = "GFX_MIN_court_buttom_A"
+        texturefile = "gfx/MIN/GFX_MIN_court_buttom_A.jpg"
+    }
+    spriteType = {
+        name = "GFX_MIN_ZhuYouxiao"
+        texturefile = "gfx/MIN/GFX_MIN_ZhuYouxiao.png"
+    }
+}

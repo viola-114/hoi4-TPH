@@ -1,0 +1,41 @@
+state = {
+	id = 993
+	name = "STATE_993"
+
+	provinces = {
+		19474 3830 3900 1052 19913 14625 9905 19538
+	}
+	manpower = 1
+	state_category = town
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+
+		buildings = {
+			3900 = {
+				naval_base = 2
+				
+				landmark_great_wall_section = {
+					level = 1
+					allowed = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+			}
+		}
+	
+		victory_points = {
+			14625 3 # 山海关
+		}
+		victory_points = {
+			19474 3 # 永平
+		}
+		victory_points = {
+			19538 2 # 喜峰口
+		}
+	}
+}

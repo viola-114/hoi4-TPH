@@ -1,0 +1,25 @@
+spriteTypes = {
+    #就是注册一下图片文件
+	spriteType = {
+		name = "GFX_sp_event_window"
+		textureFile = "gfx/Super_Event_Window.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_event_close_button"
+		textureFile = "gfx/Super_Event_Close_Button.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_sp_event_underlay"
+		textureFile = "gfx/Super_Event_Underlay.dds"
+	}
+    spriteType = {
+        name = "MIN_sp_wrong_nuke"
+        textureFile = "gfx/sp_events/Super_Event_First_Nuke.dds"
+    }
+	spriteType = {
+        name = "YIN_sp_yin_revolution"
+        textureFile = "gfx/sp_events/sp_event_yin_revolution.dds"
+    }
+}

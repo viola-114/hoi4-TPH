@@ -1,0 +1,31 @@
+state = {
+	id = 1150
+	name = "STATE_1150"
+
+	provinces = {
+		19517 9006 7571 1575 7208 1034 19736 19738 1458 1531 19791 4538 10421 4174 4634 19511 1180 4606 19297 19606 7074 15569
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			9006 5 # 平阳
+		}
+		victory_points = {
+			10421 3 # 潞安
+		}
+		victory_points = {
+			7208 2 # 绛州
+		}
+		victory_points = {
+			19736 2 # 蒲州
+		}
+	}
+}

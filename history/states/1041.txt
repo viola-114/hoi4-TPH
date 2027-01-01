@@ -1,0 +1,25 @@
+state = {
+	id = 1041
+	name = "STATE_1041"
+
+	provinces = {
+		19908 19448 19453 19444 7097 13143 4156 1448 1640 19875 7101 10517 12483 19829 19885 19477
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			19908 10 # 长沙
+		}
+		victory_points = {
+			7101 3 # 常德
+		}
+	}
+}

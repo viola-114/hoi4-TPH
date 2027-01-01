@@ -1,0 +1,18 @@
+characters = {
+	keerdisi = {
+		name = YDA_keerdisi
+		portraits = { 
+            civilian = { 
+            	large = "GFX_portrait_YDA_keerdisi"
+            } 
+            civilian = {
+				large = "gfx/leaders/YDA/portrait_YDA_keerdisi.png"
+			}
+        }
+		country_leader = {
+			ideology = marxism
+			traits = { inexperienced_socialist legitimate_heir }
+            id = -1
+		}
+	}
+}

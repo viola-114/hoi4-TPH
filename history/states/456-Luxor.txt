@@ -1,0 +1,35 @@
+state = {
+	id = 456
+	name = "STATE_456" # Aswan
+	manpower = 4224516
+	
+	state_category = rural
+	
+	history = {
+		
+		owner =  EGY
+		add_core_of =  SWO
+
+		buildings = {
+			infrastructure = 2
+
+			# Aswan Low Dam
+
+		}
+
+		victory_points = {
+			12071 3 # Luxor
+		}
+
+		victory_points = {
+			11974 1 # Asyut
+		}
+
+
+	}
+	provinces = {
+		7073 7144 11974 12044 12071 15789 15790 15791 15793 18517 18520 10097 12099 17967 1028 15797 18505 1206 15798 
+	}
+
+	local_supplies = 0.0 
+}

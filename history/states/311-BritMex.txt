@@ -1,0 +1,29 @@
+state=
+{
+	id=311
+	name="STATE_311"
+	manpower = 51000
+	
+	state_category = pastoral
+	history=
+	{
+	
+		
+		owner =  CAS
+		victory_points = {
+			2077 1 
+		}
+		buildings = {
+			infrastructure = 2
+			2077 = {
+				naval_base = 1
+			}
+		}
+		controller=CAS
+		add_core_of=SPR
+		add_core_of=CAS
+	}
+	provinces= { 		2077 16165 16166 16167 16168 16169  }
+
+	local_supplies=0.0 
+}

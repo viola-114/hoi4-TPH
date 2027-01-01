@@ -1,0 +1,94 @@
+# 御前会议互动选项：四个派系菜单各有独立条目容器
+# 返回空字符串时，dynamic_lists 丢弃该条目，后续条目自动补位
+defined_text = {
+	name = GetMINCourtOptionEntry1
+	text = {
+		trigger = {
+			check_variable = { v = 101 }
+			check_variable = { global.MIN_court_selected_faction = 1 }
+		}
+		localization_key = "MIN_court_entry_1_101"
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 102 }
+			check_variable = { global.MIN_court_selected_faction = 1 }
+		}
+		localization_key = "MIN_court_entry_1_102"
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 109 }
+			check_variable = { global.MIN_court_selected_faction = 1 }
+				has_country_flag = MIN_court_unlock_demo
+		}
+		localization_key = "MIN_court_entry_1_109"
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetMINCourtOptionEntry2
+	text = {
+		trigger = {
+			check_variable = { v = 201 }
+			check_variable = { global.MIN_court_selected_faction = 2 }
+		}
+		localization_key = "MIN_court_entry_2_201"
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 202 }
+			check_variable = { global.MIN_court_selected_faction = 2 }
+		}
+		localization_key = "MIN_court_entry_2_202"
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetMINCourtOptionEntry3
+	text = {
+		trigger = {
+			check_variable = { v = 301 }
+			check_variable = { global.MIN_court_selected_faction = 3 }
+		}
+		localization_key = "MIN_court_entry_3_301"
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 302 }
+			check_variable = { global.MIN_court_selected_faction = 3 }
+		}
+		localization_key = "MIN_court_entry_3_302"
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetMINCourtOptionEntry4
+	text = {
+		trigger = {
+			check_variable = { v = 401 }
+			check_variable = { global.MIN_court_selected_faction = 4 }
+		}
+		localization_key = "MIN_court_entry_4_401"
+	}
+	text = {
+		trigger = {
+			check_variable = { v = 402 }
+			check_variable = { global.MIN_court_selected_faction = 4 }
+		}
+		localization_key = "MIN_court_entry_4_402"
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = ""
+	}
+}

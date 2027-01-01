@@ -1,0 +1,36 @@
+state = {
+	id = 1162
+	name = "STATE_1162"
+
+	manpower = 1
+	state_category = large_city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = GNA
+		add_core_of = SWO
+
+		victory_points = {
+			6788 10 
+		}
+		buildings = {
+			6788 = {
+			
+				naval_base = 8
+			
+			}
+		}
+		1939.1.1 = {
+			buildings = {
+				6788 = {
+				
+					naval_facility = 1 # Genoa Facilities
+				
+				}
+			}
+		}
+	}
+	provinces = { 11891 14476 15619 13587 6788 14637 13586 }
+}

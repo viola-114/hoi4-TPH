@@ -1,0 +1,36 @@
+
+state={
+	id=212
+	name="STATE_212"
+	manpower = 1814936
+	
+	state_category = large_town
+
+	resources={
+		chromium = 1
+		coal = 2 # initial distribution / 3 total
+	}
+
+	history={
+		owner =  TUR
+		
+		victory_points = { #Stara Zagora
+			6814 3
+		}
+		
+		buildings = {
+			infrastructure = 2
+			arms_factory = 3
+			industrial_complex =2
+			air_base = 2
+		}
+		add_core_of =  BUL
+		add_core_of =  TUR
+	}
+
+	provinces={
+		3937 6952 6982 18189
+	}
+
+	local_supplies=5.0 
+}

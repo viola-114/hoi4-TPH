@@ -1,0 +1,33 @@
+
+state={
+	id=394
+	name="STATE_394"
+	manpower = 2939004
+	state_category = city
+	
+	resources={
+		steel=53 # was: 84
+	}
+
+	history={
+		owner =  INY
+		buildings = {
+			infrastructure = 3 #was: 6
+			industrial_complex = 3
+		}
+		victory_points = {
+			12357 5 
+		}
+
+		add_core_of = INY
+		victory_points = {
+			9450 30.0
+		}
+	}
+
+	provinces={
+		703 926 1560 1760 1849 3699 4029 4166 4738 4834 7776 7829 9657 9678 10341 10526 12357 12456 17292 15731 6737 11589 12312 12368 709 4854 10599 751 5205 15346 9450 13155 13200 13199
+	}
+
+	local_supplies=0.0 
+}

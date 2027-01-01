@@ -1,0 +1,137 @@
+on_actions = {
+    on_capitulation = {
+        effect = {
+            if = {
+                limit = {
+                    tag = YIN 
+                    FROM = { original_tag = PRY } 
+                }
+                PRY = {
+                    annex_country = { target = YIN }
+					white_peace = { tag = YIN }
+                }
+            }
+			if = {
+                limit = {
+                    tag = YIN 
+                    FROM = { original_tag = YSA } 
+                }
+                YSA = {
+                    annex_country = { target = YIN }
+					white_peace = { tag = YIN }
+                }
+            }
+			if = {
+                limit = {
+                    tag = PRY 
+                    FROM = { original_tag = YIN } 
+                }
+                YIN = {
+                    annex_country = { target = PRY }
+					white_peace = { tag = PRY }
+                }
+            }
+			if = {
+                limit = {
+                    tag = PRY 
+                    FROM = { original_tag = YSA } 
+                }
+                YSA = {
+                    annex_country = { target = PRY }
+					white_peace = { tag = PRY }
+                }
+            }
+			if = {
+                limit = {
+                    tag = YSA 
+                    FROM = { original_tag = YIN } 
+                }
+                YIN = {
+                    annex_country = { target = YSA }
+					white_peace = { tag = YSA }
+                }
+            }
+			if = {
+                limit = {
+                    tag = YSA 
+                    FROM = { original_tag = PRY } 
+                }
+                PRY = {
+                    annex_country = { target = YSA }
+					white_peace = { tag = YSA }
+                }
+            }
+			if = {
+                limit = {
+                    tag = AZT 
+                    FROM = { original_tag = YDA } 
+                }
+                YDA = {
+                    annex_country = { target = AZT }
+					white_peace = { tag = AZT }
+					remove_ideas = DIKANG
+					remove_ideas = haodujinjun
+                }
+            }
+			if = {
+                limit = {
+                    tag = FLO
+                }
+				NAR = {
+					white_peace = { tag = FLO }
+					transfer_state = 365
+					remove_ideas = gouyancanchuang
+                }
+                CAB = {
+					white_peace = { tag = FLO }
+					transfer_state = 364
+					transfer_state = 1135
+					transfer_state = 363
+					add_state_core = 364
+					add_state_core = 1135
+					add_state_core = 393
+					remove_ideas = gouyancanchuang
+                }
+				every_country = {
+				    news_event = { 
+				        id = NAR_CAB_GO.2 
+						days = 91
+					    random_days = 14
+				    }
+				}
+				NAR = {
+				    country_event = {
+					    id = NAR_CAB_GO.3
+					    days = 91
+						random_days = 13
+				    }
+				}
+            }
+			if = {
+                limit = {
+                    tag = NAR 
+                    FROM = { original_tag = CAB } 
+                }
+                CAB = {
+                    annex_country = { target = NAR }
+					white_peace = { tag = NAR }
+					add_state_core = 365
+                }
+            }
+			if = {
+                limit = {
+                    tag = CAB 
+                    FROM = { original_tag = NAR } 
+                }
+                NAR = {
+                    annex_country = { target = CAB }
+					white_peace = { tag = CAB }
+					add_state_core = 365
+					add_state_core = 364
+					add_state_core = 1135
+					add_state_core = 393
+                }
+            }
+        }
+    }
+}

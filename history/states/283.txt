@@ -1,0 +1,22 @@
+state = {
+	id = 283
+	name = "STATE_283"
+
+	provinces = {
+		7301
+	}
+	manpower = 1
+	state_category = metropolis
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			7301 10 # 西安
+		}
+	}
+}

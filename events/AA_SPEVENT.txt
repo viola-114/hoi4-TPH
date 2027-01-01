@@ -1,0 +1,28 @@
+add_namespace = spevt
+country_event = {
+	id = spevt.1
+	title = spevt.1.t
+	desc = spevt.1.d
+	is_triggered_only = yes
+	hidden = yes
+	fire_only_once = yes
+	option = {
+		name = spevt.1.a
+		set_global_flag = sp.min.nuke
+		set_global_flag = Super_Event_Visible
+	}
+}
+
+country_event = {
+	id = spevt.2
+	title = spevt.2.t
+	desc = spevt.2.d
+	is_triggered_only = yes
+	hidden = yes
+	fire_only_once = yes
+	option = {
+		name = spevt.2.a
+		set_global_flag = sp.yin.revolution
+		set_global_flag = Super_Event_Visible
+	}
+}

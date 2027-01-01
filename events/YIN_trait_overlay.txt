@@ -1,0 +1,21 @@
+add_namespace = yin_trait_overlay
+
+country_event = {
+	id = yin_trait_overlay.1
+	title = yin_trait_overlay.1.t
+	desc = yin_trait_overlay.1.d
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		YIN = {
+			retire_country_leader = yes
+			create_country_leader = {
+				name = YIN_zhengheyuan
+				desc = YIN_zhengheyuan_desc
+				expire = "1965.1.1"
+				ideology = despotism
+			}
+		}
+	}
+}

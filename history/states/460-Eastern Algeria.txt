@@ -1,0 +1,25 @@
+
+state={
+	id=460
+	name="STATE_460" # Constantine
+	manpower = 2343837
+	
+	state_category = town
+
+	history={
+		owner =  NAF
+		add_core_of =  NAF
+		victory_points = {
+			12051 3 
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		4046 7166 10078 12034 12051 18076 18082 18085 
+	}
+
+	local_supplies=0.0 
+}

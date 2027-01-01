@@ -1,0 +1,9 @@
+set_oob = ZHAZHASHI_1145
+recruit_character = BAY_Maximilian_1
+set_politics = { ruling_party = Despotism last_election = "1636.1.1" election_frequency = 48 }
+set_popularities = { Despotism = 50 reactionism = 40 Conservatism = 5 Moderatism = 3 Radicalism = 1 Revolutionism = 1 }
+set_stability = 0.6
+set_war_support = 0.65
+set_research_slots = 3
+add_ideas = { Fortress_Catholic_church }
+add_ideas = { Member_Imperial_circle }

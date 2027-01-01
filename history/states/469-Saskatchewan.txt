@@ -1,0 +1,29 @@
+state = {
+	id = 469
+	name = "STATE_469"
+	manpower = 800000
+	
+	state_category = rural
+
+	history = {
+
+		owner =  YNT  
+		add_core_of =  YNT
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+
+		victory_points = {
+			4739 2 
+		}
+		
+	}
+
+	provinces = {
+		736 1671  3481 3498  4739 9669   10656  12593  12663 13183 17264 
+	}
+
+	local_supplies = 0.0 
+}

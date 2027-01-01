@@ -1,0 +1,44 @@
+state={
+	id=589
+	name="STATE_589"
+
+	history={
+		owner =  MIN
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+
+		}
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 1
+
+			}
+
+		}
+		add_core_of = SIK
+		add_core_of = MIN
+	
+		victory_points = {
+			4224 5 # 阿拉木图
+		}
+		victory_points = {
+			10619 3 # 阿亚古兹
+		}
+		victory_points = {
+			10550 2 # 塔尔迪库尔干
+		}
+		victory_points = {
+			7795 1 # 阿拉湖
+		}
+	}
+
+	provinces={
+		4651 4845 7795 7856 10547 10550 10619 12529 13148 13149 13197 15808 18988 7711 1840 4224 10146 1591 4773 18818
+	}
+	manpower=535191
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+
+	local_supplies=3.0 
+}

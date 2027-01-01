@@ -1,0 +1,26 @@
+capital = 64
+#set_autonomy = {
+	#target = HAN
+	#autonomy_state = autonomy_supervised_state
+#}
+#set_autonomy = {
+	#target = WUR
+	#autonomy_state = autonomy_supervised_state
+#}
+#set_autonomy = {
+	#target = BAY
+	#autonomy_state = autonomy_supervised_state
+#}
+#set_autonomy = {
+	#target = AUS
+	#autonomy_state = autonomy_supervised_state
+#}
+#set_autonomy = {
+	#target = SIL
+	#autonomy_state = autonomy_supervised_state
+#}
+#set_autonomy = {
+	#target = CZE
+	#autonomy_state = autonomy_supervised_state
+#}
+set_oob = ZHAZHASHI_1145

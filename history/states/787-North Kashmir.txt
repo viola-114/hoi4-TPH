@@ -1,0 +1,23 @@
+state={
+	id=787
+	name="STATE_787" # Northern Kashmir
+	manpower = 1672000
+	
+	state_category = rural
+
+	history={
+		
+		owner =  RAJ
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of =  RAJ
+		add_claim_by =  RAJ
+	}
+
+	provinces={
+		2041 10821 15552 16008 16012
+	}
+
+	local_supplies=0.0 
+}

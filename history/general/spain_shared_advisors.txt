@@ -1,0 +1,1 @@
+# cleared by TPH: 屏蔽原版文件，避免 has_completed_focus / has_idea 刷屏

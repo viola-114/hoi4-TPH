@@ -1,0 +1,33 @@
+on_actions = { 
+
+    on_startup = {
+        effect = {
+            YIN = {
+                set_variable = { national_drive = 25 }
+            }
+        }
+		effect = {
+            PRY = {
+                set_variable = { anasaqi_influence = 46 }
+                set_variable = { puweibuluo_influence = 18 }
+                set_variable = { limazi_influence = 24 }
+                set_variable = { yangren_influence = 7 }
+            }
+		}
+        effect = {
+            
+            MIN = { country_event = { id = MING_e_z.1 } }
+        }
+    }
+
+    on_monthly = {
+        effect = {
+            if = {
+                limit = { has_country_flag = NEW_PRY }
+                add_to_variable = { var = national_drive value = 2 }
+                clamp_variable = { var = national_drive min = 0 max = 100 }
+                debug_log = "[GetDate] >>> national_drive 每月增加，当前=[?national_drive]"
+            }
+        }
+    }
+}

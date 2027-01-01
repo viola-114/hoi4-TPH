@@ -1,0 +1,99 @@
+SIK_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+TIB_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+MON_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+SAM_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+NRM_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+KOR_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+VIN_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+BRM_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+OPS_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+INS_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+RAJ_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+AST_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+WSI_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+MSI_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+ESI_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+SEE_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+KAZ_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+PER_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+UKR_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+RCP_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+ISR_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+YEM_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+KEN_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+SAF_OFMIN = {
+	color = rgb { 255 200 0 }
+	color_ui = rgb { 255 200 0 }
+}
+
+
+

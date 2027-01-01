@@ -1,0 +1,41 @@
+state = {
+	id = 1166
+	name = "STATE_1166"
+
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = HAS
+		add_core_of = HAS
+
+		victory_points = {
+			241 5 # Wilhelmshaven
+		}
+		buildings = {
+			241 = {
+				naval_base = 8
+				naval_headquarters = {
+					level = 1
+					allowed = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+			}
+		}
+		victory_points = {
+			11360 1 # Emden
+		}
+		1939.1.1 = {
+			buildings = {
+				241 = {
+					naval_facility = 1 # Wilhelmshaven Naval Dockyards
+				}
+			}
+		}
+	}
+	provinces = { 241 18138 11360 }
+}

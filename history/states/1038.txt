@@ -1,0 +1,25 @@
+state = {
+	id = 1038
+	name = "STATE_1038"
+
+	provinces = {
+		12017 12053 19465 12310 7665 10335 4480 19523 19505 10006
+	}
+	manpower = 1
+	state_category = town
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			19465 2 # 宝庆
+		}
+		victory_points = {
+			19505 2 # 辰州
+		}
+	}
+}

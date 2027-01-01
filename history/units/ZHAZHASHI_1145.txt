@@ -1,0 +1,10 @@
+division_template = {
+	role = infantry
+	name = "ZHAZHASHI_1145"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}

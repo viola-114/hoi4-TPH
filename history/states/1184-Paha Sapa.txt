@@ -1,0 +1,24 @@
+state={
+    id=1184
+    name="STATE_1184"
+    manpower = 107613
+    state_category = rural
+
+    history={
+        owner =  PHS
+        buildings = {
+            infrastructure = 1
+        }
+        add_core_of =  PHS
+
+        victory_points =  {
+            1747 2
+        }
+    }
+
+    provinces={
+	    1747 4839 4820 10587 3750 12566 6722 1767 7877 10706 4794 4610 1875 7745
+    }
+
+    local_supplies=0.0
+}

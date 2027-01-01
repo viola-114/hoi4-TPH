@@ -1,0 +1,28 @@
+state = {
+	id = 1140
+	name = "STATE_1140"
+
+	provinces = {
+		19608 4089 19818 19798 12093 1084 7189 19927 10072 1069 12045 4037 7055 19559 4071 10102 9971 4157 1154 19903 12074 19880
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			1069 10 # 济南
+		}
+		victory_points = {
+			4071 5 # 青州
+		}
+		victory_points = {
+			10072 2 # 泰安州
+		}
+	}
+}

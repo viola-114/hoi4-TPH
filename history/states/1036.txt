@@ -1,0 +1,28 @@
+state = {
+	id = 1036
+	name = "STATE_1036"
+
+	provinces = {
+		19763 19741 8072 7019 19714 19557 4009 10474 19699 7609 19815 7580 9934
+	}
+	manpower = 1
+	state_category = large_city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			4009 5 # 襄阳
+		}
+		victory_points = {
+			7019 3 # 郧阳
+		}
+		victory_points = {
+			9934 2 # 德安
+		}
+	}
+}

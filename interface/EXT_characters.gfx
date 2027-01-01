@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_EXT_suotuo
+		texturefile = "gfx/leaders/EXT/portrait_EXT_suotuo.png"
+	}
+}

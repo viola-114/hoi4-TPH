@@ -1,0 +1,25 @@
+state = {
+	id = 1037
+	name = "STATE_1037"
+
+	provinces = {
+		7279 19860 19837 19810 7434 19549 4896 12414 19760 19675 7201 5030 19770 10757 19637 19631 7596 19591 12086 9999 4041 13140
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			12086 5 # 荆州
+		}
+		victory_points = {
+			19860 3 # 岳州
+		}
+	}
+}

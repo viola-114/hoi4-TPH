@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_PRU_jinjia
+		texturefile = "gfx/leaders/PRU/portrait_PRU_jinjia.png"
+	}
+}

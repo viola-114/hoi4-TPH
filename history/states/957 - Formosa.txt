@@ -1,0 +1,36 @@
+state = {
+	id = 957
+	name = "STATE_957"
+	manpower = 500000
+	
+	state_category = pastoral
+	
+	resources = {
+		tungsten = 5
+		steel = 2
+	}
+
+	history = {
+
+		owner =  ALM
+		
+		
+
+		buildings = {
+			infrastructure = 1
+		}
+
+		victory_points = {
+			12922 1 
+		}
+		
+		controller=ALM
+		add_core_of=ALM
+	}
+
+	provinces = {
+		12922 12943  14909 14929 14996   15057 15060 
+	}
+
+	local_supplies = 0.0 
+}

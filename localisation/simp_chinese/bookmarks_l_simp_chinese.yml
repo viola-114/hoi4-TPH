@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ BM_HISTORY_TITLE: "历史简介"
+ GATHERING_STORM_NAME: "帝国末路"
+ GATHERING_STORM_DESC: "我们的殖民帝国，会变成什么样子（哽咽）？要坚持明帝国的封建主义路线一百年不动摇！"
+ HITTING_FAN_NAME: "风暴来临"
+ HITTING_FAN_DESC: "是的，没错！那套雨伞即将派上用场。"
+ COUNTRY_SELECTION_CHARACTER_DESC_NAME: "$NAME|Y$"
+ COUNTRY_SELECTION_CHARACTER_DESC: "$NAME|Y$$DESC|$\n$TRAITS_DESC|$"
+ MIN_GATHERING_DESC: "彼时的大明，表面上仍是那个五海七州的帝国，内里却早已经暗流涌动：汉地十三省的人口连年上涨，各都司贸易愈加兴盛，帝国赋税却连年减少\n大明已是无栋之屋，试问谁人可堪为梁？问题的答案早已明了\n\n\n\n\n\n\n\n\n\n\n\n\n\n£GFX_texticon_MIN_map"

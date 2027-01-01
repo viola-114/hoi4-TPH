@@ -1,0 +1,45 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "FRA_court_container"
+		size = { width = 482 height = 300 }
+		position = { x = 14 y = 0 }
+		clipping = no
+
+		### 首相（左）###
+		iconType = {
+			name = "premier_portrait"
+			spriteType = ""
+			position = { x = 70 y = 20 }
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "premier_label"
+			position = { x = 70 y = 185 }
+			font = "hoi_20b"
+			text = "[FRA_GetPremierLabel]"
+			format = center
+			maxWidth = 120
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+
+		### 国王（右）###
+		iconType = {
+			name = "king_portrait"
+			spriteType = ""
+			position = { x = 292 y = 20 }
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "king_label"
+			position = { x = 292 y = 185 }
+			font = "hoi_20b"
+			text = "[FRA_GetKingLabel]"
+			format = center
+			maxWidth = 120
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+	}
+}

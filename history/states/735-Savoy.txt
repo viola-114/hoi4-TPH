@@ -1,0 +1,55 @@
+state = {
+	id = 735
+	name = "STATE_735"
+
+	state_category = town
+
+	manpower = 907500
+
+	history = {
+
+		owner =  SVY
+		add_core_of =  SVY
+		add_core_of =  SVY
+		add_claim_by =  SVY
+
+		victory_points = {
+			6780 5 
+		}
+
+		
+
+		buildings = {
+			infrastructure = 2
+
+	
+
+			# Tignes Dam
+			#9745 = { dam = 1 }
+
+		
+			9909 = {
+			
+				naval_base = 2
+			
+			}
+		}
+
+	
+		victory_points = {
+			9909 5 # Nice
+		}
+		1939.1.1 = {
+			buildings = {
+			}
+		}
+	}
+
+	provinces = {
+		611 770 6780 9738 11721 11723 11730 14636 14638 17990 17991 17992 17993 14639 9909
+	}
+	
+	buildings_max_level_factor = 1.000
+
+	local_supplies = 0.0 
+}

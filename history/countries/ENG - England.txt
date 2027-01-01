@@ -1,0 +1,20 @@
+capital = 126 
+promote_character = ENG_Charles
+set_politics = { ruling_party = Despotism election_frequency = 0 last_election = "1635.1.1" }
+set_stability = 0.1
+set_war_support = 0.15
+set_research_slots = 2
+add_ideas = { low_economic_mobilisation }
+add_ideas = { extensive_conscription }
+add_ideas = { volunteer_only }
+add_ideas = { Emerging_industry }
+add_ideas = { Movement_of_enclosures }
+add_ideas = { ENG_Personal_rule }
+add_ideas = { ENG_Ming_Governor }
+set_autonomy = {
+	target = IRE
+	autonomy_state = autonomy_supervised_state
+}
+set_popularities = { Radicalism = 1 Moderatism = 1 Conservatism = 40 Despotism = 48 reactionism = 10 }
+set_oob = ZHAZHASHI_1145
+recruit_character = ENG_Charles_1

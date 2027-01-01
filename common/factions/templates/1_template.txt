@@ -1,0 +1,9 @@
+SPAIN_WAR_AGIAN = {
+	name = SPAIN_WAR_AGIAN
+	manifest = faction_manifest_china_territorial_integrity
+	visible = { always = yes }
+	available = { always = yes }
+	can_leader_join_other_factions = no
+	goals = { }
+	default_rules = { }
+}

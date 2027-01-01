@@ -1,0 +1,31 @@
+state = {
+	id = 1139
+	name = "STATE_1139"
+
+	provinces = {
+		12069 19867 4010 15707 9987 7129 11962 19929 7160 19852 10043 9956 1124 19886 19797 4181 19812 12015 17959
+	}
+	manpower = 1
+	state_category = city
+	local_supplies = 1
+	buildings_max_level_factor = 1
+	impassable = no
+
+	history = {
+		owner = MIN
+		add_core_of = MIN
+	
+		victory_points = {
+			10043 3 # 兖州
+		}
+		victory_points = {
+			19929 3 # 东昌
+		}
+		victory_points = {
+			9956 2 # 济宁州
+		}
+		victory_points = {
+			19886 2 # 沂州
+		}
+	}
+}

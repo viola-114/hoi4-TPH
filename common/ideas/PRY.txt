@@ -1,0 +1,86 @@
+ideas = {
+    country = {
+        YIN_pin_ming_jia_you = {
+            allowed = { always = no } 
+            available = { always = yes }
+            removal_cost = -1
+            
+            modifier = {
+                production_factory_max_efficiency_factor = 0.10   # 生产效率上限+10%
+                production_factory_efficiency_gain_factor = 0.15  # 生产效率+15%
+                war_support_factor = 0.05                         # 战争支持度+5%
+            }
+        }
+        YIN_for_whom_to_fight = {
+            picture = GFX_idea_generic_political_control 
+            allowed = { tag = YIN }
+            removable = no
+            modifier = {
+                stability_factor = 0.10                # 稳定度 +10%
+                war_support_factor = 0.15              # 战争支持度 +15%
+                breakthrough_factor = 0.02
+            }
+        }
+        YIN_for_whom_to_fight_2 = {
+            picture = GFX_idea_generic_political_control 
+            allowed = { tag = YIN }
+            removable = no
+            modifier = {
+                stability_factor = 0.10                # 原效果：稳定度 +10%
+                war_support_factor = 0.15              # 原效果：战争支持度 +15%
+                breakthrough_factor = 0.04
+            }
+        }
+        YIN_people_liberation_army = {
+            picture = GFX_idea_generic_army_communist 
+            allowed = { tag = PRY }
+            removable = no
+            modifier = {
+                army_attack_factor = 0.02           
+                supply_consumption_factor = -0.03  
+            }
+        }
+        YIN_people_liberation_army_2 = {
+            picture = GFX_idea_generic_army_communist
+            allowed = { tag = PRY }
+            removable = no
+            modifier = {
+                # 原有基础效果
+                army_attack_factor = 0.04           
+                supply_consumption_factor = -0.05   
+                
+                # 追加效果：
+                experience_gain_army_factor = 0.10  
+                training_time_factor = -0.15    
+            }
+        }
+        YIN_people_liberation_army_3 = {
+            picture = GFX_idea_generic_army_communist
+            allowed = { tag = PRY }
+            removable = no
+            modifier = {
+                # --- 之前累积的基础效果 ---
+                supply_consumption_factor = -0.08   # 基础：补给消耗 -15%
+                experience_gain_army_factor = 0.10  # 战争进行曲：经验获取 +10%
+                training_time_factor = -0.15        # 战争进行曲：训练时间 -15%
+                conscription = 0.03                 # 军民同心：适役人口 +5%
+                
+                # --- 本页追加效果 ---
+                army_attack_factor = 0.06           # 陆军师攻击 (8% + 7% = 15%)
+                equipment_capture_factor = 0.1     # 装备缴获比例 +15% (以战养战神技)
+                war_support_factor = 0.15           # 战争支持度 +15%
+            }
+        }
+        YIN_shame_on_laziness = {
+            picture = GFX_idea_generic_production # 可以换成带有工人或农民劳作的图标
+            allowed = { tag = PRY }
+            removable = no
+            modifier = {
+                production_factory_max_efficiency_factor = 0.10  # 生产效率上限 +10%
+                production_factory_efficiency_gain_factor = 0.10 # 生产效率 +10%
+                war_support_factor = 0.15                        # 战争支持度 +15%
+                stability_factor = 0.02                         # 稳定度 -2%
+            }
+        }
+    }
+}

@@ -1,0 +1,11 @@
+set_politics = {
+	ruling_party = Radicalism
+	elections_allowed = no
+}
+
+set_popularities = {
+	Radicalism = 100
+
+}
+
+set_oob = ZHAZHASHI_1145
