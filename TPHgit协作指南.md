@@ -1,5 +1,5 @@
 # TPH 协作指南（VSCode + 内置 Git）
-HELLO,TPH
+HELLO,TPH。
 本文档说明如何用 **VS Code 及其内置 Git 功能** 参与本 mod 的协作开发。
 
 ## 0. 仓库信息
